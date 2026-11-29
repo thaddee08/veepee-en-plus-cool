@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:33:36.274Z",
+ "generatedAt": "2026-11-29T22:47:46.860Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,22 +9,22 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 442
+   "found": 440
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 972
+   "found": 965
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 184
+   "found": 180
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 310
+   "found": 308
   },
   {
    "source": "OVERKILL",
@@ -39,12 +39,12 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 734
+   "found": 720
   },
   {
    "source": "6PM",
    "ok": true,
-   "found": 306
+   "found": 301
   },
   {
    "source": "RAINS",
@@ -102,20 +102,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Women's Cropped Tank",
-   "detail": "Size XS · Women",
+   "name": "ID Basketball Logo Men's Tank",
+   "detail": "Size XS · Men",
    "shop": "REEBOK",
-   "price": 7,
-   "was": 25,
+   "price": 10,
+   "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-cropped-tank-100241952-11019?variant=55324094726492",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241952_V1.jpg?v=1757061271&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-logo-tank-100242061-3295?variant=55324106522972",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242061_V1.jpg?v=1756323474&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XS"
    ]
@@ -278,23 +279,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Logo Men's Tank",
-   "detail": "Size XS · Men",
+   "name": "ID Short Sleeve Vector Men's T-Shirt",
+   "detail": "Sizes XS–S · Men",
    "shop": "REEBOK",
    "price": 10,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-logo-tank-100242061-3295?variant=55324106522972",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242061_V1.jpg?v=1756323474&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/id-short-sleeve-vector-mens-t-shirt-100269026-269026?variant=58180139221340",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269026_166543_FR_Model_eCom.jpg?v=1783093398&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Men",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -452,23 +453,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Short Sleeve Vector Men's T-Shirt",
-   "detail": "Sizes XS–S · Men",
+   "name": "ID Train Colorblocked Woven Shorts",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-short-sleeve-vector-mens-t-shirt-100269026-269026?variant=58180139221340",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269026_166543_FR_Model_eCom.jpg?v=1783093398&width=800",
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-colorblocked-woven-short-100254716-11019?variant=56638262313308",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254716_155497_FR_Model_eCom.jpg?v=1773330671&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -570,21 +575,21 @@
   },
   {
    "brand": "6PM",
-   "name": "6PM+ TURTLENECK BLACK",
-   "detail": "Size XXS",
+   "name": "BIG POCKET SHORTS BLACK",
+   "detail": "Size XS · Unisex",
    "shop": "6PM",
-   "price": 13.2,
-   "was": 44,
-   "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/6pm-turtleneck-black?variant=52955923939595",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-02-19_6PM_0332.jpg?v=1773765239&width=800",
+   "price": 16.2,
+   "was": 54,
+   "category": "Shorts",
+   "url": "https://www.6pmseason.com/products/big-pocket-shorts-black?variant=53121002242315",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0490.jpg?v=1781538609&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Not specified",
+   "department": "Unisex",
    "sizes": [
-    "XXS"
+    "XS"
    ]
   },
   {
@@ -627,27 +632,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Colorblocked Woven Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Freshman Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 10,
    "was": 35,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-colorblocked-woven-short-100254716-11019?variant=56638262313308",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254716_155497_FR_Model_eCom.jpg?v=1773330671&width=800",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/freshman-t-shirt-100253065-3268?variant=56698440647004",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253065_153947_FR_Model_eCom.jpg?v=1770887973&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -757,20 +760,21 @@
   },
   {
    "brand": "6PM",
-   "name": "BIG POCKET SHORTS BLACK",
-   "detail": "Size XS · Unisex",
+   "name": "SEERSUCKER SWIM SHORTS CHERRY BONBON",
+   "detail": "Sizes XXS–XS · Unisex",
    "shop": "6PM",
    "price": 16.2,
    "was": 54,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/big-pocket-shorts-black?variant=53121002242315",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0490.jpg?v=1781538609&width=800",
+   "url": "https://www.6pmseason.com/products/seersucker-swim-shorts-cherry-bonbon?variant=53120995426571",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0022.jpg?v=1780497484&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Unisex",
    "sizes": [
+    "XXS",
     "XS"
    ]
   },
@@ -815,14 +819,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Freshman Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "Heritage Cut & Sew T-Shirt",
+   "detail": "Sizes XS–M · Men",
    "shop": "REEBOK",
    "price": 10,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/freshman-t-shirt-100253065-3268?variant=56698440647004",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253065_153947_FR_Model_eCom.jpg?v=1770887973&width=800",
+   "url": "https://www.reebok.eu/products/heritage-cut-sew-t-shirt-100256516-1714?variant=56698421969244",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256516_156188_FR_Model_eCom.jpg?v=1770922284&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -830,7 +834,6 @@
    ],
    "department": "Men",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M"
@@ -934,14 +937,14 @@
   },
   {
    "brand": "6PM",
-   "name": "SEERSUCKER SWIM SHORTS CHERRY BONBON",
+   "name": "SEERSUCKER SWIM SHORTS FOREST NIGHT",
    "detail": "Sizes XXS–XS · Unisex",
    "shop": "6PM",
    "price": 16.2,
    "was": 54,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/seersucker-swim-shorts-cherry-bonbon?variant=53120995426571",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0022.jpg?v=1780497484&width=800",
+   "url": "https://www.6pmseason.com/products/seersucker-swim-shorts-forest-night?variant=53120994967819",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0026.jpg?v=1780497679&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
@@ -992,24 +995,28 @@
   },
   {
    "brand": "Reebok",
-   "name": "Heritage Cut & Sew T-Shirt",
-   "detail": "Sizes XS–M · Men",
+   "name": "Sidewinder Football Crop Collared Women's Jersey",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
+   "price": 13,
+   "was": 45,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/heritage-cut-sew-t-shirt-100256516-1714?variant=56698421969244",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256516_156188_FR_Model_eCom.jpg?v=1770922284&width=800",
+   "url": "https://www.reebok.eu/products/sidewinder-football-crop-collared-jersey-womens-jersey-100269171-269171?variant=58351681143132",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269171_166593_Head_FR_Model_eCom.jpg?v=1791384259&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1106,21 +1113,20 @@
   },
   {
    "brand": "6PM",
-   "name": "SEERSUCKER SWIM SHORTS FOREST NIGHT",
-   "detail": "Sizes XXS–XS · Unisex",
+   "name": "LONG BIG POCKET SHORTS BLACK",
+   "detail": "Size XS · Men",
    "shop": "6PM",
-   "price": 16.2,
-   "was": 54,
+   "price": 19.2,
+   "was": 64,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/seersucker-swim-shorts-forest-night?variant=53120994967819",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0026.jpg?v=1780497679&width=800",
+   "url": "https://www.6pmseason.com/products/long-big-pocket-shorts-black?variant=53121002635531",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0467.jpg?v=1781537923&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
-    "XXS",
     "XS"
    ]
   },
@@ -1170,14 +1176,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sidewinder Football Crop Collared Women's Jersey",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Sidewinder Football 6\" Women's Shorts",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 13,
    "was": 45,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-crop-collared-jersey-womens-jersey-100269171-269171?variant=58351681143132",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269171_166593_Head_FR_Model_eCom.jpg?v=1791384259&width=800",
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/sidewinder-football-6-short-womens-shorts-100273532-273532?variant=58351719940444",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100273532_166589_FR_Model_eCom.jpg?v=1784897852&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1190,8 +1196,7 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -1293,21 +1298,22 @@
   },
   {
    "brand": "6PM",
-   "name": "LONG BIG POCKET SHORTS BLACK",
-   "detail": "Size XS · Men",
+   "name": "LONG BIG POCKET SHORTS PASTEL OLIVE",
+   "detail": "Sizes XS–S · Men",
    "shop": "6PM",
    "price": 19.2,
    "was": 64,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/long-big-pocket-shorts-black?variant=53121002635531",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0467.jpg?v=1781537923&width=800",
+   "url": "https://www.6pmseason.com/products/long-big-pocket-shorts-pastel-olive?variant=53121002438923",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/11126-05-08_6PM_0480.jpg?v=1781538545&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Men",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1352,14 +1358,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sidewinder Football 6\" Women's Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Lux Contour Crop Top",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
    "price": 13,
    "was": 45,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-6-short-womens-shorts-100273532-273532?variant=58351719940444",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100273532_166589_FR_Model_eCom.jpg?v=1784897852&width=800",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/lux-contour-crop-100243230-1315?variant=55324142960988",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/145005-100243230_04Large2.jpg?v=1758203176&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1372,7 +1378,8 @@
     "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1472,22 +1479,21 @@
   },
   {
    "brand": "6PM",
-   "name": "LONG BIG POCKET SHORTS PASTEL OLIVE",
-   "detail": "Sizes XS–S · Men",
+   "name": "SEERSUCKER SHORTS NAUTICAL BLUE/WHITE",
+   "detail": "Size XS · Unisex",
    "shop": "6PM",
    "price": 19.2,
    "was": 64,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/long-big-pocket-shorts-pastel-olive?variant=53121002438923",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/11126-05-08_6PM_0480.jpg?v=1781538545&width=800",
+   "url": "https://www.6pmseason.com/products/seersucker-shorts-nautical-blue-white?variant=53121000145163",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0018.jpg?v=1781539483&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Unisex",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -1533,22 +1539,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Lux Contour Crop Top",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "ID Basketball 7\" 2-In-1 Shorts",
+   "detail": "Sizes XS–XXL · Men",
    "shop": "REEBOK",
-   "price": 13,
-   "was": 45,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/lux-contour-crop-100243230-1315?variant=55324142960988",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/145005-100243230_04Large2.jpg?v=1758203176&width=800",
+   "price": 16,
+   "was": 55,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242043-3319?variant=55324102295900",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143693-100242043_04Large2.jpg?v=1758205419&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
@@ -1653,14 +1658,14 @@
   },
   {
    "brand": "6PM",
-   "name": "SEERSUCKER SHORTS NAUTICAL BLUE/WHITE",
+   "name": "SIX MESH SHORTS PASTEL OLIVE",
    "detail": "Size XS · Unisex",
    "shop": "6PM",
-   "price": 19.2,
-   "was": 64,
+   "price": 20.7,
+   "was": 69,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/seersucker-shorts-nautical-blue-white?variant=53121000145163",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0018.jpg?v=1781539483&width=800",
+   "url": "https://www.6pmseason.com/products/six-mesh-shorts-pastel-olive?variant=53120994050315",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0054.jpg?v=1780496704&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
@@ -1714,13 +1719,13 @@
   {
    "brand": "Reebok",
    "name": "ID Basketball 7\" 2-In-1 Shorts",
-   "detail": "Sizes XS–XXL · Men",
+   "detail": "Sizes S–XXL · Men",
    "shop": "REEBOK",
    "price": 16,
    "was": 55,
    "category": "Shorts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242043-3319?variant=55324102295900",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143693-100242043_04Large2.jpg?v=1758205419&width=800",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242041-3295?variant=55324103016796",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242041_V1.jpg?v=1756827330&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1728,7 +1733,6 @@
    ],
    "department": "Men",
    "sizes": [
-    "XS",
     "S",
     "M",
     "L",
@@ -1759,12 +1763,12 @@
   {
    "brand": "Nike",
    "name": "Nike LeBron XXIII 'LeBronto'",
-   "detail": "Sizes 8–11 · Men",
+   "detail": "Sizes 8.5–11 · Men",
    "shop": "AFEW",
    "price": 109.99,
    "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943837962",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943870730",
    "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black-ih1513-602-footwear_20_3E_20sneaker.jpg?v=1773052365&width=800",
    "tag": "Statement color",
    "styles": [
@@ -1839,21 +1843,25 @@
   },
   {
    "brand": "6PM",
-   "name": "SIX MESH SHORTS PASTEL OLIVE",
-   "detail": "Size XS · Unisex",
+   "name": "SIX MESH JERSEY CHERRY BONBON",
+   "detail": "Sizes XS–L · Men",
    "shop": "6PM",
    "price": 20.7,
    "was": 69,
-   "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/six-mesh-shorts-pastel-olive?variant=53120994050315",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0054.jpg?v=1780496704&width=800",
-   "tag": "Frankfurt streetwear",
+   "category": "T-shirts",
+   "url": "https://www.6pmseason.com/products/six-mesh-jersey-cherry-bonbon?variant=53120993591563",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/1.png?v=1781275131&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "streetwear"
+    "streetwear",
+    "sport"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "L"
    ]
   },
   {
@@ -1896,26 +1904,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball 7\" 2-In-1 Shorts",
-   "detail": "Sizes S–XXL · Men",
+   "name": "Athlete Speed 2-in-1 High Rise 5\" Women's Shorts",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
    "price": 16,
    "was": 55,
    "category": "Shorts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242041-3295?variant=55324103016796",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242041_V1.jpg?v=1756827330&width=800",
+   "url": "https://www.reebok.eu/products/athlete-speed-2-in-1-high-rise-5-womens-shorts-100270738-270738?variant=58180140400988",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100270738_167361_FR_Model_eCom.jpg?v=1783095208&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XS",
     "S",
     "M",
-    "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -2024,25 +2031,22 @@
   },
   {
    "brand": "6PM",
-   "name": "SIX MESH JERSEY CHERRY BONBON",
-   "detail": "Sizes XS–L · Men",
+   "name": "SEERSUCKER PULL-OVER SHIRT NAUTICAL BLUE/WHITE",
+   "detail": "Sizes XS–S · Men",
    "shop": "6PM",
-   "price": 20.7,
-   "was": 69,
-   "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/six-mesh-jersey-cherry-bonbon?variant=53120993591563",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/1.png?v=1781275131&width=800",
-   "tag": "Sport edit",
+   "price": 22.2,
+   "was": 74,
+   "category": "Shirts",
+   "url": "https://www.6pmseason.com/products/seersucker-pull-over-shirt-nautical-blue-white?variant=53120999915787",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0085.jpg?v=1781539554&width=800",
+   "tag": "Frankfurt streetwear",
    "styles": [
-    "streetwear",
-    "sport"
+    "streetwear"
    ],
    "department": "Men",
    "sizes": [
     "XS",
-    "S",
-    "M",
-    "L"
+    "S"
    ]
   },
   {
@@ -2086,25 +2090,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "Athlete Speed 2-in-1 High Rise 5\" Women's Shorts",
-   "detail": "Sizes XS–XL · Women",
+   "name": "RBK.B Woven Shorts",
+   "detail": "Sizes XS–L · Unisex",
    "shop": "REEBOK",
    "price": 16,
    "was": 55,
    "category": "Shorts",
-   "url": "https://www.reebok.eu/products/athlete-speed-2-in-1-high-rise-5-womens-shorts-100270738-270738?variant=58180140400988",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100270738_167361_FR_Model_eCom.jpg?v=1783095208&width=800",
+   "url": "https://www.reebok.eu/products/rbk-b-woven-short-100256704-4514?variant=56981074674012",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256704_156356_FR_Model_eCom.jpg?v=1773404514&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": [
     "XS",
     "S",
     "M",
-    "XL"
+    "L"
    ]
   },
   {
@@ -2204,20 +2208,21 @@
   },
   {
    "brand": "6PM",
-   "name": "SEERSUCKER PULL-OVER SHIRT NAUTICAL BLUE/WHITE",
-   "detail": "Sizes XS–S · Men",
+   "name": "WARPED GRID SHIRT STRAWBERRY MILK",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "6PM",
    "price": 22.2,
    "was": 74,
    "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/seersucker-pull-over-shirt-nautical-blue-white?variant=53120999915787",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_0085.jpg?v=1781539554&width=800",
+   "url": "https://www.6pmseason.com/products/warped-grid-shirt-strawberry-milk?variant=53120992084235",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0242.jpg?v=1780495846&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Unisex",
    "sizes": [
+    "XXS",
     "XS",
     "S"
    ]
@@ -2262,27 +2267,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "RBK.B Woven Shorts",
-   "detail": "Sizes XS–XL · Unisex",
+   "name": "Smash Edge Junior Trainers",
+   "detail": "Sizes 34.5–36 · Kids",
    "shop": "REEBOK",
    "price": 16,
    "was": 55,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/rbk-b-woven-short-100256704-4514?variant=56981074674012",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256704_156356_FR_Model_eCom.jpg?v=1773404514&width=800",
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/reebok-smash-edge-unisex-sneaker-100221601-2433?variant=55323823866204",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100221601_SLC_eCom.jpg?v=1758552575&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Jordan",
@@ -2384,23 +2383,22 @@
   },
   {
    "brand": "6PM",
-   "name": "WARPED GRID SHIRT STRAWBERRY MILK",
-   "detail": "Sizes XXS–S · Unisex",
+   "name": "POLO COLLAR SHIRT COCOA BROWN",
+   "detail": "Sizes XXS–XS · Men",
    "shop": "6PM",
-   "price": 22.2,
-   "was": 74,
+   "price": 23.7,
+   "was": 79,
    "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/warped-grid-shirt-strawberry-milk?variant=53120992084235",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-05-08_6PM_0242.jpg?v=1780495846&width=800",
+   "url": "https://www.6pmseason.com/products/polo-collar-shirt-cocoa-brown?variant=52130151661835",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000673.jpg?v=1760004631&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
     "XXS",
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -2446,13 +2444,13 @@
   {
    "brand": "Reebok",
    "name": "Smash Edge Junior Trainers",
-   "detail": "Sizes 34.5–37 · Kids",
+   "detail": "Sizes 34.5–36 · Kids",
    "shop": "REEBOK",
    "price": 16,
    "was": 55,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-smash-edge-unisex-sneaker-100221601-2433?variant=55323823866204",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100221601_SLC_eCom.jpg?v=1758552575&width=800",
+   "url": "https://www.reebok.eu/products/reebok-smash-edge-unisex-sneaker-100221602-2434?variant=55323883241820",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100221602_SLC_eCom.jpg?v=1758534520&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2552,29 +2550,26 @@
    "sizes": [
     "XS",
     "S",
-    "M",
     "XL"
    ]
   },
   {
    "brand": "6PM",
-   "name": "POLO COLLAR SHIRT COCOA BROWN",
-   "detail": "Sizes XXS–S · Men",
+   "name": "HOODED SHIRT DARK NAVY",
+   "detail": "Size XS · Men",
    "shop": "6PM",
-   "price": 23.7,
-   "was": 79,
+   "price": 25.2,
+   "was": 84,
    "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/polo-collar-shirt-cocoa-brown?variant=52130151661835",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000673.jpg?v=1760004631&width=800",
+   "url": "https://www.6pmseason.com/products/hooded-shirt-dark-navy?variant=52854280290571",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/Capture__26-02-18_6PM_0261.jpg?v=1773764574&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Men",
    "sizes": [
-    "XXS",
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -2620,14 +2615,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Smash Edge Junior Trainers",
-   "detail": "Sizes 34.5–36.5 · Kids",
+   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
+   "detail": "Sizes 19.5–26.5 · Kids",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
+   "price": 19,
+   "was": 65,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-smash-edge-unisex-sneaker-100221602-2434?variant=55323883241820",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100221602_SLC_eCom.jpg?v=1758534520&width=800",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789070172",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2741,21 +2736,26 @@
   },
   {
    "brand": "6PM",
-   "name": "HOODED SHIRT DARK NAVY",
-   "detail": "Size XS · Men",
+   "name": "HOODED DRESS SHIRT DEEP SEA BLUE/WHITE",
+   "detail": "Sizes XXS–XXL · Men",
    "shop": "6PM",
    "price": 25.2,
    "was": 84,
    "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/hooded-shirt-dark-navy?variant=52854280290571",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/Capture__26-02-18_6PM_0261.jpg?v=1773764574&width=800",
+   "url": "https://www.6pmseason.com/products/hooded-dress-shirt-deep-sea-blue-white?variant=52130150252811",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000670.jpg?v=1760005156&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Men",
    "sizes": [
-    "XS"
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XXL"
    ]
   },
   {
@@ -2800,21 +2800,28 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
-   "detail": "Sizes 19.5–26.5 · Kids",
+   "name": "Lux Peached Women's Biker Shorts",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 19,
    "was": 65,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789070172",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/lux-peached-womens-biker-shorts-100269221-269221?variant=58180158521692",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100269221_F_Model_eCom.jpg?v=1784216635&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
@@ -2911,32 +2918,31 @@
   },
   {
    "brand": "6PM",
-   "name": "HOODED DRESS SHIRT DEEP SEA BLUE/WHITE",
-   "detail": "Sizes XXS–XXL · Men",
+   "name": "HOODED DRESS SHIRT BLUE/ORANGE/BLACK",
+   "detail": "Sizes XXS–M",
    "shop": "6PM",
    "price": 25.2,
    "was": 84,
    "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/hooded-dress-shirt-deep-sea-blue-white?variant=52130150252811",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000670.jpg?v=1760005156&width=800",
-   "tag": "Frankfurt streetwear",
+   "url": "https://www.6pmseason.com/products/hooded-dress-shirt-blue-orange-black?variant=52130150023435",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000661.jpg?v=1760005209&width=800",
+   "tag": "Statement color",
    "styles": [
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
-   "department": "Men",
+   "department": "Not specified",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XXL"
+    "M"
    ]
   },
   {
    "brand": "HOMEBOY",
    "name": "x-tra CARGO PANTS Olive TAB",
-   "detail": "Sizes 26–32",
+   "detail": "Sizes 26–30",
    "shop": "HOMEBOY",
    "price": 29.99,
    "was": 99.99,
@@ -2974,14 +2980,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Lux Peached Women's Biker Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Lux Tee Women's T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
    "price": 19,
    "was": 65,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/lux-peached-womens-biker-shorts-100269221-269221?variant=58180158521692",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100269221_F_Model_eCom.jpg?v=1784216635&width=800",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/lux-tee-womens-t-shirt-100269235-269235?variant=58180176970076",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269235_166632_FR_Model_eCom.jpg?v=1783094287&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2994,7 +3000,8 @@
     "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3092,25 +3099,21 @@
   },
   {
    "brand": "6PM",
-   "name": "HOODED DRESS SHIRT BLUE/ORANGE/BLACK",
-   "detail": "Sizes XXS–M",
+   "name": "SLIM NYLON JACKET BLACK",
+   "detail": "Size XXS",
    "shop": "6PM",
-   "price": 25.2,
-   "was": 84,
-   "category": "Shirts",
-   "url": "https://www.6pmseason.com/products/hooded-dress-shirt-blue-orange-black?variant=52130150023435",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM-000661.jpg?v=1760005209&width=800",
-   "tag": "Statement color",
+   "price": 28.2,
+   "was": 94,
+   "category": "Jackets",
+   "url": "https://www.6pmseason.com/products/slim-nylon-jacket-black?variant=52854281142539",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-02-04_6PM_0111.jpg?v=1773764078&width=800",
+   "tag": "Frankfurt streetwear",
    "styles": [
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
+    "XXS"
    ]
   },
   {
@@ -3155,28 +3158,24 @@
   },
   {
    "brand": "Reebok",
-   "name": "Lux Tee Women's T-Shirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Men's Bonded Pique Polo Shirt",
+   "detail": "Sizes S–L · Men",
    "shop": "REEBOK",
-   "price": 19,
-   "was": 65,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/lux-tee-womens-t-shirt-100269235-269235?variant=58180176970076",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269235_166632_FR_Model_eCom.jpg?v=1783094287&width=800",
+   "price": 22,
+   "was": 75,
+   "category": "Shirts",
+   "url": "https://www.reebok.eu/products/mens-bonded-pique-polo-shirt-rgms26124c-8948?variant=58852536680796",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100281963_F_Model_eComcopia.jpg?v=1790858715&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XXS",
-    "XS",
     "S",
     "M",
-    "L",
-    "XL",
-    "XXL"
+    "L"
    ]
   },
   {
@@ -3285,21 +3284,24 @@
   },
   {
    "brand": "6PM",
-   "name": "SLIM NYLON JACKET BLACK",
-   "detail": "Size XXS",
+   "name": "ZIP-OFF CARGO BLACK",
+   "detail": "Sizes XXS–S",
    "shop": "6PM",
    "price": 28.2,
    "was": 94,
-   "category": "Jackets",
-   "url": "https://www.6pmseason.com/products/slim-nylon-jacket-black?variant=52854281142539",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-02-04_6PM_0111.jpg?v=1773764078&width=800",
-   "tag": "Frankfurt streetwear",
+   "category": "Trousers",
+   "url": "https://www.6pmseason.com/products/zip-off-cargo-black?variant=51093250277643",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_Hose_44.jpg?v=1742312470&width=800",
+   "tag": "Utility pick",
    "styles": [
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": [
-    "XXS"
+    "XXS",
+    "XS",
+    "S"
    ]
   },
   {
@@ -3342,30 +3344,26 @@
   },
   {
    "brand": "Reebok",
-   "name": "Men's Bonded Pique Polo Shirt",
-   "detail": "Sizes S–L · Men",
+   "name": "Tobe x Reebok Children's Chukwu Abuo Sneakers",
+   "detail": "Sizes 27–34 · Kids",
    "shop": "REEBOK",
    "price": 22,
    "was": 75,
-   "category": "Shirts",
-   "url": "https://www.reebok.eu/products/mens-bonded-pique-polo-shirt-rgms26124c-8948?variant=58852536680796",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100281963_F_Model_eComcopia.jpg?v=1790858715&width=800",
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229553-233631?variant=55776786481500",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229553_SLC_eCom.jpg?v=1761062079&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "M",
-    "L"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
-   "detail": "Cargo Khaki / Medium Olive · Sizes 36–37.5 · Women",
+   "detail": "Cargo Khaki / Medium Olive · Size 36 · Women",
    "shop": "ASPHALTGOLD",
    "price": 95,
    "was": 195,
@@ -3461,22 +3459,20 @@
   },
   {
    "brand": "6PM",
-   "name": "ZIP-OFF CARGO BLACK",
-   "detail": "Sizes XXS–S",
+   "name": "MA-6 NYLON BOMBER BLACK",
+   "detail": "Sizes XS–S",
    "shop": "6PM",
-   "price": 28.2,
-   "was": 94,
-   "category": "Trousers",
-   "url": "https://www.6pmseason.com/products/zip-off-cargo-black?variant=51093250277643",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_Hose_44.jpg?v=1742312470&width=800",
-   "tag": "Utility pick",
+   "price": 29.7,
+   "was": 99,
+   "category": "Jackets",
+   "url": "https://www.6pmseason.com/products/ma-6-nylon-bomber-black?variant=52359997489419",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_97.jpg?v=1763656509&width=800",
+   "tag": "Frankfurt streetwear",
    "styles": [
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": [
-    "XXS",
     "XS",
     "S"
    ]
@@ -3521,21 +3517,30 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Children's Chukwu Abuo Sneakers",
-   "detail": "Sizes 27–34 · Kids",
+   "name": "Forge Standard Canvas Skirt Women's Skirt",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
    "price": 22,
    "was": 75,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229553-233631?variant=55776786481500",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229553_SLC_eCom.jpg?v=1761062079&width=800",
-   "tag": "Retro sport",
+   "category": "Skirts",
+   "url": "https://www.reebok.eu/products/workwear-canvas-skirt-womens-skirt-100267596-267596?variant=58351689236828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267596_165928_FR_Model_eCom.jpg?v=1784817482&width=800",
+   "tag": "Skate & work",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "skate"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "Nike",
@@ -3566,7 +3571,7 @@
    "was": 119.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406413066",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1795048269&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1795985886&width=800",
    "tag": "Utility pick",
    "styles": [
     "sport",
@@ -3641,22 +3646,26 @@
   },
   {
    "brand": "6PM",
-   "name": "MA-6 NYLON BOMBER BLACK",
-   "detail": "Sizes XS–S",
+   "name": "COACH PUFFER COAT BLUE",
+   "detail": "Sizes XS–XL",
    "shop": "6PM",
-   "price": 29.7,
-   "was": 99,
+   "price": 65.7,
+   "was": 219,
    "category": "Jackets",
-   "url": "https://www.6pmseason.com/products/ma-6-nylon-bomber-black?variant=52359997489419",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_97.jpg?v=1763656509&width=800",
-   "tag": "Frankfurt streetwear",
+   "url": "https://www.6pmseason.com/products/coach-puffer-coat-blue?variant=45917198942475",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/11100-8020-M_41AW_FLATLAY.jpg?v=1742384762&width=800",
+   "tag": "Utility pick",
    "styles": [
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -3700,30 +3709,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Forge Standard Canvas Skirt Women's Skirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Ultra Lo Mary Jane Women's Trainers",
+   "detail": "Sizes 35–42.5 · Women",
    "shop": "REEBOK",
    "price": 22,
    "was": 75,
-   "category": "Skirts",
-   "url": "https://www.reebok.eu/products/workwear-canvas-skirt-womens-skirt-100267596-267596?variant=58351689236828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267596_165928_FR_Model_eCom.jpg?v=1784817482&width=800",
-   "tag": "Skate & work",
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/ultra-lo-mary-jane-womens-trainers-100261002-261002?variant=58180127162716",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100261002_SLC_eCom.jpg?v=1783075213&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "skate"
+    "retro"
    ],
    "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -3830,27 +3830,20 @@
   },
   {
    "brand": "6PM",
-   "name": "COACH PUFFER COAT BLUE",
-   "detail": "Sizes XS–XL",
+   "name": "LOGO TUBE SOCKS BLACK",
+   "detail": "Size 39",
    "shop": "6PM",
-   "price": 65.7,
-   "was": 219,
-   "category": "Jackets",
-   "url": "https://www.6pmseason.com/products/coach-puffer-coat-blue?variant=45917198942475",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/11100-8020-M_41AW_FLATLAY.jpg?v=1742384762&width=800",
-   "tag": "Utility pick",
+   "price": 7.5,
+   "was": 15,
+   "category": "Accessories",
+   "url": "https://www.6pmseason.com/products/logo-tube-socks-black?variant=51569061200139",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_25-06-16_000215.jpg?v=1750266696&width=800",
+   "tag": "Frankfurt streetwear",
    "styles": [
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3892,21 +3885,29 @@
   },
   {
    "brand": "Reebok",
-   "name": "Ultra Lo Mary Jane Women's Trainers",
-   "detail": "Sizes 35–42.5 · Women",
+   "name": "Glitz Corset Women's Corset Top",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
-   "price": 22,
-   "was": 75,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/ultra-lo-mary-jane-womens-trainers-100261002-261002?variant=58180127162716",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100261002_SLC_eCom.jpg?v=1783075213&width=800",
+   "price": 25,
+   "was": 85,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/glitz-corset-womens-corset-top-100272724-272724?variant=58351722398044",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100272724_168138_FR_Model_eCom.jpg?v=1784889052&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "Nike",
@@ -4013,14 +4014,14 @@
   },
   {
    "brand": "6PM",
-   "name": "LOGO TUBE SOCKS BLACK",
+   "name": "LOGO TUBE SOCKS WHITE",
    "detail": "Size 39",
    "shop": "6PM",
    "price": 7.5,
    "was": 15,
    "category": "Accessories",
-   "url": "https://www.6pmseason.com/products/logo-tube-socks-black?variant=51569061200139",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_25-06-16_000215.jpg?v=1750266696&width=800",
+   "url": "https://www.6pmseason.com/products/logo-tube-socks-white?variant=51569061134603",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_25-06-16_000211.jpg?v=1750266715&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
@@ -4068,22 +4069,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "Glitz Corset Women's Corset Top",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Forge Standard Cropped Canvas Women's Jacket",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "REEBOK",
-   "price": 25,
-   "was": 85,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/glitz-corset-womens-corset-top-100272724-272724?variant=58351722398044",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100272724_168138_FR_Model_eCom.jpg?v=1784889052&width=800",
-   "tag": "Retro sport",
+   "price": 28,
+   "was": 95,
+   "category": "Jackets",
+   "url": "https://www.reebok.eu/products/workwear-cropped-canvas-jacket-womens-jacket-100267595-267595?variant=58351685009756",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267595_165927_FR_Model_eCom.jpg?v=1784892714&width=800",
+   "tag": "Skate & work",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "skate"
    ],
    "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
@@ -4195,27 +4196,32 @@
    "department": "Not specified",
    "sizes": [
     "XS",
-    "S",
     "M",
     "L"
    ]
   },
   {
    "brand": "6PM",
-   "name": "LOGO TUBE SOCKS WHITE",
-   "detail": "Size 39",
+   "name": "WMNS FITTED CROPPED TOP BLACK",
+   "detail": "Sizes S–XXL · Women",
    "shop": "6PM",
-   "price": 7.5,
-   "was": 15,
-   "category": "Accessories",
-   "url": "https://www.6pmseason.com/products/logo-tube-socks-white?variant=51569061134603",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_25-06-16_000211.jpg?v=1750266715&width=800",
+   "price": 12,
+   "was": 24,
+   "category": "T-shirts",
+   "url": "https://www.6pmseason.com/products/fitted-cropped-top-black?variant=53080921538827",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-04-08_6PM_0045.jpg?v=1777995494&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -4257,29 +4263,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Forge Standard Cropped Canvas Women's Jacket",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "R400 Trainers",
+   "detail": "Sizes 36–45 · Unisex",
    "shop": "REEBOK",
    "price": 28,
    "was": 95,
-   "category": "Jackets",
-   "url": "https://www.reebok.eu/products/workwear-cropped-canvas-jacket-womens-jacket-100267595-267595?variant=58351685009756",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267595_165927_FR_Model_eCom.jpg?v=1784892714&width=800",
-   "tag": "Skate & work",
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/r400-sneakers-100245071-4183?variant=56638192353628",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100245071_SLC_eCom.jpg?v=1770720479&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "skate"
+    "retro"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Unisex",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -4377,23 +4375,20 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS FITTED CROPPED TOP BLACK",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "WMNS RIBBED TANKTOP SANDSTONE",
+   "detail": "Sizes L–XXL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
    "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/fitted-cropped-top-black?variant=53080921506059",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-04-08_6PM_0045.jpg?v=1777995494&width=800",
+   "url": "https://www.6pmseason.com/products/wmns-ribbed-tanktop-sandstone?variant=52360001519883",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_253.jpg?v=1763655527&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
     "L",
     "XL",
     "XXL"
@@ -4439,21 +4434,28 @@
   },
   {
    "brand": "Reebok",
-   "name": "R400 Trainers",
-   "detail": "Sizes 36–45 · Unisex",
+   "name": "Elevated Athletic Cropped Varsity Women's Bomber Jacket",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "REEBOK",
-   "price": 28,
-   "was": 95,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/r400-sneakers-100245071-4183?variant=56638192353628",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100245071_SLC_eCom.jpg?v=1770720479&width=800",
+   "price": 79,
+   "was": 265,
+   "category": "Jackets",
+   "url": "https://www.reebok.eu/products/elevated-athletic-cropped-varsity-bomber-womens-bomber-jacket-100266653-266653?variant=58351668658524",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266653_165382_FR_Model_eCom.jpg?v=1784894714&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "Nike",
@@ -4553,23 +4555,25 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS RIBBED TANKTOP SANDSTONE",
-   "detail": "Sizes L–XXL · Women",
+   "name": "WMNS BOXER SHORTS SANDSTONE",
+   "detail": "Sizes XS–XL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
-   "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/wmns-ribbed-tanktop-sandstone?variant=52360001519883",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_253.jpg?v=1763655527&width=800",
+   "category": "Shorts",
+   "url": "https://www.6pmseason.com/products/wmns-boxer-shorts-sandstone?variant=52360000995595",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_260.jpg?v=1763655588&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Women",
    "sizes": [
+    "XS",
+    "S",
+    "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -4612,14 +4616,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Elevated Athletic Cropped Varsity Women's Bomber Jacket",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "ID Train High Rise 6.5\" Women's Biker Shorts",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 79,
-   "was": 265,
-   "category": "Jackets",
-   "url": "https://www.reebok.eu/products/elevated-athletic-cropped-varsity-bomber-womens-bomber-jacket-100266653-266653?variant=58351668658524",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266653_165382_FR_Model_eCom.jpg?v=1784894714&width=800",
+   "price": 12,
+   "was": 40,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-high-rise-6-5-biker-shorts-100241903-1315?variant=55324088533340",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241903_F_Model_eCom.jpg?v=1756230974&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4627,12 +4631,12 @@
    ],
    "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -4729,32 +4733,28 @@
    "department": "Not specified",
    "sizes": [
     "XS",
-    "M",
     "L",
     "XL"
    ]
   },
   {
    "brand": "6PM",
-   "name": "WMNS BOXER SHORTS SANDSTONE",
-   "detail": "Sizes XS–XL · Women",
+   "name": "WMNS TANKTOP BLACK",
+   "detail": "Sizes L–XXL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
-   "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/wmns-boxer-shorts-sandstone?variant=52360000995595",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/25-10-30_6pm_260.jpg?v=1763655588&width=800",
+   "category": "T-shirts",
+   "url": "https://www.6pmseason.com/products/wmns-tanktop-black?variant=52049575346443",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6003.jpg?v=1759137819&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
     "L",
-    "XL"
+    "XXL"
    ]
   },
   {
@@ -4797,27 +4797,26 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train High Rise 6.5\" Women's Biker Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Alt Sport Graphic Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 40,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-high-rise-6-5-biker-shorts-100241903-1315?variant=55324088533340",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241903_F_Model_eCom.jpg?v=1756230974&width=800",
-   "tag": "Retro sport",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/alt-sport-graphic-t-shirt-mens-t-shirt-100267754-267754?variant=58351701557596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267754_166048_FR_Model_eCom.jpg?v=1786523741&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -4921,21 +4920,25 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS TANKTOP BLACK",
-   "detail": "Sizes L–XXL · Women",
+   "name": "WMNS TANKTOP EVERGREEN",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
    "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/wmns-tanktop-black?variant=52049575346443",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6003.jpg?v=1759137819&width=800",
+   "url": "https://www.6pmseason.com/products/wmns-tanktop-evergreen?variant=52049575051531",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6004.jpg?v=1759137833&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
    ],
    "department": "Women",
    "sizes": [
+    "XS",
+    "S",
+    "M",
     "L",
+    "XL",
     "XXL"
    ]
   },
@@ -4979,21 +4982,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Alt Sport Graphic Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "Patch Logo Polo",
+   "detail": "Sizes XXS–M · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 40,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/alt-sport-graphic-t-shirt-mens-t-shirt-100267754-267754?variant=58351701557596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267754_166048_FR_Model_eCom.jpg?v=1786523741&width=800",
+   "category": "Shirts",
+   "url": "https://www.reebok.eu/products/patch-logo-polo-rk25670asu-100077?variant=58096084287836",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25670ASU_100077_Unisex_Model_eCom2A.jpg?v=1781871076&width=800",
    "tag": "Street edit",
    "styles": [
     "sport",
     "retro",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Unisex",
    "sizes": [
     "XXS",
     "XS",
@@ -5105,17 +5108,18 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS TANKTOP EVERGREEN",
+   "name": "WMNS TANKTOP CRANBERRY RED",
    "detail": "Sizes XS–XXL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
    "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/wmns-tanktop-evergreen?variant=52049575051531",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6004.jpg?v=1759137833&width=800",
-   "tag": "Frankfurt streetwear",
+   "url": "https://www.6pmseason.com/products/wmns-tanktop-cranberry-red?variant=52049574854923",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6005.jpg?v=1759137845&width=800",
+   "tag": "Statement color",
    "styles": [
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
@@ -5169,27 +5173,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "Patch Logo Polo",
-   "detail": "Sizes XXS–L · Unisex",
+   "name": "Sidewinder Football Jersey Men's Jersey",
+   "detail": "Sizes XXS–XL · Men",
    "shop": "REEBOK",
-   "price": 12,
-   "was": 40,
-   "category": "Shirts",
-   "url": "https://www.reebok.eu/products/patch-logo-polo-rk25670asu-100077?variant=58096084287836",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25670ASU_100077_Unisex_Model_eCom2A.jpg?v=1781871076&width=800",
-   "tag": "Street edit",
+   "price": 15,
+   "was": 50,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/sidewinder-football-jersey-mens-jersey-100269178-269178?variant=58351704211804",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269178_166597_FR_Model_eCom.jpg?v=1788526782&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
     "M",
-    "L"
+    "L",
+    "XL"
    ]
   },
   {
@@ -5296,18 +5300,17 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS TANKTOP CRANBERRY RED",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "WMNS BOXER SHORTS BLACK",
+   "detail": "Sizes XS–XL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
-   "category": "T-shirts",
-   "url": "https://www.6pmseason.com/products/wmns-tanktop-cranberry-red?variant=52049574854923",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6005.jpg?v=1759137845&width=800",
-   "tag": "Statement color",
+   "category": "Shorts",
+   "url": "https://www.6pmseason.com/products/wmns-boxer-shorts-black?variant=52049572331787",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6010.jpg?v=1759138040&width=800",
+   "tag": "Frankfurt streetwear",
    "styles": [
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
@@ -5315,8 +5318,7 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -5360,20 +5362,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sidewinder Football Jersey Men's Jersey",
-   "detail": "Sizes XXS–XL · Men",
+   "name": "ID Football Quarter Zip Women's Top",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 15,
    "was": 50,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-jersey-mens-jersey-100269178-269178?variant=58351704211804",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269178_166597_FR_Model_eCom.jpg?v=1788526782&width=800",
+   "url": "https://www.reebok.eu/products/id-football-1-4-zip-womens-1-4-zip-100267577-267577?variant=58351705424220",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267577_165871_FR_Model_eCom.jpg?v=1787061044&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
     "XXS",
     "XS",
@@ -5481,14 +5483,14 @@
   },
   {
    "brand": "6PM",
-   "name": "WMNS BOXER SHORTS BLACK",
-   "detail": "Sizes XS–XL · Women",
+   "name": "WMNS BOXER SHORTS EVERGREEN",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "6PM",
    "price": 12,
    "was": 24,
    "category": "Shorts",
-   "url": "https://www.6pmseason.com/products/wmns-boxer-shorts-black?variant=52049572331787",
-   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6010.jpg?v=1759138040&width=800",
+   "url": "https://www.6pmseason.com/products/wmns-boxer-shorts-evergreen?variant=52049572135179",
+   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6pm_E-shop6009.jpg?v=1759138052&width=800",
    "tag": "Frankfurt streetwear",
    "styles": [
     "streetwear"
@@ -5499,19 +5501,20 @@
     "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
-   "detail": "Sizes 27–36",
+   "name": "x-tra BAGGY CORD Pants Black",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
-   "price": 27,
+   "price": 29.99,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360545654",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "url": "https://homeboy.eu/products/x-tra-baggy-cord-pants-black?variant=58393899106678",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traBAGGYCordJAMESBROWN-1_2c2a738e-aca8-4367-887b-c1fd06cfc5f0.jpg?v=1791274622&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -5538,70 +5541,6 @@
    "department": "Not specified",
    "sizes": [
     "S"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "ID Football Quarter Zip Women's Top",
-   "detail": "Sizes XXS–XL · Women",
-   "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-1-4-zip-womens-1-4-zip-100267577-267577?variant=58351705424220",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267577_165871_FR_Model_eCom.jpg?v=1787061044&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra BAGGY CORD Pants Black",
-   "detail": "Sizes 22–32",
-   "shop": "HOMEBOY",
-   "price": 29.99,
-   "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-baggy-cord-pants-black?variant=58393899106678",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traBAGGYCordJAMESBROWN-1_2c2a738e-aca8-4367-887b-c1fd06cfc5f0.jpg?v=1791274622&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Aitkin lightweight t-shirt",
-   "detail": "White · Sizes S–M",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "S",
-    "M"
    ]
   },
   {
@@ -5649,14 +5588,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Aitkin lightweight t-shirt",
+   "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
+   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -5664,7 +5603,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -5712,25 +5651,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Loose Wave lightweight t-shirt",
-   "detail": "Black · Sizes XXS–M · Women",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562873530",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
+    "XS"
    ]
   },
   {
@@ -5777,14 +5713,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Icon midweight t-shirt",
-   "detail": "White · Sizes S–L · Women",
+   "name": "Loose Wave lightweight t-shirt",
+   "detail": "Black · Sizes XXS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
+   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562873530",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -5792,8 +5728,10 @@
    ],
    "department": "Women",
    "sizes": [
+    "XXS",
+    "XS",
     "S",
-    "L"
+    "M"
    ]
   },
   {
@@ -5840,22 +5778,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Icon midweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
+   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -5887,12 +5825,12 @@
   {
    "brand": "HOMEBOY",
    "name": "hb. Crew BLACK",
-   "detail": "Sizes XS–S",
+   "detail": "Size S",
    "shop": "HOMEBOY",
    "price": 31.99,
    "was": 79.99,
    "category": "T-shirts",
-   "url": "https://homeboy.eu/products/hb-crew-black-763742?variant=58393859293558",
+   "url": "https://homeboy.eu/products/hb-crew-black-763742?variant=58393859228022",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/HB._Crew_BLACKZeichenflaeche_1.jpg?v=1757678537&width=800",
    "tag": "Skate & baggy",
    "styles": [
@@ -5901,20 +5839,19 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
     "S"
    ]
   },
   {
    "brand": "Dickies",
-   "name": "Dry Ridge lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -5965,13 +5902,13 @@
   {
    "brand": "Dickies",
    "name": "Dry Ridge lightweight t-shirt",
-   "detail": "Light grey · Size S",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853a281-grey?variant=45766527320250",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853A28-1_0e4ee0e8-a776-4f36-a3b6-0c6450d673e8.jpg?v=1779221415&width=800",
+   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -5979,7 +5916,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -6020,14 +5957,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Summerdale lightweight t-shirt",
-   "detail": "Retro indigo · Size S",
+   "name": "Dry Ridge lightweight t-shirt",
+   "detail": "Light grey · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
+   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853a281-grey?variant=45766527320250",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853A28-1_0e4ee0e8-a776-4f36-a3b6-0c6450d673e8.jpg?v=1779221415&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -6077,6 +6014,62 @@
   {
    "brand": "Dickies",
    "name": "Summerdale lightweight t-shirt",
+   "detail": "Retro indigo · Size S",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "S"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Ultra Lo Women's Trainers",
+   "detail": "Sizes 35–42.5 · Women",
+   "shop": "REEBOK",
+   "price": 27,
+   "was": 90,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/ultra-lo-womens-trainers-100260997-260997?variant=58351666626908",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100260997_SLC_eCom.jpg?v=1784819496&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
+   "detail": "Sizes 28–36",
+   "shop": "HOMEBOY",
+   "price": 35.99,
+   "was": 89.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360578422",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Summerdale lightweight t-shirt",
    "detail": "Beige · Size S",
    "shop": "DICKIES",
    "price": 15,
@@ -6102,8 +6095,8 @@
    "price": 27,
    "was": 90,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/ultra-lo-womens-trainers-100260997-260997?variant=58351666626908",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100260997_SLC_eCom.jpg?v=1784819496&width=800",
+   "url": "https://www.reebok.eu/products/ultra-lo-womens-sneakers-100245704-1952?variant=56638182293852",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100245704_SLC_eCom.jpg?v=1770721419&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
