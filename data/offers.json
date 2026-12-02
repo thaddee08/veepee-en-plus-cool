@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:02:44.885Z",
+ "generatedAt": "2026-12-02T14:01:26.619Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,27 +9,27 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 438
+   "found": 425
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 936
+   "found": 869
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 227
+   "found": 240
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 308
+   "found": 307
   },
   {
    "source": "OVERKILL",
    "ok": true,
-   "found": 114
+   "found": 110
   },
   {
    "source": "A.P.C.",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 731
+   "found": 760
   },
   {
    "source": "6PM",
@@ -102,22 +102,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Women's Cropped Tank",
-   "detail": "Size S · Women",
+   "name": "ID Basketball Logo Men's Tank",
+   "detail": "Size XS · Men",
    "shop": "REEBOK",
-   "price": 7,
-   "was": 25,
+   "price": 10,
+   "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-cropped-tank-100241952-11019?variant=55324094759260",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241952_V1.jpg?v=1757061271&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-logo-tank-100242061-3295?variant=55324106522972",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242061_V1.jpg?v=1756323474&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -222,49 +223,53 @@
   },
   {
    "brand": "Dickies",
-   "name": "Two pack boxers",
-   "detail": "Black · Size XS",
+   "name": "Oakport light weight t-shirt",
+   "detail": "Pink · Size XS · Women",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/two-pack-boxers-dk0a4xocblk1-black?variant=45766438551738",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XOCBLK-1_8ddb459c-573d-4fbe-b77f-557466330815.jpg?v=1779221364&width=800",
+   "url": "https://dickies.eu/products/oakport-light-weight-t-shirt-dk0a4y8lk391-pink?variant=45766384091322",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Y8LK39-1_4e5b8365-53fb-4de6-b0c1-5c583f5c362e.jpg?v=1779221326&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Logo Men's Tank",
-   "detail": "Size XS · Men",
+   "name": "ID Basketball 7\" 2-In-1 Shorts",
+   "detail": "Sizes XS–XXL · Men",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-logo-tank-100242061-3295?variant=55324106522972",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242061_V1.jpg?v=1756323474&width=800",
-   "tag": "Street edit",
+   "price": 16,
+   "was": 55,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242043-3319?variant=55324102295900",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143693-100242043_04Large2.jpg?v=1758205419&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Men",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "Nike",
    "name": "Nike Wmns Rejuven 8 OG SE",
-   "detail": "Black / Muslin / Rust Factor · Sizes 35.5–40.5 · Women",
+   "detail": "Black / Muslin / Rust Factor · Sizes 35.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 45,
    "was": 149,
@@ -298,22 +303,26 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Wmns T90",
-   "detail": "Sizes 37.5–38.5 · Unisex",
+   "brand": "Jordan",
+   "name": "Track Pant",
+   "detail": "Size S · Unisex",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 120,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-t90-ih2314-002-black-cocnut-milk-gum-dark-brown?variant=55191576641916",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2314-002_1_a80fcad4-3d75-44b4-9306-0a2e5f34360b.jpg?v=1747041858&width=800",
-   "tag": "Nike pick",
+   "price": 90,
+   "was": 300,
+   "category": "Trousers",
+   "url": "https://www.overkillshop.com/products/jordan-off-white-x-air-jordan-track-pant-cv3445-361-forest-green-phantom-black-black?variant=42984141422783",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/cv3445-361_1.jpg?v=1716002362&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "utility"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "S"
+   ]
   },
   {
    "brand": "Armedangels",
@@ -359,34 +368,34 @@
   },
   {
    "brand": "Dickies",
-   "name": "Oakport light weight t-shirt",
-   "detail": "Pink · Size XS · Women",
+   "name": "Mapleton light weight t-shirt",
+   "detail": "Plum · Size XS",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/oakport-light-weight-t-shirt-dk0a4y8lk391-pink?variant=45766384091322",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Y8LK39-1_4e5b8365-53fb-4de6-b0c1-5c583f5c362e.jpg?v=1779221326&width=800",
+   "url": "https://dickies.eu/products/mapleton-light-weight-t-shirt-dk0a4xdbmr01-violet?variant=45766300270778",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBMR0-1_a4ed5de5-3873-4f29-9c53-d6a4552cdf78.jpg?v=1779221310&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Short Sleeve Vector Men's T-Shirt",
-   "detail": "Sizes XS–S · Men",
+   "name": "ID Basketball 7\" 2-In-1 Shorts",
+   "detail": "Sizes S–XXL · Men",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-short-sleeve-vector-mens-t-shirt-100269026-269026?variant=58180139221340",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269026_166543_FR_Model_eCom.jpg?v=1783093398&width=800",
+   "price": 16,
+   "was": 55,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242041-3295?variant=55324103016796",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242041_V1.jpg?v=1756827330&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -394,8 +403,11 @@
    ],
    "department": "Men",
    "sizes": [
-    "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -418,14 +430,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Total 90",
-   "detail": "Size 11.5 · Men",
+   "name": "Nike TOTAL 90 PRM TIEMPO",
+   "detail": "Sizes 8–13 · Men",
    "shop": "AFEW",
-   "price": 33,
-   "was": 109.99,
+   "price": 40.99,
+   "was": 119.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-total-90-mink-brown-white-racer-blue?variant=52247511728394",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-total-90-mink-brown-white-racer-blue-hq2851-202-footwear_20_3E_20sneaker.jpg?v=1765368045&width=800",
+   "url": "https://www.afew-store.com/products/nike-total-90-prm-tiempo-black-red-sepia-black?variant=52266779312394",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-total-90-prm-tiempo-black-red-sepia-black-io8712-001-footwear_20_3E_20sneaker.jpg?v=1765786893&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -436,20 +448,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Clogposite",
-   "detail": "Sizes 40.5–42.5 · Men",
+   "name": "Wmns T90",
+   "detail": "Sizes 37.5–38.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 50,
-   "was": 139,
+   "price": 40,
+   "was": 120,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343485820",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ4478-100_1.jpg?v=1749052591&width=800",
+   "url": "https://www.overkillshop.com/products/nike-wmns-t90-ih2314-002-black-cocnut-milk-gum-dark-brown?variant=55191576641916",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2314-002_1_a80fcad4-3d75-44b4-9306-0a2e5f34360b.jpg?v=1747041858&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -496,48 +508,41 @@
   },
   {
    "brand": "Dickies",
-   "name": "Mapleton light weight t-shirt",
-   "detail": "Plum · Size XS",
+   "name": "Maple Valley mid weight t-shirt",
+   "detail": "Olive green · Size XL · Women",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/mapleton-light-weight-t-shirt-dk0a4xdbmr01-violet?variant=45766300270778",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBMR0-1_a4ed5de5-3873-4f29-9c53-d6a4552cdf78.jpg?v=1779221310&width=800",
+   "url": "https://dickies.eu/products/maple-valley-mid-weight-t-shirt-dk0a4xpol191-green?variant=45766297256122",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XPOL19-1_5db301b8-78ec-42a7-b12e-d87575ca86b8.jpg?v=1779221339&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "XL"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Colorblocked Woven Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
+   "detail": "Sizes 22–26.5 · Kids",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-colorblocked-woven-short-100254716-11019?variant=56638262313308",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254716_155497_FR_Model_eCom.jpg?v=1773330671&width=800",
+   "price": 19,
+   "was": 65,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789201244",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -561,14 +566,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike TOTAL 90 PRM TIEMPO",
-   "detail": "Sizes 8–13 · Men",
+   "name": "Nike Daybreak Suede SP",
+   "detail": "Size 10 · Men",
    "shop": "AFEW",
-   "price": 40.99,
-   "was": 119.99,
+   "price": 38.99,
+   "was": 109.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-total-90-prm-tiempo-black-red-sepia-black?variant=52266779312394",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-total-90-prm-tiempo-black-red-sepia-black-io8712-001-footwear_20_3E_20sneaker.jpg?v=1765786893&width=800",
+   "url": "https://www.afew-store.com/products/nike-dbreak-sde-sp-hyper-royal-photon-dust-sail-pale-ivory?variant=52603977859338",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-dbreak-sde-sp-hyper-royal-photon-dust-sail-pale-ivory-iq0635-400-footwear_20_3E_20sneaker.jpg?v=1795511171&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -579,22 +584,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Wmns Air Max Muse SE",
-   "detail": "Sizes 37.5–40 · Women",
+   "name": "Clogposite",
+   "detail": "Sizes 40.5–42.5 · Men",
    "shop": "OVERKILL",
-   "price": 60,
-   "was": 159,
+   "price": 50,
+   "was": 139,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-air-max-muse-se-ib4396-001-black-metallic-silver-bright-crimson?variant=55573519892860",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4396-001_1.jpg?v=1753875142&width=800",
-   "tag": "Retro find",
+   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343485820",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ4478-100_1.jpg?v=1749052591&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
@@ -641,34 +644,34 @@
   },
   {
    "brand": "Dickies",
-   "name": "Maple Valley mid weight t-shirt",
-   "detail": "Olive green · Size XL · Women",
+   "name": "Mapleton lightweight t-shirt",
+   "detail": "Retro indigo · Size XS",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/maple-valley-mid-weight-t-shirt-dk0a4xpol191-green?variant=45766297256122",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XPOL19-1_5db301b8-78ec-42a7-b12e-d87575ca86b8.jpg?v=1779221339&width=800",
+   "url": "https://dickies.eu/products/mapleton-lightweight-t-shirt-dk0a4xdbri21-blue?variant=45766476824762",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBRI2-1_1cf83104-e112-45cf-9093-c0666bfb4c7c.jpg?v=1779221432&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XL"
+    "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Freshman Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "ID Train 5\" Woven Men's Shorts",
+   "detail": "Size XL · Men",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/freshman-t-shirt-100253065-3268?variant=56698440647004",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253065_153947_FR_Model_eCom.jpg?v=1770887973&width=800",
+   "price": 18,
+   "was": 60,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -676,10 +679,7 @@
    ],
    "department": "Men",
    "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
+    "XL"
    ]
   },
   {
@@ -704,37 +704,38 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Daybreak Suede SP",
-   "detail": "Size 10 · Men",
+   "name": "Nike WMNS Air Superfly",
+   "detail": "Size 7 · Women",
    "shop": "AFEW",
-   "price": 38.99,
-   "was": 109.99,
+   "price": 39.99,
+   "was": 99.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-dbreak-sde-sp-hyper-royal-photon-dust-sail-pale-ivory?variant=52603977859338",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-dbreak-sde-sp-hyper-royal-photon-dust-sail-pale-ivory-iq0635-400-footwear_20_3E_20sneaker.jpg?v=1795511171&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-superfly-black-sail?variant=52389698928906",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-superfly-black-sail-hq7955-001-footwear_20_3E_20sneaker.jpg?v=1768298871&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "W LD-1000",
+   "name": "Wmns Air Max Muse SE",
    "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 99,
+   "price": 60,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-ld-1000-hf3227-702-desert-ochre-hyper-royal-white?variant=55581171745148",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-702_1.jpg?v=1753972670&width=800",
+   "url": "https://www.overkillshop.com/products/nike-wmns-air-max-muse-se-ib4396-001-black-metallic-silver-bright-crimson?variant=55573519892860",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4396-001_1.jpg?v=1753875142&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -783,13 +784,13 @@
   {
    "brand": "Dickies",
    "name": "Mapleton lightweight t-shirt",
-   "detail": "Retro indigo · Size XS",
+   "detail": "Cypress · Size XS",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/mapleton-lightweight-t-shirt-dk0a4xdbri21-blue?variant=45766476824762",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBRI2-1_1cf83104-e112-45cf-9093-c0666bfb4c7c.jpg?v=1779221432&width=800",
+   "url": "https://dickies.eu/products/mapleton-lightweight-t-shirt-dk0a4xdbk721-green?variant=45766474956986",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBK72-1_8281b135-54ef-45df-9500-4373a93b15e6.jpg?v=1779221425&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -802,25 +803,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Heritage Cut & Sew T-Shirt",
-   "detail": "Sizes XS–M · Men",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–38 · Kids",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/heritage-cut-sew-t-shirt-100256516-1714?variant=56698421969244",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256516_156188_FR_Model_eCom.jpg?v=1770922284&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Jordan",
@@ -843,32 +840,32 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Air Superfly",
-   "detail": "Size 7 · Women",
+   "name": "Nike SHOX R4 QS",
+   "detail": "Sizes 4.5–9.5 · Men",
    "shop": "AFEW",
-   "price": 39.99,
-   "was": 99.99,
+   "price": 87.99,
+   "was": 159.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-air-superfly-black-sail?variant=52389698928906",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-superfly-black-sail-hq7955-001-footwear_20_3E_20sneaker.jpg?v=1768298871&width=800",
+   "url": "https://www.afew-store.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52450134032650",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-shox-r4-qs-natural-net-metallic-silver-io4544-100-footwear_20_3E_20sneaker.jpg?v=1769296168&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Nike",
    "name": "W LD-1000",
-   "detail": "Sizes 37.5–38.5 · Women",
+   "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
    "price": 40,
    "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-hf3227-401-university-blue-safety-orange-sail-black?variant=55526926582140",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-401_1.jpg?v=1752498422&width=800",
+   "url": "https://www.overkillshop.com/products/nike-w-ld-1000-hf3227-702-desert-ochre-hyper-royal-white?variant=55581171745148",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-702_1.jpg?v=1753972670&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -881,7 +878,7 @@
   {
    "brand": "Armedangels",
    "name": "MAARK STRICK-OVERSHIRT",
-   "detail": "steel melange · Size S · Men",
+   "detail": "steel melange · Sizes S–L · Men",
    "shop": "ARMEDANGELS",
    "price": 149.9,
    "was": 259.9,
@@ -894,7 +891,8 @@
    ],
    "department": "Men",
    "sizes": [
-    "S"
+    "S",
+    "L"
    ]
   },
   {
@@ -923,50 +921,43 @@
   },
   {
    "brand": "Dickies",
-   "name": "Mapleton lightweight t-shirt",
-   "detail": "Cypress · Sizes XS–S",
+   "name": "Maple Valley light weight t-shirt",
+   "detail": "Peach brulee · Sizes XS–XL · Women",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/mapleton-lightweight-t-shirt-dk0a4xdbk721-green?variant=45766474956986",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4XDBK72-1_8281b135-54ef-45df-9500-4373a93b15e6.jpg?v=1779221425&width=800",
+   "url": "https://dickies.eu/products/maple-valley-light-weight-t-shirt-dk0a4zaok731-pink?variant=45766299713722",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4ZAOK73-1_e4192c21-49b4-419f-b5fa-d5c569859f55.jpg?v=1779221311&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
-    "S"
+    "M",
+    "XL"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Sidewinder Football Crop Collared Women's Jersey",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–36.5 · Kids",
    "shop": "REEBOK",
-   "price": 13,
-   "was": 45,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-crop-collared-jersey-womens-jersey-100269171-269171?variant=58351681143132",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269171_166593_Head_FR_Model_eCom.jpg?v=1791384259&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -990,36 +981,37 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike SHOX R4 QS",
-   "detail": "Sizes 4.5–9.5 · Men",
+   "name": "Nike WMNS Shox TL",
+   "detail": "Sizes 7–7.5 · Women",
    "shop": "AFEW",
-   "price": 87.99,
-   "was": 159.99,
+   "price": 98.99,
+   "was": 179.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52450134032650",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-shox-r4-qs-natural-net-metallic-silver-io4544-100-footwear_20_3E_20sneaker.jpg?v=1769296168&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-black-black-cave-stone?variant=52695823483146",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-black-black-cave-stone-hm9612-010-footwear_20_3E_20sneaker.jpg?v=1773228522&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Wmns Field General",
-   "detail": "Sizes 37.5–38 · Women",
+   "name": "W LD-1000",
+   "detail": "Sizes 37.5–38.5 · Women",
    "shop": "OVERKILL",
    "price": 40,
    "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-field-general-hj6000-300-malachite-soft-pearl-gum-dark-brown?variant=55181390020988",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ6000-300_1.jpg?v=1747132703&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-hf3227-401-university-blue-safety-orange-sail-black?variant=55526926582140",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-401_1.jpg?v=1752498422&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
    "department": "Women",
    "sizes": []
@@ -1069,13 +1061,13 @@
   {
    "brand": "Dickies",
    "name": "Maple Valley light weight t-shirt",
-   "detail": "Peach brulee · Sizes XS–XL · Women",
+   "detail": "Burgundy · Sizes XXS–S · Women",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/maple-valley-light-weight-t-shirt-dk0a4zaok731-pink?variant=45766299713722",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4ZAOK73-1_e4192c21-49b4-419f-b5fa-d5c569859f55.jpg?v=1779221311&width=800",
+   "url": "https://dickies.eu/products/maple-valley-light-weight-t-shirt-dk0a4zaol161-red?variant=45766297878714",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4ZAOL16-1_6732ef06-9b7e-4f2f-bd96-96c20f2c58a7.jpg?v=1779221345&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -1083,35 +1075,27 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "M",
-    "XL"
+    "XXS",
+    "S"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Sidewinder Football 6\" Women's Shorts",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Court Advance Surge Women's Sneakers",
+   "detail": "Sizes 36–41 · Women",
    "shop": "REEBOK",
-   "price": 13,
-   "was": 45,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-6-short-womens-shorts-100273532-273532?variant=58351719940444",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100273532_166589_FR_Model_eCom.jpg?v=1784897852&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844841820",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
    "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -1134,14 +1118,32 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Shox TL",
-   "detail": "Sizes 7–7.5 · Women",
+   "name": "Nike AIR MAX 95 Big Bubble Woven",
+   "detail": "Sizes 8–12.5 · Men",
    "shop": "AFEW",
-   "price": 98.99,
-   "was": 179.99,
+   "price": 109.99,
+   "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-black-black-cave-stone?variant=52695823483146",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-black-black-cave-stone-hm9612-010-footwear_20_3E_20sneaker.jpg?v=1773228522&width=800",
+   "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1796135707&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Wmns Field General",
+   "detail": "Sizes 37.5–38 · Women",
+   "shop": "OVERKILL",
+   "price": 40,
+   "was": 99,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-wmns-field-general-hj6000-300-malachite-soft-pearl-gum-dark-brown?variant=55181390020988",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ6000-300_1.jpg?v=1747132703&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1151,41 +1153,21 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "T90",
-   "detail": "Size 40 · Unisex",
-   "shop": "OVERKILL",
-   "price": 45,
-   "was": 110,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-t90-hq2851-100-white-black-gym-red?variant=55539362791804",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
    "brand": "Armedangels",
-   "name": "NEUES GESTREIFTES IDAARA T-SHIRT",
-   "detail": "white-black · Sizes XS–S",
+   "name": "BALBAA PREMIUM STRICKPULLOVER",
+   "detail": "true camel · Size S · Women",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/neues-gestreiftes-idaara-t-shirt?variant=57403238547781",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009448-307_111.jpg?v=1791813605&width=800",
+   "price": 119.9,
+   "was": 189.9,
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/balbaa-premium-true-camel?variant=55715229204805",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008032-3231_111.jpg?v=1791813603&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
     "S"
    ]
   },
@@ -1199,148 +1181,6 @@
    "category": "Trousers",
    "url": "https://homeboy.eu/products/x-tra-work-pants-washed-blue-tab?variant=58394365067638",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA0700-81x-traWORKPantsDenimWASHEDBLUEFLAT_1.png?v=1722409699&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Maple Valley light weight t-shirt",
-   "detail": "Burgundy · Sizes XXS–S · Women",
-   "shop": "DICKIES",
-   "price": 12.5,
-   "was": 25,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/maple-valley-light-weight-t-shirt-dk0a4zaol161-red?variant=45766297878714",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4ZAOL16-1_6732ef06-9b7e-4f2f-bd96-96c20f2c58a7.jpg?v=1779221345&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "S"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Lux Contour Crop Top",
-   "detail": "Sizes XXS–XXL · Women",
-   "shop": "REEBOK",
-   "price": 13,
-   "was": 45,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/lux-contour-crop-100243230-1315?variant=55324142960988",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/145005-100243230_04Large2.jpg?v=1758203176&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Superfly",
-   "detail": "Cinnamon / Pony / Burgundy Crush / Black · Size 40 · Unisex",
-   "shop": "ASPHALTGOLD",
-   "price": 38,
-   "was": 99,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-cinnamon-pony-burgundy-crush-black?variant=52838574752011",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/AvIh5RZbZsjCUOXsIf79-HQ7955-202-Nike-Wmns-Air-Superfly-Cinnamon-Pony-Burgundy-Crush-Black-os-1.jpg?v=1770107264&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike AIR MAX 95 Big Bubble Woven",
-   "detail": "Sizes 8–12.5 · Men",
-   "shop": "AFEW",
-   "price": 109.99,
-   "was": 199.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1796075118&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "W Air Superfly",
-   "detail": "Sizes 36.5–38 · Unisex",
-   "shop": "OVERKILL",
-   "price": 45,
-   "was": 99,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-air-superfly-hq79555-200-ale-brown-team-red-treeline?variant=55380946321788",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ7955-200_1.jpg?v=1752244054&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Armedangels",
-   "name": "NEUES GESTREIFTES IDAARA T-SHIRT",
-   "detail": "white-black · Sizes XS–S · Women",
-   "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/neues-gestreiftes-idaara-t-shirt-white-black?variant=57403238547781",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009448-307_111.jpg?v=1791813605&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim WASHED GREY TAB",
-   "detail": "Size 24",
-   "shop": "HOMEBOY",
-   "price": 29.99,
-   "was": 99.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-grey-tab?variant=58394347143542",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085x-traMONSTERDenimWASHEDGREYfront_resized.jpg?v=1761823521&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1373,52 +1213,46 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball 7\" 2-In-1 Shorts",
-   "detail": "Sizes XS–XXL · Men",
+   "name": "Club C Revenge Women's Sneakers",
+   "detail": "Sizes 35.5–42 · Women",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242043-3319?variant=55324102295900",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143693-100242043_04Large2.jpg?v=1758205419&width=800",
+   "price": 33,
+   "was": 110,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/club-c-revenge-womens-sneakers-100246147-4267?variant=56776515682652",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100246147_SLC_eCom.jpg?v=1782396661&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "Jordan",
-   "name": "Nike Wmns Jordan Pointe",
-   "detail": "Metallic Silver / Photon Dust / Smoke Grey · Sizes 36–43 · Women",
-   "shop": "ASPHALTGOLD",
-   "price": 47,
-   "was": 119,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-metallic-silver-photon-dust-smoke-grey?variant=52987057963275",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ynfrj47e0ac-IB8597-002_Nike_Wmns-Jordan-Pointe-Metallic-Silver-Photon-Dust-Smoke-Grey_os-1.jpg?v=1774452090&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
+   "name": "Nike Wmns Air Superfly",
+   "detail": "Cinnamon / Pony / Burgundy Crush / Black · Sizes 40–42 · Unisex",
+   "shop": "ASPHALTGOLD",
+   "price": 38,
+   "was": 99,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-cinnamon-pony-burgundy-crush-black?variant=52838574752011",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/AvIh5RZbZsjCUOXsIf79-HQ7955-202-Nike-Wmns-Air-Superfly-Cinnamon-Pony-Burgundy-Crush-Black-os-1.jpg?v=1770107264&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
    "name": "Nike LeBron XXIII 'LeBronto'",
-   "detail": "Sizes 8.5–11 · Men",
+   "detail": "Sizes 8.5–10.5 · Men",
    "shop": "AFEW",
    "price": 109.99,
    "was": 199.99,
@@ -1436,61 +1270,55 @@
   },
   {
    "brand": "Nike",
-   "name": "Icon Cortez Wristlet",
-   "detail": "Unisex",
+   "name": "T90",
+   "detail": "Size 40 · Unisex",
    "shop": "OVERKILL",
-   "price": 17,
-   "was": 34,
-   "category": "Accessories",
-   "url": "https://www.overkillshop.com/products/nike-icon-cortez-wristlet-n-100-9739-175-white-varsity-royal-varsity-red?variant=43470949253311",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/N-100-9739-175-OS_1.jpg?v=1719153661&width=800",
-   "tag": "Nike pick",
+   "price": 45,
+   "was": 110,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-t90-hq2851-100-white-black-gym-red?variant=55539362791804",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "GMT DYE RIPP-SHORTS",
-   "detail": "washed berry · Sizes XS–XXL · Women",
+   "name": "LEOPARD SOCKEN",
+   "detail": "marina blue · Size 39 · Unisex",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 44.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts-washed-berry?variant=57299180847429",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-3563_111.jpg?v=1791813609&width=800",
-   "tag": "Conscious basics",
+   "price": 9.9,
+   "was": 14.9,
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/leopard-socks-marina-blue?variant=56485832589637",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008490-3429_511.jpg?v=1791813436&width=800",
+   "tag": "Statement color",
    "styles": [
-    "minimal"
+    "minimal",
+    "statement"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Unisex",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra CARGO PANTS Olive TAB",
-   "detail": "Sizes 26–30",
+   "name": "x-tra MONSTER Denim WASHED GREY TAB",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 29.99,
    "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive-tab?variant=58393874104694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
-   "tag": "Utility pick",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-grey-tab?variant=58394347143542",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085x-traMONSTERDenimWASHEDGREYfront_resized.jpg?v=1761823521&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
@@ -1517,38 +1345,32 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball 7\" 2-In-1 Shorts",
-   "detail": "Sizes S–XXL · Men",
+   "name": "Club C 85 Vintage Women's Sneakers",
+   "detail": "Sizes 35.5–40 · Women",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-7-2-in-1-shorts-100242041-3295?variant=55324103016796",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242041_V1.jpg?v=1756827330&width=800",
+   "price": 33,
+   "was": 110,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/club-c-85-vintage-womens-sneakers-100244925-4126?variant=56698405519708",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244925_SLC_eCom.jpg?v=1772729135&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Women",
+   "sizes": []
   },
   {
    "brand": "Jordan",
    "name": "Nike Wmns Jordan Pointe",
-   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–40.5 · Women",
+   "detail": "Metallic Silver / Photon Dust / Smoke Grey · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
    "price": 47,
    "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-metallic-silver-photon-dust-smoke-grey?variant=52987057963275",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ynfrj47e0ac-IB8597-002_Nike_Wmns-Jordan-Pointe-Metallic-Silver-Photon-Dust-Smoke-Grey_os-1.jpg?v=1774452090&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -1578,14 +1400,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Gato",
-   "detail": "Size 47 · Unisex",
+   "name": "W Air Superfly",
+   "detail": "Sizes 36.5–38 · Unisex",
    "shop": "OVERKILL",
-   "price": 55,
-   "was": 109,
+   "price": 45,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-gato-hq6020-400-coastal-blue-white-gum-light-brown?variant=54875123319164",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ6020-400_1.jpg?v=1737543832&width=800",
+   "url": "https://www.overkillshop.com/products/nike-w-air-superfly-hq79555-200-ale-brown-team-red-treeline?variant=55380946321788",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ7955-200_1.jpg?v=1752244054&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1596,34 +1418,32 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GMT DYE RIPP-TOP",
-   "detail": "washed berry · Size M · Women",
+   "name": "LEOPARD SOCKS",
+   "detail": "marina blue · Size 39",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/gmt-dye-ripp-top-washed-berry?variant=57299195691333",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008416-3563_111.jpg?v=1791813383&width=800",
-   "tag": "Sport edit",
+   "price": 9.9,
+   "was": 14.9,
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/leopard-socks?variant=56485832589637",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008490-3429_511.jpg?v=1791813436&width=800",
+   "tag": "Statement color",
    "styles": [
     "minimal",
-    "sport"
+    "statement"
    ],
-   "department": "Women",
-   "sizes": [
-    "M"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra ALIEN Cargo Cord Black TAB",
-   "detail": "Sizes 22–24",
+   "name": "x-tra CARGO PANTS Olive TAB",
+   "detail": "Sizes 26–30",
    "shop": "HOMEBOY",
-   "price": 32.99,
-   "was": 109.98,
+   "price": 29.99,
+   "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-alien-cargo-cord-black?variant=58630058639734",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200951_Product.jpg?v=1701963884&width=800",
+   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive-tab?variant=58393874104694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
    "tag": "Utility pick",
    "styles": [
     "skate",
@@ -1656,41 +1476,37 @@
   },
   {
    "brand": "Reebok",
-   "name": "Athlete Speed 2-in-1 High Rise 5\" Women's Shorts",
-   "detail": "Sizes XS–XL · Women",
+   "name": "Club C Bulc CLN Sneakers",
+   "detail": "Sizes 39–44.5 · Unisex",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/athlete-speed-2-in-1-high-rise-5-womens-shorts-100270738-270738?variant=58180140400988",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100270738_167361_FR_Model_eCom.jpg?v=1783095208&width=800",
+   "price": 33,
+   "was": 110,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986428252",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "XL"
-   ]
+   "department": "Unisex",
+   "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Black / Hemp · Size 36.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Jordan Pointe",
+   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 52,
-   "was": 129,
+   "price": 47,
+   "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -1716,61 +1532,57 @@
   },
   {
    "brand": "Nike",
-   "name": "Total90 Shox Magia",
-   "detail": "Sizes 37.5–40 · Women",
+   "name": "Icon Cortez Wristlet",
+   "detail": "Unisex",
    "shop": "OVERKILL",
-   "price": 80,
-   "was": 149,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-002-black-spinach-green-yellow-diamond-black?variant=57217643676028",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-002_1.jpg?v=1785484741&width=800",
-   "tag": "Retro find",
+   "price": 17,
+   "was": 34,
+   "category": "Accessories",
+   "url": "https://www.overkillshop.com/products/nike-icon-cortez-wristlet-n-100-9739-175-white-varsity-royal-varsity-red?variant=43470949253311",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/N-100-9739-175-OS_1.jpg?v=1719153661&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "GMT DYE RIPP-SHORTS",
-   "detail": "space steel · Sizes XS–XXL · Women",
+   "name": "NEUES GESTREIFTES IDAARA T-SHIRT",
+   "detail": "white-black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts-space-steel?variant=57299180585285",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-2682_111.jpg?v=1791813512&width=800",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/neues-gestreiftes-idaara-t-shirt?variant=57403238547781",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009448-307_111.jpg?v=1791813605&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "S"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord UBOOT TAB",
-   "detail": "Size 24",
+   "name": "x-tra ALIEN Cargo Cord Black TAB",
+   "detail": "Sizes 22–24",
    "shop": "HOMEBOY",
-   "price": 33,
-   "was": 109.99,
+   "price": 32.99,
+   "was": 109.98,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot-tab?variant=58393916703094",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-alien-cargo-cord-black?variant=58630058639734",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200951_Product.jpg?v=1701963884&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
@@ -1797,42 +1609,36 @@
   },
   {
    "brand": "Reebok",
-   "name": "RBK.Basketball Woven Shorts",
-   "detail": "Sizes XS–L · Unisex",
+   "name": "DMX Comfort+ Classic Sneakers",
+   "detail": "Sizes 35–45.5 · Unisex",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/rbk-b-woven-short-100256704-4514?variant=56981074674012",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256704_156356_FR_Model_eCom.jpg?v=1773404514&width=800",
+   "price": 36,
+   "was": 120,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230757724",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
    "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L"
-   ]
+   "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–45 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Hemp · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 40,
-   "was": 99,
+   "price": 52,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -1858,33 +1664,32 @@
   },
   {
    "brand": "Nike",
-   "name": "Total90 Shox Magia",
-   "detail": "Sizes 37.5–40.5 · Women",
+   "name": "Gato",
+   "detail": "Size 47 · Unisex",
    "shop": "OVERKILL",
-   "price": 80,
-   "was": 149,
+   "price": 55,
+   "was": 109,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-100-white-metallic-silver-black?variant=57217643872636",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-100_1.jpg?v=1785485653&width=800",
-   "tag": "Retro find",
+   "url": "https://www.overkillshop.com/products/nike-gato-hq6020-400-coastal-blue-white-gum-light-brown?variant=54875123319164",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ6020-400_1.jpg?v=1737543832&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA GESTREIFTES RIPP-T-SHIRT",
-   "detail": "white-foam · Sizes XS–XL · Women",
+   "name": "NEUES GESTREIFTES IDAARA T-SHIRT",
+   "detail": "white-black · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-stripes-white-foam?variant=55610322616645",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006916-3560_111.jpg?v=1791813533&width=800",
+   "url": "https://www.armedangels.com/products/neues-gestreiftes-idaara-t-shirt-white-black?variant=57403238547781",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009448-307_111.jpg?v=1791813605&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1893,20 +1698,19 @@
    "department": "Women",
    "sizes": [
     "XS",
-    "S",
-    "XL"
+    "S"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord CHOCOLATE BROWN",
-   "detail": "Size 25",
+   "name": "x-tra MONSTER Cord UBOOT TAB",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-chocolate-brown?variant=58393860604278",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERvs.BAGGYCordCHOCOLATEBROWN-43_1_bb55e197-5fc4-450b-b486-a6a4d3d45287.jpg?v=1756809945&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot-tab?variant=58393916703094",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1918,7 +1722,7 @@
   {
    "brand": "Dickies",
    "name": "Racer top",
-   "detail": "Beige · Sizes XXS–XL · Women",
+   "detail": "Beige · Sizes XXS–XS · Women",
    "shop": "DICKIES",
    "price": 12.5,
    "was": 25,
@@ -1933,44 +1737,42 @@
    "department": "Women",
    "sizes": [
     "XXS",
-    "XS",
-    "XL"
+    "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Smash Edge Junior Trainers",
-   "detail": "Sizes 34.5–36 · Kids",
+   "name": "Question Golf Shoes",
+   "detail": "Sizes 39–48.5 · Unisex",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
+   "price": 57,
+   "was": 190,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-smash-edge-unisex-sneaker-100221601-2433?variant=55323823866204",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100221601_SLC_eCom.jpg?v=1758552575&width=800",
+   "url": "https://www.reebok.eu/products/question-golf-unisex-shoes-100228246-3810?variant=55281785766236",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100228246_SLC_eCom.jpg?v=1755600583&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Pink Foam / Metallic Silver / Grey Fog · Sizes 36.5–42.5 · Women",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–45 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 54,
-   "was": 129,
+   "price": 40,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
@@ -1995,53 +1797,57 @@
   },
   {
    "brand": "Nike",
-   "name": "Reactx Rejuven8 Slide QS .Swoosh Touch Grass",
-   "detail": "Sizes 37.5–47.5 · Unisex",
+   "name": "Total90 Shox Magia",
+   "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 70,
+   "price": 80,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-reactx-rejuven8-slide-qs-swoosh-touch-grass-ir0459-001-dark-smoke-grey-black-klly-green?variant=56696905892220",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR0459-001_1.jpg?v=1778483138&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-002-black-spinach-green-yellow-diamond-black?variant=57217643676028",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-002_1.jpg?v=1785484741&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA GESTREIFTES T-SHIRT",
-   "detail": "white-very berry · Sizes XS–S · Women",
+   "name": "GMT DYE RIPP-SHORTS",
+   "detail": "washed berry · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-stripes-white-very-berry?variant=55610261635397",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3603_111.jpg?v=1791813466&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts-washed-berry?variant=57299180847429",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-3563_111.jpg?v=1791813609&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord UBOOT",
+   "name": "x-tra MONSTER Cord CHOCOLATE BROWN",
    "detail": "Size 25",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot?variant=58393898484086",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-chocolate-brown?variant=58393860604278",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERvs.BAGGYCordCHOCOLATEBROWN-43_1_bb55e197-5fc4-450b-b486-a6a4d3d45287.jpg?v=1756809945&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2072,38 +1878,43 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
-   "detail": "Sizes 22–26.5 · Kids",
+   "name": "Patch Logo T-Shirt",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
-   "price": 19,
-   "was": 65,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789201244",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
-   "tag": "Retro sport",
+   "price": 12,
+   "was": 32,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082452828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Unisex",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Sprint Sister",
-   "detail": "Linen / Sail / Linen · Sizes 36.5–40.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Pink Foam / Metallic Silver / Grey Fog · Sizes 36.5–42.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 40,
-   "was": 89,
+   "price": 54,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "boho"
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2128,34 +1939,33 @@
   },
   {
    "brand": "Nike",
-   "name": "W LD-1000 SE",
-   "detail": "Sizes 40–41 · Women",
+   "name": "Total90 Shox Magia",
+   "detail": "Sizes 37.5–40.5 · Women",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 69,
+   "price": 80,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-se-ih2128-800-ember-glow-beyond-pink-sail-alabaster?variant=55526925861244",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2128-800_1.jpg?v=1752498649&width=800",
+   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-100-white-metallic-silver-black?variant=57217643872636",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-100_1.jpg?v=1785485653&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA GESTREIFTES T-SHIRT",
-   "detail": "white-silver melange · Size XS · Women",
+   "name": "GMT DYE RIPP-TOP",
+   "detail": "washed berry · Size M · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-stripes-white-silver-melange?variant=55610259931461",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3279_111.jpg?v=1791813628&width=800",
+   "url": "https://www.armedangels.com/products/gmt-dye-ripp-top-washed-berry?variant=57299195691333",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008416-3563_111.jpg?v=1791813383&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -2163,19 +1973,19 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "M"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord OLIVE TAB",
+   "name": "x-tra MONSTER Cord UBOOT",
    "detail": "Size 25",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-olive-tab?variant=58095435776374",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1001-83X-TRAMONSTERCordOLIVE_2_e4d6a12b-80bd-4270-88c0-08d824799c68.png?v=1702900053&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot?variant=58393898484086",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2208,14 +2018,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Lux Peached Women's Biker Shorts",
+   "name": "ID Basketball Mesh Women's Top",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 19,
-   "was": 65,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/lux-peached-womens-biker-shorts-100269221-269221?variant=58180158521692",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100269221_F_Model_eCom.jpg?v=1784216635&width=800",
+   "price": 15,
+   "was": 38,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/street-sport-washed-jogger-pants-100254859-11019?variant=56776568766812",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254859_155567_FR_Model_eCom.jpg?v=1771597521&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2233,20 +2043,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
+   "name": "Nike Wmns Sprint Sister",
+   "detail": "Linen / Sail / Linen · Sizes 36.5–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 58,
-   "was": 129,
+   "price": 40,
+   "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "statement"
+    "boho"
    ],
    "department": "Women",
    "sizes": []
@@ -2260,7 +2070,7 @@
    "was": 194.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-air-max-95-big-bubble-cargo-khaki-medium-olive-black?variant=52477140500746",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-cargo-khaki-medium-olive-black-ih1413-300-footwear_20_3E_20sneaker.jpg?v=1796048720&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-cargo-khaki-medium-olive-black-ih1413-300-footwear_20_3E_20sneaker.jpg?v=1796204903&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2271,14 +2081,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Gato",
-   "detail": "Sizes 37.5–42.5 · Unisex",
+   "name": "Reactx Rejuven8 Slide QS .Swoosh Touch Grass",
+   "detail": "Sizes 37.5–47.5 · Unisex",
    "shop": "OVERKILL",
    "price": 40,
-   "was": 69,
+   "was": 70,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-gato-ib8509-001-black-varsity-maize-white-gum-dark-brown?variant=55261173350780",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB8509-001_1.jpg?v=1748326804&width=800",
+   "url": "https://www.overkillshop.com/products/nike-reactx-rejuven8-slide-qs-swoosh-touch-grass-ir0459-001-dark-smoke-grey-black-klly-green?variant=56696905892220",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR0459-001_1.jpg?v=1778483138&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2289,33 +2099,38 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GMT DYE RIPP-TOP",
-   "detail": "washed berry · Size M",
+   "name": "GMT DYE RIPP-SHORTS",
+   "detail": "space steel · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/gmt-dye-ripp-top?variant=57299195691333",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008416-2682_111.jpg?v=1791813558&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts-space-steel?variant=57299180585285",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-2682_111.jpg?v=1791813512&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "M"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER 3-D Denim WASHED BLUE",
-   "detail": "Size 24",
+   "name": "x-tra MONSTER Cord OLIVE TAB",
+   "detail": "Size 25",
    "shop": "HOMEBOY",
-   "price": 30,
-   "was": 99.99,
+   "price": 33,
+   "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-3-d-denim-washed-blue?variant=58393943900534",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1864-81x-traMONSTER3-DDenimWASHEDBLUE.jpg?v=1747218173&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-olive-tab?variant=58095435776374",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1001-83X-TRAMONSTERCordOLIVE_2_e4d6a12b-80bd-4270-88c0-08d824799c68.png?v=1702900053&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2346,40 +2161,38 @@
   },
   {
    "brand": "Reebok",
-   "name": "Lux Tee Women's T-Shirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
-   "price": 19,
-   "was": 65,
+   "price": 10,
+   "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/lux-tee-womens-t-shirt-100269235-269235?variant=58180176970076",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269235_166632_FR_Model_eCom.jpg?v=1783094287&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/dreamblend-spacer-vector-track-jacket-100257294-4455?variant=56638289707356",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100257294_142803_FR_Model_eCom.jpg?v=1770922662&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
-    "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "White / Metallic Silver · Sizes 36–40.5 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 59,
+   "price": 58,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868069131",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -2410,56 +2223,57 @@
   },
   {
    "brand": "Nike",
-   "name": "Cryoshot Air Speed M England",
-   "detail": "Sizes 36.5–48.5 · Unisex",
+   "name": "W LD-1000 SE",
+   "detail": "Sizes 40–41 · Women",
    "shop": "OVERKILL",
-   "price": 119,
-   "was": 200,
+   "price": 40,
+   "was": 69,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/palace-x-nike-cryoshot-air-speed-m-england-im0705-001-black-white-crimson?variant=56855332454780",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0702-001_1.jpg?v=1781269156&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-se-ih2128-800-ember-glow-beyond-pink-sail-alabaster?variant=55526925861244",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2128-800_1.jpg?v=1752498649&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "GMT DYE RIPP-SHORTS",
-   "detail": "space steel · Sizes XS–XXL",
+   "name": "KARDAA GESTREIFTES RIPP-T-SHIRT",
+   "detail": "white-foam · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts?variant=57299180585285",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-2682_111.jpg?v=1791813512&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kardaa-stripes-white-foam?variant=55610322616645",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006916-3560_111.jpg?v=1796216036&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
     "S",
-    "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Chino DUST",
-   "detail": "Size 28",
+   "name": "x-tra MONSTER 3-D Denim WASHED BLUE",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 30,
    "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-dust?variant=47925691547927",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-82x-traMONSTERChinoDUST_1.jpg?v=1723129062&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-3-d-denim-washed-blue?variant=58393943900534",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1864-81x-traMONSTER3-DDenimWASHEDBLUE.jpg?v=1747218173&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2492,39 +2306,44 @@
   },
   {
    "brand": "Reebok",
-   "name": "Men's Bonded Pique Polo Shirt",
-   "detail": "Sizes S–M · Men",
+   "name": "ID Cap Sleeve Women's T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 22,
-   "was": 75,
-   "category": "Shirts",
-   "url": "https://www.reebok.eu/products/mens-bonded-pique-polo-shirt-rgms26124c-8948?variant=58852536680796",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100281963_F_Model_eComcopia.jpg?v=1790858715&width=800",
+   "price": 10,
+   "was": 25,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-cap-sleeve-t-shirt-100252978-4455?variant=56638242324828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100252978_153972_FR_Model_eCom.jpg?v=1770250171&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XXS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "White / Metallic Silver · Sizes 36–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 60,
+   "price": 59,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868069131",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2549,56 +2368,53 @@
   },
   {
    "brand": "Nike",
-   "name": "Cryoshot Mercurial Vapor R9 Netherlands",
-   "detail": "Sizes 36–47.5 · Unisex",
+   "name": "Gato",
+   "detail": "Sizes 37.5–42.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 119,
-   "was": 200,
+   "price": 40,
+   "was": 69,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/patta-x-nike-cryoshot-mercurial-vapor-r9-netherlands-im0589-001-metallic-silver-hyper-crimson-black?variant=56855331799420",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0589-001_1.jpg?v=1781269042&width=800",
-   "tag": "Statement color",
+   "url": "https://www.overkillshop.com/products/nike-gato-ib8509-001-black-varsity-maize-white-gum-dark-brown?variant=55261173350780",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB8509-001_1.jpg?v=1748326804&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA T-SHIRT",
-   "detail": "pink mist · Sizes XS–M · Women",
+   "name": "IDAARA GESTREIFTES T-SHIRT",
+   "detail": "white-very berry · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-t-shirt-pink-mist?variant=55099958165829",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005167-3433_111.jpg?v=1791813416&width=800",
+   "url": "https://www.armedangels.com/products/idaara-stripes-white-very-berry?variant=55610261635397",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3603_111.jpg?v=1791813466&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
-   "detail": "Sizes 22–28",
+   "name": "x-tra MONSTER Chino DUST",
+   "detail": "Size 28",
    "shop": "HOMEBOY",
-   "price": 27,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
+   "price": 30,
+   "was": 99.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-dust?variant=47925691547927",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-82x-traMONSTERChinoDUST_1.jpg?v=1723129062&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2629,19 +2445,18 @@
   },
   {
    "brand": "Reebok",
-   "name": "Forge Standard Canvas Skirt Women's Skirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "ID Train DP Women's Tank",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 22,
-   "was": 75,
-   "category": "Skirts",
-   "url": "https://www.reebok.eu/products/workwear-canvas-skirt-womens-skirt-100267596-267596?variant=58351689236828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267596_165928_FR_Model_eCom.jpg?v=1784817482&width=800",
-   "tag": "Skate & work",
+   "price": 10,
+   "was": 25,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-train-dp-womens-tank-100266260-266260?variant=58180138893660",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266260_155556_FR_Model_eCom_4d42f5e2-b641-4f57-9f22-a915fcf24cff.jpg?v=1783090843&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "skate"
+    "retro"
    ],
    "department": "Women",
    "sizes": [
@@ -2650,28 +2465,25 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Shox R4 QS",
-   "detail": "Natural / Net / Metallic Silver · Size 42.5 · Unisex",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 74,
-   "was": 159,
+   "price": 60,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52838077202699",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/v4arknp61ai-IO4544-100_Nike_Shox-R4-QS_Natural-Net-Metallic-Silver_os-1.jpg?v=1769612077&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -2694,19 +2506,18 @@
   },
   {
    "brand": "Nike",
-   "name": "Cryoshot Tiempo 94 Canada",
-   "detail": "Sizes 36–42.5 · Unisex",
+   "name": "Cryoshot Air Speed M England",
+   "detail": "Sizes 36.5–48.5 · Unisex",
    "shop": "OVERKILL",
    "price": 119,
    "was": 200,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nocta-x-nike-cryoshot-tiempo-94-canada-im0703-700-university-gold-black-white?variant=56855333732732",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0703-700_1.jpg?v=1781269254&width=800",
-   "tag": "Statement color",
+   "url": "https://www.overkillshop.com/products/palace-x-nike-cryoshot-air-speed-m-england-im0705-001-black-white-crimson?variant=56855332454780",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0702-001_1.jpg?v=1781269156&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Unisex",
    "sizes": []
@@ -2714,13 +2525,13 @@
   {
    "brand": "Armedangels",
    "name": "IDAARA GESTREIFTES T-SHIRT",
-   "detail": "white-foam · Sizes XS–S · Women",
+   "detail": "white-silver melange · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-stripes-t-shirt-white-foam?variant=55111526940997",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3560_111.jpg?v=1791813676&width=800",
+   "url": "https://www.armedangels.com/products/idaara-stripes-white-silver-melange?variant=55610259931461",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3279_111.jpg?v=1791813628&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -2728,20 +2539,19 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Shorts Moon TAB",
-   "detail": "Sizes 22–34",
+   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2772,37 +2582,46 @@
   },
   {
    "brand": "Reebok",
-   "name": "Ultra Lo Mary Jane Women's Trainers",
-   "detail": "Sizes 35.5–42.5 · Women",
+   "name": "ID 2-Colour Logo Women's T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 22,
-   "was": 75,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/ultra-lo-mary-jane-womens-trainers-100261002-261002?variant=58180127195484",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100261002_SLC_eCom.jpg?v=1783075213&width=800",
-   "tag": "Retro sport",
+   "price": 10,
+   "was": 25,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/reebok-identity-2-color-logo-t-shirt-100241387-1313?variant=55324064153948",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241387_143446_FR_Model_eCom.jpg?v=1770248498&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–37.5 · Unisex",
+   "name": "Nike Shox R4 QS",
+   "detail": "Natural / Net / Metallic Silver · Size 42.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 199,
+   "price": 74,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52838077202699",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/v4arknp61ai-IO4544-100_Nike_Shox-R4-QS_Natural-Net-Metallic-Silver_os-1.jpg?v=1769612077&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
    "department": "Unisex",
    "sizes": []
@@ -2828,60 +2647,52 @@
   },
   {
    "brand": "Nike",
-   "name": "FA England Varsity Jacket",
-   "detail": "Sizes XS–XL · Unisex",
+   "name": "Cryoshot Mercurial Vapor R9 Netherlands",
+   "detail": "Sizes 36–47.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 476,
-   "was": 800,
-   "category": "Jackets",
-   "url": "https://www.overkillshop.com/products/palace-x-nike-fa-england-varsity-jacket-im6636-065-cool-grey-white-bright-crimson?variant=56854737092988",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM6636-065_1.jpg?v=1781171865&width=800",
-   "tag": "Quiet essential",
+   "price": 119,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/patta-x-nike-cryoshot-mercurial-vapor-r9-netherlands-im0589-001-metallic-silver-hyper-crimson-black?variant=56855331799420",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0589-001_1.jpg?v=1781269042&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "minimal"
+    "statement"
    ],
    "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA GESTREIFTES T-SHIRT",
-   "detail": "white-dynamo blue · Sizes XS–S · Women",
+   "name": "GMT DYE RIPP-TOP",
+   "detail": "washed berry · Size M",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-stripes-t-shirt-white-dynamo-blue?variant=55111525499205",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-2688_111.jpg?v=1791813443&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/gmt-dye-ripp-top?variant=57299195691333",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008416-2682_111.jpg?v=1791813558&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "M"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Chino BLACK TAB",
-   "detail": "Sizes 25–26",
+   "name": "x-tra MONSTER Shorts Moon TAB",
+   "detail": "Sizes 22–34",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2912,18 +2723,19 @@
   },
   {
    "brand": "Reebok",
-   "name": "Glitz Corset Women's Corset Top",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 25,
-   "was": 85,
+   "price": 10,
+   "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/glitz-corset-womens-corset-top-100272724-272724?variant=58351722398044",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100272724_168138_FR_Model_eCom.jpg?v=1784889052&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/sadie-2-colour-logo-crw-cropped-ss-tee-100241317-1315?variant=56776560640348",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241317_142803_FR_Model_eCom.jpg?v=1771598859&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
@@ -2932,28 +2744,26 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Silver / Metallic Silver / Black · Sizes 36–40 · Women",
+   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
+   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 62,
-   "was": 129,
+   "price": 95,
+   "was": 199,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2976,54 +2786,57 @@
   },
   {
    "brand": "Nike",
-   "name": "Air Max 95 OG",
-   "detail": "Size 39 · Unisex",
+   "name": "Cryoshot Tiempo 94 Canada",
+   "detail": "Sizes 36–42.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 122,
-   "was": 205,
+   "price": 119,
+   "was": 200,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/levis-x-nike-air-max-95-og-hm4743-001-black-black-anthracite-gym-red?variant=55522341880188",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HM4743-001_1_f546b8c2-b199-4d69-bf49-ce14fbe1ff9f.jpg?v=1758533898&width=800",
-   "tag": "Retro find",
+   "url": "https://www.overkillshop.com/products/nocta-x-nike-cryoshot-tiempo-94-canada-im0703-700-university-gold-black-white?variant=56855333732732",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0703-700_1.jpg?v=1781269254&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
    "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA GESTREIFTES RIPP-T-SHIRT",
-   "detail": "blue glow-tinted navy · Sizes XS–XXL · Women",
+   "name": "GMT DYE RIPP-SHORTS",
+   "detail": "space steel · Sizes XS–XXL",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 44.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-stripes-t-shirt-blue-glow-tinted-navy?variant=55111530676549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006916-3552_111.jpg?v=1791813472&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/gmt-dye-ripp-shorts?variant=57299180585285",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008409-2682_111.jpg?v=1791813512&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
     "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK Pants MOON TAB",
-   "detail": "Sizes 24–29",
+   "name": "x-tra MONSTER Chino BLACK TAB",
+   "detail": "Sizes 25–26",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3054,48 +2867,48 @@
   },
   {
    "brand": "Reebok",
-   "name": "Forge Standard Cropped Canvas Women's Jacket",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "ID Train Women's T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 28,
-   "was": 95,
-   "category": "Jackets",
-   "url": "https://www.reebok.eu/products/workwear-cropped-canvas-jacket-womens-jacket-100267595-267595?variant=58351685009756",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267595_165927_FR_Model_eCom.jpg?v=1784892714&width=800",
-   "tag": "Skate & work",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-train-tee-100254546-4455?variant=56638257987932",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254546_145007_FR_Model_eCom.jpg?v=1773336318&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "skate"
+    "retro"
    ],
    "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
     "S",
     "M",
-    "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
+   "name": "Nike ACG *Lava Flow* Therma-Fit ADV Jacket",
+   "detail": "Safety Orange / Safety Orange / Summit White · Size XL · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 48,
-   "was": 99,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
-   "tag": "Retro find",
+   "price": 119,
+   "was": 249,
+   "category": "Jackets",
+   "url": "https://www.asphaltgold.com/products/nikeacg-lava-flow-thermafit-adv-jacket-safety-orange-safety-orange-summit-white?variant=52459165122827",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/dCtKmov1Tw3pKIkpE5lW-HJ3735-819-Nike-ACG-Lava-Flow-Therma-Fit-ADV-Jacket-Safety-Orange-Safety-Orange-Summit-White-os-1.jpg?v=1761046310&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Unisex",
+   "sizes": [
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
@@ -3117,58 +2930,63 @@
   },
   {
    "brand": "Nike",
-   "name": "NFF Nigeria Fleece Hoodie",
-   "detail": "Sizes XS–S · Unisex",
+   "name": "FA England Varsity Jacket",
+   "detail": "Sizes XS–XL · Unisex",
    "shop": "OVERKILL",
-   "price": 66,
-   "was": 110,
-   "category": "Hoodies",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-hoodie-ir5219-010-black-poison-green-white?variant=56854738633084",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5219-010_1.jpg?v=1781172392&width=800",
-   "tag": "Utility pick",
+   "price": 476,
+   "was": 800,
+   "category": "Jackets",
+   "url": "https://www.overkillshop.com/products/palace-x-nike-fa-england-varsity-jacket-im6636-065-cool-grey-white-bright-crimson?variant=56854737092988",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM6636-065_1.jpg?v=1781171865&width=800",
+   "tag": "Quiet essential",
    "styles": [
     "sport",
     "streetwear",
-    "utility"
+    "minimal"
    ],
    "department": "Unisex",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
    "brand": "Armedangels",
-   "name": "GIANNAA DIFFERENCE T-SHIRT",
-   "detail": "silver melange · Sizes XS–L",
+   "name": "TARJAA T-SHIRT",
+   "detail": "pink mist · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
+   "price": 29.9,
+   "was": 44.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/giannaa-difference-t-shirt-silver-melange?variant=57299198935365",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008420-3215_111.jpg?v=1791813502&width=800",
+   "url": "https://www.armedangels.com/products/tarjaa-t-shirt-pink-mist?variant=55099958165829",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005167-3433_111.jpg?v=1791813416&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
+    "S",
     "M",
     "L"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK PANTS Black TAB",
-   "detail": "Sizes 25–27",
+   "name": "x-tra WORK Pants MOON TAB",
+   "detail": "Sizes 24–29",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3199,21 +3017,314 @@
   },
   {
    "brand": "Reebok",
-   "name": "R400 Trainers",
-   "detail": "Sizes 36–43 · Unisex",
+   "name": "ID Train Blocked Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
-   "price": 28,
-   "was": 95,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/r400-sneakers-100245071-4183?variant=56638192353628",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100245071_SLC_eCom.jpg?v=1770720479&width=800",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/heritage-dance-track-pants-100255207-4509?variant=56638271586652",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255207_155708_FR_Model_eCom.jpg?v=1770922174&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Silver / Metallic Silver / Black · Sizes 36–40.5 · Women",
+   "shop": "ASPHALTGOLD",
+   "price": 62,
+   "was": 129,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Zoom Vomero 5",
+   "detail": "Sizes 4.5–6.5 · Men",
+   "shop": "AFEW",
+   "price": 95.99,
+   "was": 159.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver?variant=52695627890954",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver-im3486-002-footwear_20_3E_20sneaker.jpg?v=1773225341&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Air Max 95 OG",
+   "detail": "Size 39 · Unisex",
+   "shop": "OVERKILL",
+   "price": 122,
+   "was": 205,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/levis-x-nike-air-max-95-og-hm4743-001-black-black-anthracite-gym-red?variant=55522341880188",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HM4743-001_1_f546b8c2-b199-4d69-bf49-ce14fbe1ff9f.jpg?v=1758533898&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
    "department": "Unisex",
    "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "IDAARA GESTREIFTES T-SHIRT",
+   "detail": "white-foam · Sizes XS–S · Women",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 44.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/idaara-stripes-t-shirt-white-foam?variant=55111526940997",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3560_111.jpg?v=1791813676&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra WORK PANTS Black TAB",
+   "detail": "Sizes 25–27",
+   "shop": "HOMEBOY",
+   "price": 27,
+   "was": 89.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Bricklane t-shirt",
+   "detail": "White · Size XS",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0wh1-white?variant=45766131024058",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0WH-1_b4733d25-5d42-4330-9262-4b77d3c89d34.jpg?v=1779221193&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Dynamic Puff Women's T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253619-253619?variant=56638250844508",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253619_154007_FR_Model_eCom.jpg?v=1770912536&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
+   "shop": "ASPHALTGOLD",
+   "price": 48,
+   "was": 99,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Shox TL",
+   "detail": "Sizes 12–14 · Women",
+   "shop": "AFEW",
+   "price": 107.99,
+   "was": 179.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink?variant=52492330467594",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink-iq0273-045-footwear_20_3E_20sneaker.jpg?v=1770020140&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "sport",
+    "streetwear",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "NFF Nigeria Fleece Hoodie",
+   "detail": "Sizes XS–S · Unisex",
+   "shop": "OVERKILL",
+   "price": 66,
+   "was": 110,
+   "category": "Hoodies",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-hoodie-ir5219-010-black-poison-green-white?variant=56854738633084",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5219-010_1.jpg?v=1781172392&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "sport",
+    "streetwear",
+    "utility"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "XS",
+    "S"
+   ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "IDAARA GESTREIFTES T-SHIRT",
+   "detail": "light oatmilk-mars red-dynamo blue · Size S · Women",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 44.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/idaara-stripes-t-shirt-light-oatmilk-mars-red-dynamo-blue?variant=55111526777157",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-3544_111.jpg?v=1791813538&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": [
+    "S"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
+   "detail": "Sizes 22–31",
+   "shop": "HOMEBOY",
+   "price": 24,
+   "was": 79.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "skate",
+    "streetwear",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Tipp City lightweight t-shirt",
+   "detail": "Egret · Size XS",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/tipp-city-lightweight-t-shirt-dk0a8djbc481-white?variant=45766672613562",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DJBC48-1_1487b67f-8244-46cb-82ef-916b884dfacf.jpg?v=1779221466&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Dynamic Puff Women's T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253617-253617?variant=56638250090844",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253617_154007_FR_Model_eCom.jpg?v=1770889480&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "Nike",
@@ -3237,14 +3348,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Zoom Vomero 5",
-   "detail": "Sizes 4.5–6.5 · Men",
+   "name": "Nike LEBRON XXIII 'Shut Up And Dribble'",
+   "detail": "Sizes 11–11.5 · Men",
    "shop": "AFEW",
-   "price": 95.99,
-   "was": 159.99,
+   "price": 119.99,
+   "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver?variant=52695627890954",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver-im3486-002-footwear_20_3E_20sneaker.jpg?v=1773225341&width=800",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-cool-grey-black-cool-grey?variant=52477400482058",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-cool-grey-black-cool-grey-ih1513-002-footwear_20_3E_20sneaker.jpg?v=1795692486&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -3280,157 +3391,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "PIÑAYARN® BLEND BUCKET HAT W",
-   "detail": "dried palm · Unisex",
+   "name": "IDAARA GESTREIFTES T-SHIRT",
+   "detail": "white-dynamo blue · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "Accessories",
-   "url": "https://www.armedangels.com/products/pinayarn®-blend-bucket-hat-w-dried-palm?variant=57299361595717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008799-3562_111.jpg?v=1791813530&width=800",
-   "tag": "Conscious basics",
-   "styles": [
-    "minimal"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
-   "detail": "Sizes 22–31",
-   "shop": "HOMEBOY",
-   "price": 24,
-   "was": 79.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
-   "tag": "Utility pick",
-   "styles": [
-    "skate",
-    "streetwear",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Bricklane t-shirt",
-   "detail": "White · Size XS",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
+   "price": 29.9,
+   "was": 44.9,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0wh1-white?variant=45766131024058",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0WH-1_b4733d25-5d42-4330-9262-4b77d3c89d34.jpg?v=1779221193&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Elevated Athletic Cropped Varsity Women's Bomber Jacket",
-   "detail": "Sizes XS–XXL · Women",
-   "shop": "REEBOK",
-   "price": 79,
-   "was": 265,
-   "category": "Jackets",
-   "url": "https://www.reebok.eu/products/elevated-athletic-cropped-varsity-bomber-womens-bomber-jacket-100266653-266653?variant=58351668658524",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266653_165382_FR_Model_eCom.jpg?v=1784894714&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
-   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Sizes 38.5–40 · Unisex",
-   "shop": "ASPHALTGOLD",
-   "price": 88,
-   "was": 179,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike WMNS Shox TL",
-   "detail": "Sizes 12–14 · Women",
-   "shop": "AFEW",
-   "price": 107.99,
-   "was": 179.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink?variant=52492330467594",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink-iq0273-045-footwear_20_3E_20sneaker.jpg?v=1770020140&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "NFF Nigeria Lightweight Track Pants",
-   "detail": "Sizes XS–M · Unisex",
-   "shop": "OVERKILL",
-   "price": 66,
-   "was": 110,
-   "category": "Trousers",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-pants-iu7645-100-white-black?variant=56854738829692",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7645-100_1.jpg?v=1781172623&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "Armedangels",
-   "name": "PUFFÄRMEL T-SHIRT",
-   "detail": "white · Size XS · Women",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/puffarmel-t-shirt-white?variant=57299235799365",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008474-188_111.jpg?v=1791813632&width=800",
+   "url": "https://www.armedangels.com/products/idaara-stripes-t-shirt-white-dynamo-blue?variant=55111525499205",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006406-2688_111.jpg?v=1791813443&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -3438,7 +3406,8 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -3451,151 +3420,6 @@
    "category": "Shorts",
    "url": "https://homeboy.eu/products/x-tra-monster-chino-shorts-dust-tab?variant=59407348531574",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1400-82_2_636bf907-a236-40c4-b1b4-0dfacb15108c.jpg?v=1723129899&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Tipp City lightweight t-shirt",
-   "detail": "Egret · Size XS",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/tipp-city-lightweight-t-shirt-dk0a8djbc481-white?variant=45766672613562",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DJBC48-1_1487b67f-8244-46cb-82ef-916b884dfacf.jpg?v=1779221466&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Alt Sport Graphic Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
-   "shop": "REEBOK",
-   "price": 12,
-   "was": 40,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/alt-sport-graphic-t-shirt-mens-t-shirt-100267754-267754?variant=58351701557596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267754_166048_FR_Model_eCom.jpg?v=1786523741&width=800",
-   "tag": "Street edit",
-   "styles": [
-    "sport",
-    "retro",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
-   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–L · Unisex",
-   "shop": "ASPHALTGOLD",
-   "price": 44,
-   "was": 89,
-   "category": "Shorts",
-   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Unisex",
-   "sizes": [
-    "S",
-    "L"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike LEBRON XXIII 'Shut Up And Dribble'",
-   "detail": "Sizes 11–11.5 · Men",
-   "shop": "AFEW",
-   "price": 119.99,
-   "was": 199.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-cool-grey-black-cool-grey?variant=52477400482058",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-cool-grey-black-cool-grey-ih1513-002-footwear_20_3E_20sneaker.jpg?v=1795692486&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "NFF Nigeria Lightweight Track Jacket",
-   "detail": "Size XS · Unisex",
-   "shop": "OVERKILL",
-   "price": 90,
-   "was": 150,
-   "category": "Jackets",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-jacket-iu7644-100-white-black?variant=56854737682812",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7644-100_1.jpg?v=1781172499&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Unisex",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Armedangels",
-   "name": "PUFFÄRMEL T-SHIRT",
-   "detail": "dried palm · Sizes XS–XL",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/puffarmel-t-shirt-dried-palm?variant=57299236127045",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008474-3562_111.jpg?v=1791813443&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER GOTHIC Denim WASHED BLUE TAB",
-   "detail": "Size 31",
-   "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 109.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-gothic-denim-washed-blue-tab?variant=58393869058422",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1900-81x-traMONSTERGOTHICDenimWASHEDBLUE.png?v=1738152507&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3626,14 +3450,450 @@
   },
   {
    "brand": "Reebok",
-   "name": "Patch Logo Polo",
+   "name": "ID Train 9\" Knit Men's Shorts",
+   "detail": "Sizes XS–XXL · Men",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-9-knit-short-100243173-3417?variant=55324137161052",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243173_V1.jpg?v=1756401803&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
+   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Sizes 38.5–42.5 · Unisex",
+   "shop": "ASPHALTGOLD",
+   "price": 88,
+   "was": 179,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike LEBRON XXIII 'Green With Envy'",
+   "detail": "Sizes 9–12 · Men",
+   "shop": "AFEW",
+   "price": 119.99,
+   "was": 199.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1795205475&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "sport",
+    "streetwear",
+    "statement"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "NFF Nigeria Lightweight Track Pants",
+   "detail": "Sizes XS–M · Unisex",
+   "shop": "OVERKILL",
+   "price": 66,
+   "was": 110,
+   "category": "Trousers",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-pants-iu7645-100-white-black?variant=56854738829692",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7645-100_1.jpg?v=1781172623&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "KARDAA GESTREIFTES RIPP-T-SHIRT",
+   "detail": "blue glow-tinted navy · Sizes XS–XXL · Women",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 44.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kardaa-stripes-t-shirt-blue-glow-tinted-navy?variant=55111530676549",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006916-3552_111.jpg?v=1796216036&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "XXL"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER GOTHIC Denim WASHED BLUE TAB",
+   "detail": "Size 31",
+   "shop": "HOMEBOY",
+   "price": 39.99,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-gothic-denim-washed-blue-tab?variant=58393869058422",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1900-81x-traMONSTERGOTHICDenimWASHEDBLUE.png?v=1738152507&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Sunflower lightweight t-shirt",
+   "detail": "Dark brown · Size XS",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "ID Football Sidewinder Men's T-Shirt",
+   "detail": "Sizes XXS–L · Men",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267562-267562?variant=58351706636636",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267562_165865_FR_Model_eCom.jpg?v=1787755505&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
+   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–L · Unisex",
+   "shop": "ASPHALTGOLD",
+   "price": 44,
+   "was": 89,
+   "category": "Shorts",
+   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "sport",
+    "streetwear",
+    "statement"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "S",
+    "L"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike ACG ULTRAFLY TRAIL SP",
+   "detail": "Sizes 9–12 · Men",
+   "shop": "AFEW",
+   "price": 151.99,
+   "was": 249.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-black-dk-smoke-grey-vegas-gold?variant=52537437159690",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-black-dk-smoke-grey-vegas-gold-ir7317-001-footwear_20_3E_20sneaker.jpg?v=1770809441&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "sport",
+    "streetwear",
+    "utility"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "NFF Nigeria Lightweight Track Jacket",
+   "detail": "Size XS · Unisex",
+   "shop": "OVERKILL",
+   "price": 90,
+   "was": 150,
+   "category": "Jackets",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-jacket-iu7644-100-white-black?variant=56854737682812",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7644-100_1.jpg?v=1781172499&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "GIANNAA DIFFERENCE T-SHIRT",
+   "detail": "silver melange · Sizes S–L",
+   "shop": "ARMEDANGELS",
+   "price": 39.9,
+   "was": 59.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/giannaa-difference-t-shirt-silver-melange?variant=57299198968133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008420-3215_111.jpg?v=1791813502&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "PENCIL Tee POPPY RED",
+   "detail": "Sizes XXS–S",
+   "shop": "HOMEBOY",
+   "price": 14.99,
+   "was": 40,
+   "category": "T-shirts",
+   "url": "https://homeboy.eu/products/pencil-tee-poppy-red?variant=58393927287158",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/PENCILTEERED.png?v=1740144399&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "skate",
+    "streetwear",
+    "statement"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XXS",
+    "S"
+   ]
+  },
+  {
+   "brand": "Dickies",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "Bridal rose · Size XS · Women",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "ID Football Sidewinder Men's T-Shirt",
+   "detail": "Sizes XXS–L · Men",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267568-267568?variant=58351677833564",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267568_165865_FR_Model_eCom.jpg?v=1787754920&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike ZoomX Vaporfly 4",
+   "detail": "Spruce Aura / Dark Obsidian / Grey Fog · Size 45.5 · Unisex",
+   "shop": "ASPHALTGOLD",
+   "price": 130,
+   "was": 259,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-zoomx-vaporfly-next-4-flyknit-spruce-aura-dark-obsidian-grey-fog?variant=53189166792971",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0brjzbb5zua-IM8203-001_Nike_Zoomx-Vaporfly-Next-4-Flyknit-Spruce-Aura-Dark-Obsidian-Grey-Fog_os-1.jpg?v=1782138335&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike ACG ULTRAFLY TRAIL SP",
+   "detail": "Sizes 8.5–12 · Men",
+   "shop": "AFEW",
+   "price": 151.99,
+   "was": 249.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "sport",
+    "streetwear",
+    "utility",
+    "statement"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Cryoshot Zoom M9 USA",
+   "detail": "Size 35.5 · Unisex",
+   "shop": "OVERKILL",
+   "price": 120,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/v-a-a-x-nike-c-r-y-o-s-h-o-t-z-o-o-m-m9-usa-im3886-100-white-white-university-red-black?variant=56855333110140",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM3886-100_1.jpg?v=1781269352&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "PIÑAYARN® BLEND BUCKET HAT W",
+   "detail": "dried palm · Unisex",
+   "shop": "ARMEDANGELS",
+   "price": 39.9,
+   "was": 59.9,
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/pinayarn®-blend-bucket-hat-w-dried-palm?variant=57299361595717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008799-3562_111.jpg?v=1791813530&width=800",
+   "tag": "Conscious basics",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "MASTERBOY Tee BLACK",
+   "detail": "Size XXS",
+   "shop": "HOMEBOY",
+   "price": 14.99,
+   "was": 40,
+   "category": "T-shirts",
+   "url": "https://homeboy.eu/products/masterboy-tee-black?variant=58393950421366",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01TS3065-10MASTERBOYTEEBLACKFRONT.jpg?v=1740049938&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XXS"
+   ]
+  },
+  {
+   "brand": "Dickies",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Sizes XS–M · Women",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Graphic T-Shirt",
    "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
-   "was": 40,
-   "category": "Shirts",
-   "url": "https://www.reebok.eu/products/patch-logo-polo-rk25670asu-100077?variant=58096084287836",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25670ASU_100077_Unisex_Model_eCom2A.jpg?v=1781871076&width=800",
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/graphic-t-shirt-rk25669asu-100242?variant=58096090644828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25669ASU_100242_Unisex_Model_eComB.jpg?v=1781869990&width=800",
    "tag": "Street edit",
    "styles": [
     "sport",
@@ -3668,163 +3928,18 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike LEBRON XXIII 'Green With Envy'",
-   "detail": "Sizes 9–12 · Men",
+   "name": "Nike P-6000",
+   "detail": "Size 5 · Men",
    "shop": "AFEW",
-   "price": 119.99,
-   "was": 199.99,
+   "price": 66.99,
+   "was": 109.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1795205475&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Cryoshot Zoom M9 USA",
-   "detail": "Size 35.5 · Unisex",
-   "shop": "OVERKILL",
-   "price": 120,
-   "was": 200,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/v-a-a-x-nike-c-r-y-o-s-h-o-t-z-o-o-m-m9-usa-im3886-100-white-white-university-red-black?variant=56855333110140",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM3886-100_1.jpg?v=1781269352&width=800",
+   "url": "https://www.afew-store.com/products/nike-p-6000-white-black-metallic-silver-flt-silver?variant=51055865266442",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-p-6000-white-black-metallic-silver-flt-silver-cd6404-105-footwear_20_3E_20sneaker.jpg?v=1744702291&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Armedangels",
-   "name": "LUALAA LEINEN-MIX T-SHIRT",
-   "detail": "dried palm · Sizes S–XXL · Women",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-linen-blend-t-shirt-dried-palm?variant=55661309722949",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007366-3562_111.jpg?v=1791813386&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Women",
-   "sizes": [
-    "S",
-    "M",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "PENCIL Tee POPPY RED",
-   "detail": "Sizes XXS–S",
-   "shop": "HOMEBOY",
-   "price": 14.99,
-   "was": 40,
-   "category": "T-shirts",
-   "url": "https://homeboy.eu/products/pencil-tee-poppy-red?variant=58393927287158",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/PENCILTEERED.png?v=1740144399&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "skate",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XXS",
-    "S"
-   ]
-  },
-  {
-   "brand": "Dickies",
-   "name": "Sunflower lightweight t-shirt",
-   "detail": "Dark brown · Size XS",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Sidewinder Football Jersey Men's Jersey",
-   "detail": "Sizes XXS–XL · Men",
-   "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sidewinder-football-jersey-mens-jersey-100269178-269178?variant=58351704211804",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100269178_166597_FR_Model_eCom.jpg?v=1788526782&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
-   "shop": "ASPHALTGOLD",
-   "price": 65,
-   "was": 129,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike ACG ULTRAFLY TRAIL SP",
-   "detail": "Sizes 9–12 · Men",
-   "shop": "AFEW",
-   "price": 151.99,
-   "was": 249.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-black-dk-smoke-grey-vegas-gold?variant=52537437159690",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-black-dk-smoke-grey-vegas-gold-ir7317-001-footwear_20_3E_20sneaker.jpg?v=1770809441&width=800",
-   "tag": "Utility pick",
-   "styles": [
-    "sport",
-    "streetwear",
-    "utility"
    ],
    "department": "Men",
    "sizes": []
@@ -3850,170 +3965,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS WAFFLE T-SHIRT",
-   "detail": "foam · Sizes S–XXL · Men",
+   "name": "PUFFÄRMEL T-SHIRT",
+   "detail": "white · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 39.9,
    "was": 59.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-waffle-t-shirt-foam?variant=55610370064709",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007282-3472_111.jpg?v=1791813641&width=800",
+   "url": "https://www.armedangels.com/products/puffarmel-t-shirt-white?variant=57299235799365",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008474-188_111.jpg?v=1791813632&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
-   ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "MASTERBOY Tee BLACK",
-   "detail": "Size XXS",
-   "shop": "HOMEBOY",
-   "price": 14.99,
-   "was": 40,
-   "category": "T-shirts",
-   "url": "https://homeboy.eu/products/masterboy-tee-black?variant=58393950421366",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01TS3065-10MASTERBOYTEEBLACKFRONT.jpg?v=1740049938&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XXS"
-   ]
-  },
-  {
-   "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "Bridal rose · Size XS · Women",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
    ],
    "department": "Women",
    "sizes": [
     "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "ID Football Quarter Zip Women's Top",
-   "detail": "Sizes XXS–XL · Women",
-   "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-1-4-zip-womens-1-4-zip-100267577-267577?variant=58351705424220",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267577_165871_FR_Model_eCom.jpg?v=1787061044&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Wmns Shox TL",
-   "detail": "White / Work Blue · Size 36.5 · Women",
-   "shop": "ASPHALTGOLD",
-   "price": 86,
-   "was": 169,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-tl-white-work-blue?variant=52838559482123",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8gO2hGcdU29vSHhm3xd8-AR3566-106-Nike-Wmns-Shox-TL-White-Work-Blue-os-1.jpg?v=1770107268&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike ACG ULTRAFLY TRAIL SP",
-   "detail": "Sizes 8.5–12 · Men",
-   "shop": "AFEW",
-   "price": 151.99,
-   "was": 249.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
-   "tag": "Utility pick",
-   "styles": [
-    "sport",
-    "streetwear",
-    "utility",
-    "statement"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Air Max 95 SP",
-   "detail": "Sizes 38.5–40 · Unisex",
-   "shop": "OVERKILL",
-   "price": 120,
-   "was": 200,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/undefeated-x-nike-air-max-95-sp-ib4453-100-sail-metallic-silver-gorge-green?variant=56125709582716",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4453-100_1.jpg?v=1766138594&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Armedangels",
-   "name": "MAARKOS WAFFLE T-SHIRT",
-   "detail": "wedgwood · Sizes S–XL · Men",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-waffle-t-shirt-wedgwood?variant=55610369507653",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007282-3455_111.jpg?v=1791813483&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL"
    ]
   },
   {
@@ -4031,290 +3998,6 @@
     "skate",
     "streetwear",
     "utility"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Sizes XS–M · Women",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Wardrobe Essentials Men's Polo Shirt",
-   "detail": "Sizes XS–XL · Men",
-   "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
-   "category": "Shirts",
-   "url": "https://www.reebok.eu/products/wardrobe-essentials-polo-shirt-100253235-11019?variant=56698440909148",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253235_154400_FR_Model_eCom.jpg?v=1770889176&width=800",
-   "tag": "Quiet essential",
-   "styles": [
-    "sport",
-    "retro",
-    "minimal"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Wmns Marina",
-   "detail": "Black / White · Sizes 38–39 · Unisex",
-   "shop": "ASPHALTGOLD",
-   "price": 15,
-   "was": 29,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-marina-black-white?variant=53018142638347",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2ymrnujsitk-IH2381-001_Nike_Wmns-Marina-Black-White_os-1.jpg?v=1775554718&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike P-6000",
-   "detail": "Size 5 · Men",
-   "shop": "AFEW",
-   "price": 66.99,
-   "was": 109.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-p-6000-white-black-metallic-silver-flt-silver?variant=51055865266442",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-p-6000-white-black-metallic-silver-flt-silver-cd6404-105-footwear_20_3E_20sneaker.jpg?v=1744702291&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Air Max Plus VII",
-   "detail": "Sizes 40–46 · Men",
-   "shop": "OVERKILL",
-   "price": 114,
-   "was": 189,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-air-max-plus-vll-iq0282-084-smoke-grey-metallic-silver-iron-grey?variant=56387188261244",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IQ0282-084_1.jpg?v=1772206868&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Armedangels",
-   "name": "MAARKOS LEINEN-MIX T-SHIRT",
-   "detail": "washed berry · Sizes XL–XXL · Men",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-linen-blend-t-shirt-washed-berry?variant=56186038812997",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008060-3563_111.jpg?v=1791813491&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim washed Black TAB",
-   "detail": "Sizes 22–26",
-   "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 99.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-black-tab?variant=58393922896246",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085_x-traMONSTERDenimWASHED_BLACK_front_resized.jpg?v=1761824185&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Vernal midweight t-shirt",
-   "detail": "White · Size S",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/vernal-midweight-t-shirt-dk0a88jv0wh1-white?variant=45766581682362",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JV0WH-1_a086d83f-0569-4dd5-8d1d-568358457053.jpg?v=1779221439&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "S"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "ID Train Rib Women's Stirrup Leggings",
-   "detail": "Sizes XXS–XL · Women",
-   "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
-   "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-rib-stirrup-leggings-100243248-1315?variant=55324147974492",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243248_V1.jpg?v=1756909534&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Max 95 *Big Bubble*",
-   "detail": "Soft Yellow / Metallic Silver / Alabaster · Sizes 40.5–43 · Women",
-   "shop": "ASPHALTGOLD",
-   "price": 101,
-   "was": 195,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-soft-yellow-metallic-silver-alabaster?variant=52910703313163",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ix9gtfgat7-IQ3444-722_Nike_Wmns-Air-Max-95-Big-Bubble-Soft-Yellow-Metallic-Silver-Alabaster_os-1.jpg?v=1771855493&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Air Max Dn8",
-   "detail": "Sizes 8–13 · Men",
-   "shop": "AFEW",
-   "price": 127.99,
-   "was": 209.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown?variant=52683784880394",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown-io4479-200-footwear_20_3E_20sneaker.jpg?v=1773051636&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "W Zoom Vomero 5",
-   "detail": "Sizes 37.5–42 · Women",
-   "shop": "OVERKILL",
-   "price": 96,
-   "was": 159,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-zoom-vomero-5-ll6235-500-tattoo-particle-rose-particle-rose?variant=56396084117884",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/II6236-500_1.jpg?v=1772525269&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Armedangels",
-   "name": "MAARKOS LEINEN-MIX T-SHIRT",
-   "detail": "foam · Sizes S–XXL · Men",
-   "shop": "ARMEDANGELS",
-   "price": 39.9,
-   "was": 59.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-linen-blend-t-shirt-foam?variant=56186038092101",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008060-3472_111.jpg?v=1791813656&width=800",
-   "tag": "Sport edit",
-   "styles": [
-    "minimal",
-    "sport"
-   ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Washed Blue TAB",
-   "detail": "Sizes 22–34",
-   "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 99.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-blue-tab?variant=58393936527734",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1081x-tramonsterdenimwashedblueback.jpg?v=1761751066&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
@@ -4342,45 +4025,123 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train 5\" Woven Men's Shorts",
-   "detail": "Size XL · Men",
+   "name": "ID Train HR Booty Shorts DP",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "REEBOK",
-   "price": 18,
-   "was": 60,
+   "price": 12,
+   "was": 30,
    "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
+   "url": "https://www.reebok.eu/products/id-train-hr-booty-short-dp-100256357-11019?variant=56638282793308",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256357_155710_FR_Model_eCom.jpg?v=1774281182&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
+   "shop": "ASPHALTGOLD",
+   "price": 65,
+   "was": 129,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Air Max Dn8",
+   "detail": "Sizes 8–13 · Men",
+   "shop": "AFEW",
+   "price": 127.99,
+   "was": 209.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown?variant=52683784880394",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown-io4479-200-footwear_20_3E_20sneaker.jpg?v=1773051636&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Air Max 95 SP",
+   "detail": "Sizes 38.5–40 · Unisex",
+   "shop": "OVERKILL",
+   "price": 120,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/undefeated-x-nike-air-max-95-sp-ib4453-100-sail-metallic-silver-gorge-green?variant=56125709582716",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4453-100_1.jpg?v=1766138594&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "PUFFÄRMEL T-SHIRT",
+   "detail": "dried palm · Sizes XS–XL",
+   "shop": "ARMEDANGELS",
+   "price": 39.9,
+   "was": 59.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/puffarmel-t-shirt-dried-palm?variant=57299236127045",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008474-3562_111.jpg?v=1791813443&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS",
+    "L",
     "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra BEACH BAGGY Linen Pant Butter",
-   "detail": "Sizes XS–S",
+   "name": "x-tra MONSTER Denim washed Black TAB",
+   "detail": "Sizes 22–26",
    "shop": "HOMEBOY",
-   "price": 28,
-   "was": 70,
+   "price": 39.99,
+   "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
-   "tag": "Romantic find",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-black-tab?variant=58393922896246",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085_x-traMONSTERDenimWASHED_BLACK_front_resized.jpg?v=1761824185&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "boho"
+    "streetwear"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S"
-   ]
+   "sizes": []
   },
   {
    "brand": "Dickies",
@@ -4404,14 +4165,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Logo Crewneck Sweatshirt",
-   "detail": "Sizes XS–S · Unisex",
+   "name": "High Density Logo T-Shirt",
+   "detail": "Sizes XS–M · Unisex",
    "shop": "REEBOK",
-   "price": 18,
-   "was": 60,
-   "category": "Sweatshirts",
-   "url": "https://www.reebok.eu/products/crewneck-sweatshirt-100284095-284095?variant=58492219982172",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100284095_F_Model_eCom.jpg?v=1785420359&width=800",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/high-density-logo-t-shirt-100256474-1315?variant=56776541372764",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256474_156163_FR_Model_eCom.jpg?v=1771602349&width=800",
    "tag": "Street edit",
    "styles": [
     "sport",
@@ -4421,19 +4182,99 @@
    "department": "Unisex",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike Wmns Shox TL",
+   "detail": "White / Work Blue · Size 36.5 · Women",
+   "shop": "ASPHALTGOLD",
+   "price": 86,
+   "was": 169,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-tl-white-work-blue?variant=52838559482123",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8gO2hGcdU29vSHhm3xd8-AR3566-106-Nike-Wmns-Shox-TL-White-Work-Blue-os-1.jpg?v=1770107268&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Air Max Muse SE",
+   "detail": "Sizes 6.5–9 · Women",
+   "shop": "AFEW",
+   "price": 103.99,
+   "was": 169.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-muse-se-black-black-metallic-silver?variant=52767110922506",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-muse-se-black-black-metallic-silver-ir0145-001-footwear_20_3E_20sneaker.jpg?v=1774394036&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Air Max Plus VII",
+   "detail": "Sizes 40–46 · Men",
+   "shop": "OVERKILL",
+   "price": 114,
+   "was": 189,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-air-max-plus-vll-iq0282-084-smoke-grey-metallic-silver-iron-grey?variant=56387188261244",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IQ0282-084_1.jpg?v=1772206868&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "LUALAA LEINEN-MIX T-SHIRT",
+   "detail": "dried palm · Sizes S–XXL · Women",
+   "shop": "ARMEDANGELS",
+   "price": 39.9,
+   "was": 59.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/lualaa-linen-blend-t-shirt-dried-palm?variant=55661309722949",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007366-3562_111.jpg?v=1791813386&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Women",
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord DARK GREY TAB",
-   "detail": "Size 27",
+   "name": "x-tra MONSTER Denim Washed Blue TAB",
+   "detail": "Sizes 22–34",
    "shop": "HOMEBOY",
-   "price": 44,
-   "was": 109.99,
+   "price": 39.99,
+   "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-blue-tab?variant=58393936527734",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1081x-tramonsterdenimwashedblueback.jpg?v=1761751066&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -4464,48 +4305,49 @@
   },
   {
    "brand": "Reebok",
-   "name": "Wardrobe Essentials Retro Zip Top",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID Run Men's T-Shirt",
+   "detail": "Sizes XXS–L · Men",
    "shop": "REEBOK",
-   "price": 21,
-   "was": 70,
+   "price": 12,
+   "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/wardrobe-essentials-retro-zip-top-100253829-3344?variant=56698436485468",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100253829_F_Model_eCom.jpg?v=1770826430&width=800",
-   "tag": "Quiet essential",
+   "url": "https://www.reebok.eu/products/street-sport-vector-icon-track-jacket-100255197-4508?variant=56638272995676",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255197_155707_FR_Model_eCom.jpg?v=1770922004&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "minimal"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
-   "detail": "Sizes 24–28",
+   "name": "x-tra BEACH BAGGY Linen Pant Butter",
+   "detail": "Sizes XS–S",
    "shop": "HOMEBOY",
-   "price": 36,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
-   "tag": "Retro find",
+   "price": 28,
+   "was": 70,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
+   "tag": "Romantic find",
    "styles": [
     "skate",
     "streetwear",
-    "retro"
+    "boho"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Dickies",
@@ -4529,37 +4371,44 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–38 · Kids",
+   "name": "ID Core Melange T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/reebok-identity-core-melange-t-shirt-100243210-1315?variant=55324139585884",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243210_V1.jpg?v=1756909449&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
-   "detail": "Sizes 22–36",
+   "name": "x-tra MONSTER Cord DARK GREY TAB",
+   "detail": "Size 27",
    "shop": "HOMEBOY",
-   "price": 36,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
-   "tag": "Retro find",
+   "price": 44,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
@@ -4589,32 +4438,38 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–36.5 · Kids",
+   "name": "ID Train High Rise 4\" Short Leggings",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
+   "price": 12,
+   "was": 30,
+   "category": "Trousers",
+   "url": "https://www.reebok.eu/products/id-train-high-rise-4-short-leggings-100241907-11019?variant=55324092105052",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241907_F_Model_eCom.jpg?v=1756323607&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
-   "detail": "Sizes 22–36",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 24–28",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
    "tag": "Retro find",
    "styles": [
     "skate",
@@ -4646,36 +4501,43 @@
   },
   {
    "brand": "Reebok",
-   "name": "Court Advance Surge Women's Sneakers",
-   "detail": "Sizes 36–41 · Women",
+   "name": "Embossed Edge T-Shirt",
+   "detail": "Sizes XXS–L · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844841820",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/embossed-edge-t-shirt-100253629-1713?variant=56698410729820",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253629_154012_FR_Model_eCom.jpg?v=1770912633&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
-   "detail": "Sizes 22–30",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
+   "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
+   "tag": "Retro find",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
    "department": "Not specified",
    "sizes": []
@@ -4702,36 +4564,45 @@
   },
   {
    "brand": "Reebok",
-   "name": "Ultra Lo Women's Trainers",
-   "detail": "Sizes 35–42.5 · Women",
+   "name": "Studded Logo T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 27,
-   "was": 90,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/ultra-lo-womens-trainers-100260997-260997?variant=58351666626908",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100260997_SLC_eCom.jpg?v=1784819496&width=800",
-   "tag": "Retro sport",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/studded-logo-t-shirt-100253950-10300?variant=56698411843932",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253950_155035_FR_Model_eCom.jpg?v=1770914939&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
-   "detail": "Sizes 22–30",
+   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "tag": "Retro find",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
    "department": "Not specified",
    "sizes": []
@@ -4758,32 +4629,37 @@
   },
   {
    "brand": "Reebok",
-   "name": "Ultra Lo Women's Trainers",
-   "detail": "Sizes 35–42.5 · Women",
+   "name": "Athlete Men's T-shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
-   "price": 27,
-   "was": 90,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/ultra-lo-womens-sneakers-100245704-1952?variant=56638182293852",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100245704_SLC_eCom.jpg?v=1770721419&width=800",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/wardrobe-essentials-cropped-t-shirt-100254303-4508?variant=56638255759708",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254303_155331_FR_Model_eCom.jpg?v=1770918697&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
-   "detail": "Sizes 28–33",
+   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
+   "detail": "Sizes 22–30",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360578422",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -4814,31 +4690,36 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Grounds UK Trainers",
-   "detail": "Sizes 36–47 · Unisex",
+   "name": "Athlete Men's T-shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
-   "price": 30,
-   "was": 100,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-grounds-sneakers-100256208-3878?variant=56698415808860",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100256208_SLC_eCom_bdfbd80f-8019-4345-aa3a-661d675a8da8.jpg?v=1796054243&width=800",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-7-shorts-100254302-4479?variant=56638255300956",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254302_155331_FR_Model_eCom.jpg?v=1770918640&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black",
-   "detail": "Sizes 28–34",
+   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
+   "detail": "Sizes 22–30",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393917981046",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
    "tag": "Skate & baggy",
    "styles": [
@@ -4870,21 +4751,149 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Grounds UK Trainers",
-   "detail": "Sizes 36–47 · Unisex",
+   "name": "Reebok World Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
-   "price": 30,
-   "was": 100,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-grounds-sneakers-100244996-4154?variant=56698413515100",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100244996_SLC_eCom.jpg?v=1772730851&width=800",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/reebok-world-t-shirt-100253217-4457?variant=56638247633244",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253217_154393_FR_Model_eCom.jpg?v=1770888953&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
+   "detail": "Sizes 28–33",
+   "shop": "HOMEBOY",
+   "price": 36,
+   "was": 89.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360578422",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
    "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Summerdale lightweight t-shirt",
+   "detail": "Beige · Size S",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yail441-white?variant=45766475382970",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIL44-1_a3fee9aa-92c9-4d2f-87ed-90d149c80986.jpg?v=1779221397&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "S"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Lawn Club Men's T-Shirt",
+   "detail": "Sizes XS–L · Men",
+   "shop": "REEBOK",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/lawn-club-t-shirt-100253179-4457?variant=56717958611292",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253179_154379_FR_Model_eCom.jpg?v=1770888849&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER Denim Shorts Washed Black",
+   "detail": "Sizes 28–34",
+   "shop": "HOMEBOY",
+   "price": 36,
+   "was": 89.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393917981046",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Bettsville midweight t-shirt",
+   "detail": "Cypress · Size S · Women",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/bettsville-midweight-t-shirt-dk0a8838k721-green?variant=45766508937402",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8838K72-1_4de305f9-2595-401b-9b11-f198cd85b441.jpg?v=1779221430&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": [
+    "S"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Crest Men's T-Shirt",
+   "detail": "Sizes XXS–L · Men",
+   "shop": "REEBOK",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/crest-t-shirt-100253048-253048?variant=56638244192604",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253048_153938_FR_Model_eCom.jpg?v=1770887652&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
   }
  ]
 }
