@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T23:23:34.661Z",
+ "generatedAt": "2026-12-05T13:31:50.774Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,17 +9,17 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 414
+   "found": 410
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 944
+   "found": 938
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 289
+   "found": 290
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 930
+   "found": 920
   },
   {
    "source": "6PM",
@@ -533,25 +533,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Satin Logo Fleece Hoodie",
-   "detail": "Size S · Women",
+   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
+   "detail": "Sizes 22.5–23.5 · Kids",
    "shop": "REEBOK",
-   "price": 16,
-   "was": 55,
-   "category": "Hoodies",
-   "url": "https://www.reebok.eu/products/satin-logo-fleece-hoodie-100241279-11019?variant=55324058550620",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241279_V1.jpg?v=1756231774&width=800",
-   "tag": "Street edit",
+   "price": 19,
+   "was": 65,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789234012",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear",
-    "utility"
+    "retro"
    ],
-   "department": "Women",
-   "sizes": [
-    "S"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -671,21 +667,24 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
-   "detail": "Sizes 22.5–23.5 · Kids",
+   "name": "Trail Men's T-Shirt",
+   "detail": "Size L · Men",
    "shop": "REEBOK",
-   "price": 19,
-   "was": 65,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247061-243069?variant=55776789234012",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247061_SLC_eCom.jpg?v=1761061664&width=800",
-   "tag": "Retro sport",
+   "price": 12,
+   "was": 40,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/trail-t-shirt-100242217-3411?variant=55324124053852",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143820-100242217_06.jpg?v=1758896711&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "utility"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "L"
+   ]
   },
   {
    "brand": "Nike",
@@ -748,7 +747,7 @@
   {
    "brand": "Armedangels",
    "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Sizes XS–M · Women",
+   "detail": "sandstone · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -761,8 +760,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "M"
+    "XS"
    ]
   },
   {
@@ -805,23 +803,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "Trail Men's T-Shirt",
-   "detail": "Size L · Men",
+   "name": "ID Basketball Graphic Men's T-Shirt",
+   "detail": "Size 3XL · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 40,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/trail-t-shirt-100242217-3411?variant=55324124053852",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143820-100242217_06.jpg?v=1758896711&width=800",
-   "tag": "Utility pick",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-graphic-t-shirt-100242045-3295?variant=55324103770460",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242045_V1.jpg?v=1756402330&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
     "retro",
-    "utility"
+    "streetwear"
    ],
    "department": "Men",
    "sizes": [
-    "L"
+    "3XL"
    ]
   },
   {
@@ -949,23 +947,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Graphic Men's T-Shirt",
-   "detail": "Size 3XL · Men",
+   "name": "ID Train 5\" Woven Men's Shorts",
+   "detail": "Size XL · Men",
    "shop": "REEBOK",
-   "price": 12,
-   "was": 40,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-graphic-t-shirt-100242045-3295?variant=55324103770460",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242045_V1.jpg?v=1756402330&width=800",
-   "tag": "Street edit",
+   "price": 18,
+   "was": 60,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Men",
    "sizes": [
-    "3XL"
+    "XL"
    ]
   },
   {
@@ -1085,24 +1082,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "Satin Logo Fleece Pants",
-   "detail": "Size S · Women",
+   "name": "ID Train Woven Jogger Pants",
+   "detail": "Sizes L–XXL · Men",
    "shop": "REEBOK",
-   "price": 15,
-   "was": 50,
+   "price": 21,
+   "was": 70,
    "category": "Trousers",
-   "url": "https://www.reebok.eu/products/satin-logo-fleece-pants-100239801-11019?variant=55324002877788",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239801_V1.jpg?v=1756232346&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242075-1714?variant=55324107800924",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242075_V1.jpg?v=1756323542&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear",
-    "utility"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "S"
+    "L",
+    "XXL"
    ]
   },
   {
@@ -1222,20 +1218,19 @@
    "department": "Not specified",
    "sizes": [
     "XS",
-    "S",
     "XXL"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Train 5\" Woven Men's Shorts",
-   "detail": "Size XL · Men",
+   "name": "ID Train Woven Jogger Pants",
+   "detail": "Sizes L–XXL · Men",
    "shop": "REEBOK",
-   "price": 18,
-   "was": 60,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
+   "price": 21,
+   "was": 70,
+   "category": "Trousers",
+   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242074-1315?variant=55324108161372",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242074_V1.jpg?v=1756323876&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1243,7 +1238,9 @@
    ],
    "department": "Men",
    "sizes": [
-    "XL"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1368,13 +1365,13 @@
   {
    "brand": "Reebok",
    "name": "ID Train Woven Jogger Pants",
-   "detail": "Sizes L–XXL · Men",
+   "detail": "Size L · Men",
    "shop": "REEBOK",
    "price": 21,
    "was": 70,
    "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242075-1714?variant=55324107800924",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242075_V1.jpg?v=1756323542&width=800",
+   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242073-3278?variant=55324107211100",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242073_V1.jpg?v=1756323269&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1382,8 +1379,7 @@
    ],
    "department": "Men",
    "sizes": [
-    "L",
-    "XXL"
+    "L"
    ]
   },
   {
@@ -1505,25 +1501,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Woven Jogger Pants",
-   "detail": "Sizes L–XXL · Men",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–38 · Kids",
    "shop": "REEBOK",
-   "price": 21,
-   "was": 70,
-   "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242074-1315?variant=55324108161372",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242074_V1.jpg?v=1756323876&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -1645,23 +1637,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Woven Jogger Pants",
-   "detail": "Size L · Men",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–36.5 · Kids",
    "shop": "REEBOK",
-   "price": 21,
-   "was": 70,
-   "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242073-3278?variant=55324107211100",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242073_V1.jpg?v=1756323269&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "L"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -1785,20 +1775,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–38 · Kids",
+   "name": "Court Advance Surge Women's Sneakers",
+   "detail": "Sizes 37–41 · Women",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
+   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -1924,20 +1914,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–36.5 · Kids",
+   "name": "Club C Revenge Women's Sneakers",
+   "detail": "Sizes 35.5–42 · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
+   "price": 33,
+   "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
+   "url": "https://www.reebok.eu/products/club-c-revenge-womens-sneakers-100246147-4267?variant=56776515682652",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100246147_SLC_eCom.jpg?v=1782396661&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -2065,14 +2055,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Court Advance Surge Women's Sneakers",
-   "detail": "Sizes 37–41 · Women",
+   "name": "Club C 85 Vintage Women's Sneakers",
+   "detail": "Sizes 35.5–41 · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
+   "price": 33,
+   "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
+   "url": "https://www.reebok.eu/products/club-c-85-vintage-womens-sneakers-100244925-4126?variant=56698405519708",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244925_SLC_eCom.jpg?v=1772729135&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2084,7 +2074,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Rift",
-   "detail": "Black / Hemp · Size 36.5 · Women",
+   "detail": "Black / Hemp · Sizes 36.5–39 · Women",
    "shop": "ASPHALTGOLD",
    "price": 52,
    "was": 129,
@@ -2201,20 +2191,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Revenge Women's Sneakers",
-   "detail": "Sizes 35.5–42 · Women",
+   "name": "Club C Bulc CLN Sneakers",
+   "detail": "Sizes 39–44.5 · Unisex",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-revenge-womens-sneakers-100246147-4267?variant=56776515682652",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100246147_SLC_eCom.jpg?v=1782396661&width=800",
+   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986428252",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2339,20 +2329,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C 85 Vintage Women's Sneakers",
-   "detail": "Sizes 35.5–41 · Women",
+   "name": "DMX Comfort+ Classic Sneakers",
+   "detail": "Sizes 35–45.5 · Unisex",
    "shop": "REEBOK",
-   "price": 33,
-   "was": 110,
+   "price": 36,
+   "was": 120,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-85-vintage-womens-sneakers-100244925-4126?variant=56698405519708",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244925_SLC_eCom.jpg?v=1772729135&width=800",
+   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230757724",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2437,14 +2427,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Chino DUST",
-   "detail": "Size 28",
+   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
-   "price": 30,
-   "was": 99.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-dust?variant=47925691547927",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-82x-traMONSTERChinoDUST_1.jpg?v=1723129062&width=800",
+   "price": 27,
+   "was": 89.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2475,14 +2465,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Bulc CLN Sneakers",
-   "detail": "Sizes 39–44.5 · Unisex",
+   "name": "Question Golf Shoes",
+   "detail": "Sizes 39–48.5 · Unisex",
    "shop": "REEBOK",
-   "price": 33,
-   "was": 110,
+   "price": 57,
+   "was": 190,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986428252",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
+   "url": "https://www.reebok.eu/products/question-golf-unisex-shoes-100228246-3810?variant=55281785766236",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100228246_SLC_eCom.jpg?v=1755600583&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2569,14 +2559,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
-   "detail": "Sizes 22–28",
+   "name": "x-tra MONSTER Shorts Moon TAB",
+   "detail": "Sizes 22–34",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2587,14 +2577,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Bricklane t-shirt",
-   "detail": "Desert sand · Size S",
+   "name": "Enterprise light weight t-shirt",
+   "detail": "Black · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0ds1-khaki?variant=45766111428794",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0DS-1_c10e6a2d-c1c9-4d7c-841d-61325be8221f.jpg?v=1779221194&width=800",
+   "url": "https://dickies.eu/products/enterprise-light-weight-t-shirt-dk0a4yrnblk1-black?variant=45766078890170",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YRNBLK-1_e0cd0aa8-f469-40e0-95bc-ec6d8b158c9c.jpg?v=1779221193&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2602,26 +2592,31 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "DMX Comfort+ Classic Sneakers",
-   "detail": "Sizes 35–45.5 · Unisex",
+   "name": "Patch Logo T-Shirt",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
-   "price": 36,
-   "was": 120,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230757724",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
-   "tag": "Retro sport",
+   "price": 12,
+   "was": 32,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082452828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "XXS",
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Nike",
@@ -2707,14 +2702,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Shorts Moon TAB",
-   "detail": "Sizes 22–34",
+   "name": "x-tra MONSTER Chino BLACK TAB",
+   "detail": "Sizes 25–26",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2725,14 +2720,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Enterprise light weight t-shirt",
-   "detail": "Black · Size XS",
+   "name": "Desert Crest t-shirt",
+   "detail": "Whitecap grey · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/enterprise-light-weight-t-shirt-dk0a4yrnblk1-black?variant=45766078890170",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YRNBLK-1_e0cd0aa8-f469-40e0-95bc-ec6d8b158c9c.jpg?v=1779221193&width=800",
+   "url": "https://dickies.eu/products/desert-crest-t-shirt-dk0a88ddf901-white?variant=45766023577786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88DDF90-1_ea12bc00-9a6f-4499-bb47-20f258eb4e00.jpg?v=1779221211&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2745,21 +2740,28 @@
   },
   {
    "brand": "Reebok",
-   "name": "Question Golf Shoes",
-   "detail": "Sizes 39–48.5 · Unisex",
+   "name": "ID Basketball Mesh Women's Top",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 57,
-   "was": 190,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/question-golf-unisex-shoes-100228246-3810?variant=55281785766236",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100228246_SLC_eCom.jpg?v=1755600583&width=800",
+   "price": 15,
+   "was": 38,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/street-sport-washed-jogger-pants-100254859-11019?variant=56776568766812",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254859_155567_FR_Model_eCom.jpg?v=1771597521&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
@@ -2820,7 +2822,7 @@
   {
    "brand": "Armedangels",
    "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Sizes XS–M",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -2833,20 +2835,19 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "M"
+    "XS"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Chino BLACK TAB",
-   "detail": "Sizes 25–26",
+   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
+   "detail": "Sizes 27–33",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
+   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360545654",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2857,14 +2858,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Desert Crest t-shirt",
-   "detail": "Whitecap grey · Size XS",
+   "name": "Apison light weight t-shirt",
+   "detail": "Dark blue · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/desert-crest-t-shirt-dk0a88ddf901-white?variant=45766023577786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88DDF90-1_ea12bc00-9a6f-4499-bb47-20f258eb4e00.jpg?v=1779221211&width=800",
+   "url": "https://dickies.eu/products/apison-light-weight-t-shirt-dk0a87qml181-navy?variant=45766016204986",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QML18-1_f964725d-bcac-4864-9771-947d33df5830.jpg?v=1779221160&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2872,30 +2873,32 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XXS–S · Unisex",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
-   "price": 12,
-   "was": 32,
+   "price": 10,
+   "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082452828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
+   "url": "https://www.reebok.eu/products/dreamblend-spacer-vector-track-jacket-100257294-4455?variant=56638289707356",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100257294_142803_FR_Model_eCom.jpg?v=1770922662&width=800",
    "tag": "Street edit",
    "styles": [
     "sport",
     "retro",
     "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -2980,14 +2983,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
-   "detail": "Sizes 27–33",
+   "name": "x-tra WORK Pants MOON TAB",
+   "detail": "Sizes 24–29",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360545654",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2998,14 +3001,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Apison light weight t-shirt",
-   "detail": "Dark blue · Size S",
+   "name": "Bricklane t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/apison-light-weight-t-shirt-dk0a87qml181-navy?variant=45766016204986",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QML18-1_f964725d-bcac-4864-9771-947d33df5830.jpg?v=1779221160&width=800",
+   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0wh1-white?variant=45766131024058",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0WH-1_b4733d25-5d42-4330-9262-4b77d3c89d34.jpg?v=1779221193&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3013,19 +3016,19 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Mesh Women's Top",
+   "name": "ID Cap Sleeve Women's T-Shirt",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 15,
-   "was": 38,
+   "price": 10,
+   "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/street-sport-washed-jogger-pants-100254859-11019?variant=56776568766812",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254859_155567_FR_Model_eCom.jpg?v=1771597521&width=800",
+   "url": "https://www.reebok.eu/products/id-cap-sleeve-t-shirt-100252978-4455?variant=56638242324828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100252978_153972_FR_Model_eCom.jpg?v=1770250171&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -3034,7 +3037,6 @@
    "department": "Women",
    "sizes": [
     "XXS",
-    "XS",
     "S",
     "M",
     "L",
@@ -3123,14 +3125,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK Pants MOON TAB",
-   "detail": "Sizes 24–29",
+   "name": "x-tra WORK PANTS Black TAB",
+   "detail": "Sizes 25–27",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3141,14 +3143,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Bricklane t-shirt",
-   "detail": "White · Size XS",
+   "name": "Tipp City lightweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0wh1-white?variant=45766131024058",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0WH-1_b4733d25-5d42-4330-9262-4b77d3c89d34.jpg?v=1779221193&width=800",
+   "url": "https://dickies.eu/products/tipp-city-lightweight-t-shirt-dk0a8djbc481-white?variant=45766672613562",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DJBC48-1_1487b67f-8244-46cb-82ef-916b884dfacf.jpg?v=1779221466&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3161,27 +3163,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
-   "detail": "Sizes XS–XL · Women",
+   "name": "ID Basketball Men's Tank",
+   "detail": "Size M · Men",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/dreamblend-spacer-vector-track-jacket-100257294-4455?variant=56638289707356",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100257294_142803_FR_Model_eCom.jpg?v=1770922662&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-tank-100242049-3295?variant=55324107473244",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242049_V1.jpg?v=1756322847&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3265,32 +3262,33 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK PANTS Black TAB",
-   "detail": "Sizes 25–27",
+   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
+   "detail": "Sizes 22–31",
    "shop": "HOMEBOY",
-   "price": 27,
-   "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
-   "tag": "Skate & baggy",
+   "price": 24,
+   "was": 79.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Tipp City lightweight t-shirt",
+   "name": "Amberley lightweight t-shirt",
    "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/tipp-city-lightweight-t-shirt-dk0a8djbc481-white?variant=45766672613562",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DJBC48-1_1487b67f-8244-46cb-82ef-916b884dfacf.jpg?v=1779221466&width=800",
+   "url": "https://dickies.eu/products/amberley-lightweight-t-shirt-dk0a8e1oc481-white?variant=45766670287034",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8E1OC48-1_044b3104-e047-4046-a2b5-c31e2d550579.jpg?v=1779221468&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3303,26 +3301,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Cap Sleeve Women's T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID Basketball Men's Tank",
+   "detail": "Size M · Men",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-cap-sleeve-t-shirt-100252978-4455?variant=56638242324828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100252978_153972_FR_Model_eCom.jpg?v=1770250171&width=800",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-tank-100242051-3319?variant=55324105998684",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242051_V1.jpg?v=1756324295&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XXS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3413,33 +3407,32 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
-   "detail": "Sizes 22–31",
+   "name": "x-tra MONSTER CHINO SHORTS Dust TAB",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
    "price": 24,
    "was": 79.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
-   "tag": "Utility pick",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-shorts-dust-tab?variant=59407348531574",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1400-82_2_636bf907-a236-40c4-b1b4-0dfacb15108c.jpg?v=1723129899&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Amberley lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Sunflower lightweight t-shirt",
+   "detail": "Dark brown · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/amberley-lightweight-t-shirt-dk0a8e1oc481-white?variant=45766670287034",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8E1OC48-1_044b3104-e047-4046-a2b5-c31e2d550579.jpg?v=1779221468&width=800",
+   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3452,28 +3445,33 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Men's Tank",
-   "detail": "Size M · Men",
+   "name": "ID Train DP Women's Tank",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-tank-100242049-3295?variant=55324107473244",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242049_V1.jpg?v=1756322847&width=800",
+   "url": "https://www.reebok.eu/products/id-train-dp-womens-tank-100266260-266260?variant=58180138893660",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266260_155556_FR_Model_eCom_4d42f5e2-b641-4f57-9f22-a915fcf24cff.jpg?v=1783090843&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "M"
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
    "brand": "Nike",
    "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
+   "detail": "Black / Black / Black · Sizes 36–40 · Unisex",
    "shop": "ASPHALTGOLD",
    "price": 95,
    "was": 199,
@@ -3555,14 +3553,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER CHINO SHORTS Dust TAB",
-   "detail": "Sizes 22–28",
+   "name": "x-tra MONSTER GOTHIC Denim WASHED BLUE TAB",
+   "detail": "Size 25",
    "shop": "HOMEBOY",
-   "price": 24,
-   "was": 79.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-shorts-dust-tab?variant=59407348531574",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1400-82_2_636bf907-a236-40c4-b1b4-0dfacb15108c.jpg?v=1723129899&width=800",
+   "price": 39.99,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-gothic-denim-washed-blue-tab?variant=58393868697974",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1900-81x-traMONSTERGOTHICDenimWASHEDBLUE.png?v=1738152507&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3573,42 +3571,48 @@
   },
   {
    "brand": "Dickies",
-   "name": "Sunflower lightweight t-shirt",
-   "detail": "Dark brown · Size XS",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "Bridal rose · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Men's Tank",
-   "detail": "Size M · Men",
+   "name": "ID 2-Colour Logo Women's T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-tank-100242051-3319?variant=55324105998684",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242051_V1.jpg?v=1756324295&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/reebok-identity-2-color-logo-t-shirt-100241387-1313?variant=55324064153948",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241387_143446_FR_Model_eCom.jpg?v=1770248498&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "M"
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -3713,14 +3717,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "Bridal rose · Size XS · Women",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Sizes XS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3728,23 +3732,26 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Train DP Women's Tank",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-dp-womens-tank-100266260-266260?variant=58180138893660",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266260_155556_FR_Model_eCom_4d42f5e2-b641-4f57-9f22-a915fcf24cff.jpg?v=1783090843&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/sadie-2-colour-logo-crw-cropped-ss-tee-100241317-1315?variant=56776560640348",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241317_142803_FR_Model_eCom.jpg?v=1771598859&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
@@ -3817,7 +3824,7 @@
   {
    "brand": "Armedangels",
    "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–XL · Women",
+   "detail": "pink mist-mars red · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -3834,8 +3841,7 @@
    "sizes": [
     "XS",
     "S",
-    "M",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3860,41 +3866,39 @@
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Sizes XS–M · Women",
+   "name": "Derby midweight t-shirt",
+   "detail": "White · Sizes S–XXL",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
+   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
     "S",
-    "M"
+    "XXL"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID 2-Colour Logo Women's T-Shirt",
+   "name": "ID Train Women's T-Shirt",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 25,
+   "price": 12,
+   "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-2-color-logo-t-shirt-100241387-1313?variant=55324064153948",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241387_143446_FR_Model_eCom.jpg?v=1770248498&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/id-train-tee-100254546-4455?variant=56638257987932",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254546_145007_FR_Model_eCom.jpg?v=1773336318&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Women",
    "sizes": [
@@ -3902,7 +3906,6 @@
     "XS",
     "S",
     "M",
-    "L",
     "XL"
    ]
   },
@@ -4010,14 +4013,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby midweight t-shirt",
-   "detail": "White · Sizes S–XXL",
+   "name": "Aitkin lightweight t-shirt",
+   "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
+   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4025,34 +4028,30 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S",
-    "XXL"
+    "S"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID Train Blocked Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 25,
+   "price": 12,
+   "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sadie-2-colour-logo-crw-cropped-ss-tee-100241317-1315?variant=56776560640348",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241317_142803_FR_Model_eCom.jpg?v=1771598859&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/heritage-dance-track-pants-100255207-4509?variant=56638271586652",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255207_155708_FR_Model_eCom.jpg?v=1770922174&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -4140,7 +4139,7 @@
   {
    "brand": "HOMEBOY",
    "name": "x-tra MONSTER Denim washed Black TAB",
-   "detail": "Sizes 22–27",
+   "detail": "Sizes 22–26",
    "shop": "HOMEBOY",
    "price": 39.99,
    "was": 99.99,
@@ -4157,14 +4156,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Aitkin lightweight t-shirt",
-   "detail": "White · Size S",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4172,19 +4171,19 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Women's T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Dynamic Puff Women's T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-tee-100254546-4455?variant=56638257987932",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254546_145007_FR_Model_eCom.jpg?v=1773336318&width=800",
+   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253619-253619?variant=56638250844508",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253619_154007_FR_Model_eCom.jpg?v=1770912536&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4196,7 +4195,9 @@
     "XS",
     "S",
     "M",
-    "XL"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -4297,71 +4298,6 @@
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Size XS",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "ID Train Blocked Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
-   "shop": "REEBOK",
-   "price": 12,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/heritage-dance-track-pants-100255207-4509?variant=56638271586652",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255207_155708_FR_Model_eCom.jpg?v=1770922174&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra BEACH BAGGY Linen Pant Butter",
-   "detail": "Sizes XS–S",
-   "shop": "HOMEBOY",
-   "price": 28,
-   "was": 70,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
-   "tag": "Romantic find",
-   "styles": [
-    "skate",
-    "streetwear",
-    "boho"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S"
-   ]
-  },
-  {
-   "brand": "Dickies",
    "name": "Loose Wave lightweight t-shirt",
    "detail": "Black · Sizes XS–M · Women",
    "shop": "DICKIES",
@@ -4380,70 +4316,6 @@
     "XS",
     "S",
     "M"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Dynamic Puff Women's T-Shirt",
-   "detail": "Sizes XXS–XXL · Women",
-   "shop": "REEBOK",
-   "price": 12,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253619-253619?variant=56638250844508",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253619_154007_FR_Model_eCom.jpg?v=1770912536&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord DARK GREY TAB",
-   "detail": "Size 27",
-   "shop": "HOMEBOY",
-   "price": 44,
-   "was": 109.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Icon midweight t-shirt",
-   "detail": "White · Size S · Women",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Women",
-   "sizes": [
-    "S"
    ]
   },
   {
@@ -4474,41 +4346,44 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
-   "detail": "Sizes 24–28",
+   "name": "x-tra BEACH BAGGY Linen Pant Butter",
+   "detail": "Sizes XS–S",
    "shop": "HOMEBOY",
-   "price": 36,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
-   "tag": "Retro find",
+   "price": 28,
+   "was": 70,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
+   "tag": "Romantic find",
    "styles": [
     "skate",
     "streetwear",
-    "retro"
+    "boho"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Icon midweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
+   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -4538,14 +4413,75 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
-   "detail": "Sizes 22–36",
+   "name": "x-tra MONSTER Cord DARK GREY TAB",
+   "detail": "Size 27",
+   "shop": "HOMEBOY",
+   "price": 44,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size XS",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "ID Football Sidewinder Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267562-267562?variant=58351706636636",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267562_165865_FR_Model_eCom.jpg?v=1787755505&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 24–28",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
    "tag": "Retro find",
    "styles": [
     "skate",
@@ -4583,8 +4519,8 @@
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267562-267562?variant=58351706636636",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267562_165865_FR_Model_eCom.jpg?v=1787755505&width=800",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267568-267568?variant=58351677833564",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267568_165865_FR_Model_eCom.jpg?v=1787754920&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4600,14 +4536,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
    "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
    "tag": "Retro find",
    "styles": [
     "skate",
@@ -4627,67 +4563,6 @@
    "category": "T-shirts",
    "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853a281-grey?variant=45766527320250",
    "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853A28-1_0e4ee0e8-a776-4f36-a3b6-0c6450d673e8.jpg?v=1779221415&width=800",
-   "tag": "Workwear",
-   "styles": [
-    "skate",
-    "utility"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "S"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "ID Football Sidewinder Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
-   "shop": "REEBOK",
-   "price": 12,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267568-267568?variant=58351677833564",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267568_165865_FR_Model_eCom.jpg?v=1787754920&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
-   "detail": "Sizes 22–30",
-   "shop": "HOMEBOY",
-   "price": 36,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Summerdale lightweight t-shirt",
-   "detail": "Retro indigo · Size S",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4723,18 +4598,19 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
-   "detail": "Sizes 22–30",
+   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "tag": "Retro find",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
    "department": "Not specified",
    "sizes": []
@@ -4742,13 +4618,13 @@
   {
    "brand": "Dickies",
    "name": "Summerdale lightweight t-shirt",
-   "detail": "Beige · Size S",
+   "detail": "Retro indigo · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yail441-white?variant=45766475382970",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIL44-1_a3fee9aa-92c9-4d2f-87ed-90d149c80986.jpg?v=1779221397&width=800",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4786,13 +4662,74 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black",
-   "detail": "Sizes 32–34",
+   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
+   "detail": "Sizes 22–30",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393918112118",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Summerdale lightweight t-shirt",
+   "detail": "Beige · Size S",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yail441-white?variant=45766475382970",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIL44-1_a3fee9aa-92c9-4d2f-87ed-90d149c80986.jpg?v=1779221397&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "S"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "High Density Logo T-Shirt",
+   "detail": "Sizes XS–M · Unisex",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/high-density-logo-t-shirt-100256474-1315?variant=56776541372764",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256474_156163_FR_Model_eCom.jpg?v=1771602349&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "sport",
+    "retro",
+    "streetwear"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
+   "detail": "Sizes 22–30",
+   "shop": "HOMEBOY",
+   "price": 36,
+   "was": 89.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
    "tag": "Skate & baggy",
    "styles": [
@@ -4824,25 +4761,90 @@
   },
   {
    "brand": "Reebok",
-   "name": "High Density Logo T-Shirt",
-   "detail": "Sizes XS–M · Unisex",
+   "name": "ID Run Men's T-Shirt",
+   "detail": "Sizes XXS–XXL · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/high-density-logo-t-shirt-100256474-1315?variant=56776541372764",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256474_156163_FR_Model_eCom.jpg?v=1771602349&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/street-sport-vector-icon-track-jacket-100255197-4508?variant=56638272995676",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255197_155707_FR_Model_eCom.jpg?v=1770922004&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
+    "XXS",
     "XS",
     "S",
-    "M"
+    "M",
+    "XXL"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER Denim Shorts Washed Black",
+   "detail": "Sizes 32–34",
+   "shop": "HOMEBOY",
+   "price": 36,
+   "was": 89.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393918112118",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Derby raglan midweight t-shirt",
+   "detail": "White · Size XS · Women",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "ID Core Melange T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
+   "shop": "REEBOK",
+   "price": 12,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/reebok-identity-core-melange-t-shirt-100243210-1315?variant=55324139585884",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243210_V1.jpg?v=1756909449&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -4870,46 +4872,47 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby raglan midweight t-shirt",
-   "detail": "White · Size XS · Women",
+   "name": "Irondale midweight t-shirt",
+   "detail": "Egret · Sizes XS–XXL",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
+   "url": "https://dickies.eu/products/irondale-midweight-t-shirt-dk0a88pdc481-grey?variant=45766590365882",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PDC48-1_14ebd09d-5707-462b-96c9-f9a2437e5bf1.jpg?v=1779221430&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "XXL"
    ]
   },
   {
    "brand": "Reebok",
-   "name": "ID Run Men's T-Shirt",
-   "detail": "Sizes XXS–XXL · Men",
+   "name": "ID Train High Rise 4\" Short Leggings",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/street-sport-vector-icon-track-jacket-100255197-4508?variant=56638272995676",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255197_155707_FR_Model_eCom.jpg?v=1770922004&width=800",
+   "category": "Trousers",
+   "url": "https://www.reebok.eu/products/id-train-high-rise-4-short-leggings-100241907-11019?variant=55324092105052",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241907_F_Model_eCom.jpg?v=1756323607&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
-    "XXL"
+    "L",
+    "XL"
    ]
   }
  ]
