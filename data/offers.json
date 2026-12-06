@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:47:25.030Z",
+ "generatedAt": "2026-12-06T13:42:24.333Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,12 +14,12 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 926
+   "found": 918
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 290
+   "found": 291
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 904
+   "found": 895
   },
   {
    "source": "6PM",
@@ -474,12 +474,12 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "foam-white · Sizes XS–XL",
+   "detail": "foam-white · Size XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-foam-white?variant=57299190579525",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-foam-white?variant=57299190710597",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3663_111.jpg?v=1791813494&width=800",
    "tag": "Street edit",
    "styles": [
@@ -489,7 +489,6 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
     "XL"
    ]
   },
@@ -534,7 +533,7 @@
   {
    "brand": "Reebok",
    "name": "Tobe x Reebok Infant Chukwu Abuo Sneakers",
-   "detail": "Sizes 22.5–23.5 · Kids",
+   "detail": "Size 22.5 · Kids",
    "shop": "REEBOK",
    "price": 19,
    "was": 65,
@@ -606,12 +605,12 @@
   {
    "brand": "Armedangels",
    "name": "ZEBRA MUSTER U-BOOT-AUSSCHNITT TOP",
-   "detail": "sandstone · Sizes S–XL · Women",
+   "detail": "sandstone · Size XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top-sandstone?variant=57299200672069",
+   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top-sandstone?variant=57299200770373",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
    "tag": "Sport edit",
    "styles": [
@@ -620,8 +619,6 @@
    ],
    "department": "Women",
    "sizes": [
-    "S",
-    "M",
     "XL"
    ]
   },
@@ -1175,7 +1172,6 @@
    "department": "Men",
    "sizes": [
     "S",
-    "M",
     "L",
     "XL",
     "XXL"
@@ -1732,7 +1728,7 @@
   {
    "brand": "HOMEBOY",
    "name": "x-tra MONSTER Cord UBOOT TAB",
-   "detail": "Sizes 24–30",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
@@ -2133,7 +2129,6 @@
    "department": "Women",
    "sizes": [
     "XS",
-    "L",
     "XL",
     "XXL"
    ]
@@ -2536,12 +2531,12 @@
   {
    "brand": "Armedangels",
    "name": "ZEBRA MUSTER U-BOOT AUSSCHNITT TOP",
-   "detail": "sandstone · Sizes S–XL",
+   "detail": "sandstone · Size XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200672069",
+   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200770373",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
@@ -2549,8 +2544,6 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S",
-    "M",
     "XL"
    ]
   },
@@ -2692,7 +2685,6 @@
    "department": "Not specified",
    "sizes": [
     "XS",
-    "L",
     "XL",
     "XXL"
    ]
