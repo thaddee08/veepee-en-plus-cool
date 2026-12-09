@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-09T01:59:05.727Z",
+ "generatedAt": "2026-12-09T18:03:57.195Z",
  "sources": [
   {
    "source": "HOMEBOY",
    "ok": true,
-   "found": 108
+   "found": 109
   },
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 394
+   "found": 572
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 881
+   "found": 875
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 251
+   "found": 246
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 893
+   "found": 900
   },
   {
    "source": "6PM",
@@ -180,26 +180,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA T-SHIRT",
-   "detail": "golden hay · Sizes XS–XXL · Women",
+   "name": "JAAMES BRUSHED T-SHIRT",
+   "detail": "fatigue green · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-golden-hay?variant=56678755467589",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3651_111.jpg?v=1791813575&width=800",
+   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525368133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005836-3453_111.jpg?v=1791813569&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S",
-    "M",
     "L",
-    "XL",
     "XXL"
    ]
   },
@@ -308,7 +304,7 @@
   {
    "brand": "Nike",
    "name": "W Air Max Dolce Lthr",
-   "detail": "Sizes 39–46 · Unisex",
+   "detail": "Sizes 39–45.5 · Unisex",
    "shop": "OVERKILL",
    "price": 50,
    "was": 179,
@@ -326,19 +322,18 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JILAANA T-SHIRT",
-   "detail": "moonlit lilac · Sizes XS–XXL · Women",
+   "name": "IDAARA T-SHIRT",
+   "detail": "golden hay · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jilaana-t-shirt-moonlit-lilac?variant=56678886605125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004769-3633_111.jpg?v=1791813625&width=800",
+   "url": "https://www.armedangels.com/products/idaara-t-shirt-golden-hay?variant=56678755467589",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3651_111.jpg?v=1791813575&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
@@ -469,40 +464,44 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "foam-white · Size XL",
+   "name": "JILAANA T-SHIRT",
+   "detail": "moonlit lilac · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-foam-white?variant=57299190710597",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3663_111.jpg?v=1791813494&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/jilaana-t-shirt-moonlit-lilac?variant=56678886605125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004769-3633_111.jpg?v=1791813625&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear",
-    "sport"
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XL"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra UFO Cargo Denim Moon TAB",
-   "detail": "Sizes 24–25",
+   "name": "x-tra MONSTER Chino DUST TAB",
+   "detail": "Size 25",
    "shop": "HOMEBOY",
-   "price": 22,
-   "was": 109.99,
+   "price": 20,
+   "was": 100,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-ufo-cargo-denim-moon-tab?variant=58393870401910",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200888_Product.jpg?v=1701962484&width=800",
-   "tag": "Utility pick",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-dust-tab?variant=58393938755958",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-82x-traMONSTERChinoDUST_1.jpg?v=1723129062&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
@@ -551,7 +550,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Rejuven 8 OG SE",
-   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–40 · Women",
+   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 44,
    "was": 149,
@@ -610,41 +609,40 @@
   },
   {
    "brand": "Armedangels",
-   "name": "ZEBRA MUSTER U-BOOT-AUSSCHNITT TOP",
-   "detail": "sandstone · Sizes XS–XL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "foam-white · Size XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top-sandstone?variant=57299200639301",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-foam-white?variant=57299190710597",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3663_111.jpg?v=1791813494&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
+    "streetwear",
     "sport"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
     "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER GOTHIC CORD SHORTS",
-   "detail": "Size 24",
+   "name": "x-tra UFO Cargo Denim Moon TAB",
+   "detail": "Sizes 24–25",
    "shop": "HOMEBOY",
-   "price": 20,
-   "was": 99.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-gothic-cord-shorts?variant=47464137490711",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERGOTHICCORDSHORTS-4.jpg?v=1702292642&width=800",
-   "tag": "Skate & baggy",
+   "price": 22,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-ufo-cargo-denim-moon-tab?variant=58393870401910",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200888_Product.jpg?v=1701962484&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
@@ -710,7 +708,7 @@
   {
    "brand": "Nike",
    "name": "Nike SHOX R4 QS",
-   "detail": "Sizes 4.5–9.5 · Men",
+   "detail": "Sizes 4.5–9 · Men",
    "shop": "AFEW",
    "price": 79.99,
    "was": 159.99,
@@ -747,46 +745,44 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS · Women",
+   "name": "ZEBRA MUSTER U-BOOT-AUSSCHNITT TOP",
+   "detail": "sandstone · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts-sandstone?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top-sandstone?variant=57299200639301",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "hb. Sweater Vest GREY HEATHER",
-   "detail": "Sizes XS–XL",
+   "name": "x-tra MONSTER GOTHIC CORD SHORTS",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
-   "price": 19.99,
-   "was": 69.99,
-   "category": "Jackets",
-   "url": "https://homeboy.eu/products/hb-sweater-vest-grey-heather?variant=58393873777014",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SW3300-12hb.SweaterVestFront.jpg?v=1740574893&width=800",
+   "price": 20,
+   "was": 99.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-gothic-cord-shorts?variant=47464137490711",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERGOTHICCORDSHORTS-4.jpg?v=1702292642&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
     "streetwear"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Dickies",
@@ -886,42 +882,46 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LAMINIAA TOP",
-   "detail": "washed berry · Sizes L–XL · Women",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/laminiaa-top-washed-berry?variant=55610405880133",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007707-3563_111.jpg?v=1791813635&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts-sandstone?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "L",
-    "XL"
+    "XS"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Indigo TAB",
-   "detail": "Size 28",
+   "name": "hb. Sweater Vest GREY HEATHER",
+   "detail": "Sizes XS–XL",
    "shop": "HOMEBOY",
-   "price": 29.99,
-   "was": 100,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-indigo-tab?variant=58393932497270",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1079x-traMonsterIndigofrontmehrblau.jpg?v=1761752341&width=800",
+   "price": 19.99,
+   "was": 69.99,
+   "category": "Jackets",
+   "url": "https://homeboy.eu/products/hb-sweater-vest-grey-heather?variant=58393873777014",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SW3300-12hb.SweaterVestFront.jpg?v=1740574893&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
     "streetwear"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Dickies",
@@ -1022,35 +1022,35 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "granit · Sizes S–L · Men",
+   "name": "LAMINIAA TOP",
+   "detail": "washed berry · Sizes L–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-granit?variant=56186066796869",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3578_111.jpg?v=1796751705&width=800",
+   "url": "https://www.armedangels.com/products/laminiaa-top-washed-berry?variant=55610405880133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007707-3563_111.jpg?v=1791813635&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "S",
-    "L"
+    "L",
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK Pants WASHED BLUE TAB",
-   "detail": "Sizes 24–29",
+   "name": "x-tra MONSTER Denim Indigo TAB",
+   "detail": "Size 28",
    "shop": "HOMEBOY",
-   "price": 26.99,
-   "was": 89.99,
+   "price": 29.99,
+   "was": 100,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-washed-blue-tab?variant=58394365067638",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA0700-81x-traWORKPantsDenimWASHEDBLUEFLAT_1.png?v=1722409699&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-indigo-tab?variant=58393932497270",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1079x-traMonsterIndigofrontmehrblau.jpg?v=1761752341&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1158,13 +1158,13 @@
   {
    "brand": "Armedangels",
    "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes M–XXL · Men",
+   "detail": "granit · Sizes S–L · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066665797",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1796751705&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-granit?variant=56186066796869",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3578_111.jpg?v=1796751705&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1172,22 +1172,20 @@
    ],
    "department": "Men",
    "sizes": [
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "S",
+    "L"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim WASHED GREY TAB",
-   "detail": "Size 24",
+   "name": "x-tra WORK Pants WASHED BLUE TAB",
+   "detail": "Sizes 24–29",
    "shop": "HOMEBOY",
-   "price": 29.99,
-   "was": 99.99,
+   "price": 26.99,
+   "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-grey-tab?variant=58394347143542",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085x-traMONSTERDenimWASHEDGREYfront_resized.jpg?v=1761823521&width=800",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-washed-blue-tab?variant=58394365067638",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA0700-81x-traWORKPantsDenimWASHEDBLUEFLAT_1.png?v=1722409699&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1295,13 +1293,13 @@
   {
    "brand": "Armedangels",
    "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "foam · Sizes L–XXL · Men",
+   "detail": "washed berry · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-foam?variant=56186066534725",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3472_111.jpg?v=1796751702&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066665797",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1796751705&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1309,6 +1307,7 @@
    ],
    "department": "Men",
    "sizes": [
+    "M",
     "L",
     "XL",
     "XXL"
@@ -1316,19 +1315,18 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra CARGO PANTS Olive TAB",
-   "detail": "Sizes 26–30",
+   "name": "x-tra MONSTER Denim WASHED GREY TAB",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 29.99,
    "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive-tab?variant=58393874104694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
-   "tag": "Utility pick",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-grey-tab?variant=58394347143542",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085x-traMONSTERDenimWASHEDGREYfront_resized.jpg?v=1761823521&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
@@ -1431,37 +1429,36 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "silver melange-white · Sizes XS–L · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "foam · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-foam?variant=56186066534725",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3472_111.jpg?v=1796751702&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra ALIEN Cargo Cord Black TAB",
-   "detail": "Sizes 22–24",
+   "name": "x-tra CARGO PANTS Olive TAB",
+   "detail": "Sizes 26–30",
    "shop": "HOMEBOY",
-   "price": 32.99,
-   "was": 109.98,
+   "price": 29.99,
+   "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-alien-cargo-cord-black?variant=58630058639734",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200951_Product.jpg?v=1701963884&width=800",
+   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive-tab?variant=58393874104694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
    "tag": "Utility pick",
    "styles": [
     "skate",
@@ -1568,13 +1565,13 @@
   {
    "brand": "Armedangels",
    "name": "KANITAA GESTREIFTES TOP",
-   "detail": "white-foam · Sizes XS–XXL · Women",
+   "detail": "silver melange-white · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1585,25 +1582,24 @@
     "XS",
     "S",
     "M",
-    "L",
-    "XL",
-    "XXL"
+    "L"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord UBOOT TAB",
-   "detail": "Size 24",
+   "name": "x-tra ALIEN Cargo Cord Black TAB",
+   "detail": "Sizes 22–24",
    "shop": "HOMEBOY",
-   "price": 33,
-   "was": 109.99,
+   "price": 32.99,
+   "was": 109.98,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot-tab?variant=58393916703094",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-alien-cargo-cord-black?variant=58630058639734",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/200951_Product.jpg?v=1701963884&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
@@ -1649,7 +1645,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–46 · Women",
+   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
    "price": 36,
    "was": 99,
@@ -1703,17 +1699,18 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL · Women",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "white-foam · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Women",
    "sizes": [
@@ -1721,19 +1718,20 @@
     "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord CHOCOLATE BROWN",
-   "detail": "Size 25",
+   "name": "x-tra MONSTER Cord UBOOT TAB",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-chocolate-brown?variant=58393860604278",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERvs.BAGGYCordCHOCOLATEBROWN-43_1_bb55e197-5fc4-450b-b486-a6a4d3d45287.jpg?v=1756809945&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot-tab?variant=58393916703094",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1839,38 +1837,37 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Sizes S–XL · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299190939973",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
-   "tag": "Street edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "sport",
-    "statement"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
+    "XS",
     "S",
+    "M",
     "L",
     "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord UBOOT",
+   "name": "x-tra MONSTER Cord CHOCOLATE BROWN",
    "detail": "Size 25",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot?variant=58393898484086",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-chocolate-brown?variant=58393860604278",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERvs.BAGGYCordCHOCOLATEBROWN-43_1_bb55e197-5fc4-450b-b486-a6a4d3d45287.jpg?v=1756809945&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -1977,35 +1974,35 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Sizes XL–XXL · Women",
+   "detail": "white-AA yellow · Size XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183894853",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299191038277",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
    "tag": "Street edit",
    "styles": [
     "minimal",
     "streetwear",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord OLIVE TAB",
+   "name": "x-tra MONSTER Cord UBOOT",
    "detail": "Size 25",
    "shop": "HOMEBOY",
    "price": 33,
    "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-olive-tab?variant=58095435776374",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1001-83X-TRAMONSTERCordOLIVE_2_e4d6a12b-80bd-4270-88c0-08d824799c68.png?v=1702900053&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-uboot?variant=58393898484086",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/Monster_Cord_Uboot_Front.jpg?v=1756822217&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2111,36 +2108,36 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "foam · Sizes S–XXL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Sizes XL–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217300293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183894853",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
+    "streetwear",
     "sport"
    ],
    "department": "Women",
    "sizes": [
-    "S",
     "XL",
     "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER 3-D Denim WASHED BLUE",
-   "detail": "Size 24",
+   "name": "x-tra MONSTER Cord OLIVE TAB",
+   "detail": "Size 25",
    "shop": "HOMEBOY",
-   "price": 30,
-   "was": 99.99,
+   "price": 33,
+   "was": 109.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-3-d-denim-washed-blue?variant=58393943900534",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1864-81x-traMONSTER3-DDenimWASHEDBLUE.jpg?v=1747218173&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-olive-tab?variant=58095435776374",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1001-83X-TRAMONSTERCordOLIVE_2_e4d6a12b-80bd-4270-88c0-08d824799c68.png?v=1702900053&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2151,14 +2148,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Bricklane t-shirt",
+   "name": "Enterprise light weight t-shirt",
    "detail": "Black · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8rblk1-black?variant=45766121947322",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8RBLK-1_54ac5ccc-592f-45ac-ab52-63ce100b6a37.jpg?v=1779221159&width=800",
+   "url": "https://dickies.eu/products/enterprise-light-weight-t-shirt-dk0a4yrnblk1-black?variant=45766078890170",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YRNBLK-1_e0cd0aa8-f469-40e0-95bc-ec6d8b158c9c.jpg?v=1779221193&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2250,37 +2247,36 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL",
+   "name": "KARDAA T-SHIRT",
+   "detail": "foam · Sizes S–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217300293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
-   "detail": "Sizes 22–28",
+   "name": "x-tra MONSTER 3-D Denim WASHED BLUE",
+   "detail": "Size 24",
    "shop": "HOMEBOY",
-   "price": 27,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
+   "price": 30,
+   "was": 99.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-3-d-denim-washed-blue?variant=58393943900534",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1864-81x-traMONSTER3-DDenimWASHEDBLUE.jpg?v=1747218173&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2291,14 +2287,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Enterprise light weight t-shirt",
-   "detail": "Black · Size XS",
+   "name": "Desert Crest t-shirt",
+   "detail": "Whitecap grey · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/enterprise-light-weight-t-shirt-dk0a4yrnblk1-black?variant=45766078890170",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YRNBLK-1_e0cd0aa8-f469-40e0-95bc-ec6d8b158c9c.jpg?v=1779221193&width=800",
+   "url": "https://dickies.eu/products/desert-crest-t-shirt-dk0a88ddf901-white?variant=45766023577786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88DDF90-1_ea12bc00-9a6f-4499-bb47-20f258eb4e00.jpg?v=1779221211&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2393,14 +2389,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "ZEBRA MUSTER U-BOOT AUSSCHNITT TOP",
-   "detail": "sandstone · Sizes XS–XL",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200639301",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
@@ -2410,19 +2406,20 @@
     "XS",
     "S",
     "M",
+    "L",
     "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Shorts Moon TAB",
-   "detail": "Sizes 22–34",
+   "name": "x-tra MONSTER Denim Shorts Washed Blue TAB",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-blue-tab?variant=59407296528758",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERDenimSHORTSWASHEDBLUE-81-0.jpg?v=1777288192&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2433,14 +2430,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Desert Crest t-shirt",
-   "detail": "Whitecap grey · Size XS",
+   "name": "Apison light weight t-shirt",
+   "detail": "Dark blue · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/desert-crest-t-shirt-dk0a88ddf901-white?variant=45766023577786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88DDF90-1_ea12bc00-9a6f-4499-bb47-20f258eb4e00.jpg?v=1779221211&width=800",
+   "url": "https://dickies.eu/products/apison-light-weight-t-shirt-dk0a87qml181-navy?variant=45766016204986",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QML18-1_f964725d-bcac-4864-9771-947d33df5830.jpg?v=1779221160&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2448,7 +2445,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -2535,35 +2532,36 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Sizes XL–XXL",
+   "name": "ZEBRA MUSTER U-BOOT AUSSCHNITT TOP",
+   "detail": "sandstone · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183894853",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200639301",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear"
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XL",
-    "XXL"
+    "XS",
+    "S",
+    "M",
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Chino BLACK TAB",
-   "detail": "Sizes 25–26",
+   "name": "x-tra MONSTER Shorts Moon TAB",
+   "detail": "Sizes 22–34",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-shorts-moon-tab?variant=59407217230198",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra-MONSTER-Shorts-Moon1_5c638741-be7d-493a-a761-9064ab277729.jpg?v=1776957220&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2574,14 +2572,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Apison light weight t-shirt",
-   "detail": "Dark blue · Size S",
+   "name": "Amberley lightweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/apison-light-weight-t-shirt-dk0a87qml181-navy?variant=45766016204986",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QML18-1_f964725d-bcac-4864-9771-947d33df5830.jpg?v=1779221160&width=800",
+   "url": "https://dickies.eu/products/amberley-lightweight-t-shirt-dk0a8e1oc481-white?variant=45766670287034",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8E1OC48-1_044b3104-e047-4046-a2b5-c31e2d550579.jpg?v=1779221468&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2589,7 +2587,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -2674,33 +2672,35 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Sizes XL–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183894853",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "XL",
+    "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
-   "detail": "Sizes 27–33",
+   "name": "x-tra MONSTER Chino BLACK TAB",
+   "detail": "Sizes 25–26",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360545654",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-black-tab?variant=58394367361398",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1400-10x-traMONSTERChinoBlack_1.jpg?v=1723128922&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2711,14 +2711,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Bricklane t-shirt",
-   "detail": "White · Size XS",
+   "name": "Sunflower lightweight t-shirt",
+   "detail": "Dark brown · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/bricklane-t-shirt-dk0a4z8r0wh1-white?variant=45766131024058",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4Z8R0WH-1_b4733d25-5d42-4330-9262-4b77d3c89d34.jpg?v=1779221193&width=800",
+   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2817,35 +2817,33 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "white · Sizes XS–S · Women",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK Pants MOON TAB",
-   "detail": "Sizes 24–29",
+   "name": "x-tra LOOSE Flex Denim Washed Blue TAB",
+   "detail": "Sizes 27–33",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
+   "url": "https://homeboy.eu/products/x-tra-loose-flex-denim-washed-blue-tab?variant=58394360545654",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-tra_LOOSE_Denim_washed_Blue_7d941c60-64fc-4978-b289-e69086edf826.jpg?v=1759141166&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -2856,20 +2854,20 @@
   },
   {
    "brand": "Dickies",
-   "name": "Amberley lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "Bridal rose · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/amberley-lightweight-t-shirt-dk0a8e1oc481-white?variant=45766670287034",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8E1OC48-1_044b3104-e047-4046-a2b5-c31e2d550579.jpg?v=1779221468&width=800",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS"
    ]
@@ -2965,13 +2963,13 @@
   {
    "brand": "Armedangels",
    "name": "V-NECK T-SHIRT",
-   "detail": "black · Sizes XS–S · Women",
+   "detail": "white · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -2985,14 +2983,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra WORK PANTS Black TAB",
-   "detail": "Sizes 25–27",
+   "name": "x-tra WORK Pants MOON TAB",
+   "detail": "Sizes 24–29",
    "shop": "HOMEBOY",
    "price": 27,
    "was": 89.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-moon-tab?variant=58394355859830",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/WORKERMOONFRONT_829dbf0a-0151-4a6a-9d7e-f313ddfecb7d.png?v=1722505107&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3003,22 +3001,24 @@
   },
   {
    "brand": "Dickies",
-   "name": "Sunflower lightweight t-shirt",
-   "detail": "Dark brown · Size XS",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Sizes XS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -3110,63 +3110,61 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "pure · Sizes M–XXL · Men",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-pure?variant=56485743624517",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-3233_111.jpg?v=1791813628&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "M",
-    "XL",
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
-   "detail": "Sizes 22–31",
+   "name": "x-tra WORK PANTS Black TAB",
+   "detail": "Sizes 25–27",
    "shop": "HOMEBOY",
-   "price": 24,
-   "was": 79.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
-   "tag": "Utility pick",
+   "price": 27,
+   "was": 89.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-work-pants-black-tab-kopie?variant=58394349502838",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201347_Product.jpg?v=1702288063&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "Bridal rose · Size XS · Women",
+   "name": "Derby midweight t-shirt",
+   "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
+   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -3252,13 +3250,13 @@
   {
    "brand": "Armedangels",
    "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Sizes S–XXL · Men",
+   "detail": "pure · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743362373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-pure?variant=56485743624517",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-3233_111.jpg?v=1791813628&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -3266,51 +3264,48 @@
    ],
    "department": "Men",
    "sizes": [
-    "S",
     "M",
-    "L",
     "XL",
     "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER CHINO SHORTS Dust TAB",
-   "detail": "Sizes 22–28",
+   "name": "x-tra MONSTER CARGO SHORTS OLIVE TAB",
+   "detail": "Sizes 22–31",
    "shop": "HOMEBOY",
    "price": 24,
    "was": 79.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-chino-shorts-dust-tab?variant=59407348531574",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1400-82_2_636bf907-a236-40c4-b1b4-0dfacb15108c.jpg?v=1723129899&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-monster-cargo-shorts-olive-tab?variant=59407351480694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1500-83x-traMONSTERCargoSHORTSOLIVE_1.jpg?v=1712828819&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Sizes XS–M · Women",
+   "name": "Aitkin lightweight t-shirt",
+   "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
+   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -3339,7 +3334,7 @@
   {
    "brand": "Nike",
    "name": "Nike Dunk Low Retro Premium *Corduroy*",
-   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40.5 · Unisex",
+   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
    "shop": "ASPHALTGOLD",
    "price": 60,
    "was": 129,
@@ -3400,35 +3395,38 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Sizes M–XXL · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes S–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797757253",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743362373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
+    "S",
     "M",
+    "L",
+    "XL",
     "XXL"
    ]
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER GOTHIC Denim WASHED BLUE TAB",
-   "detail": "Size 25",
+   "name": "x-tra MONSTER CHINO SHORTS Dust TAB",
+   "detail": "Sizes 22–28",
    "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 109.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-gothic-denim-washed-blue-tab?variant=58393868697974",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1900-81x-traMONSTERGOTHICDenimWASHEDBLUE.png?v=1738152507&width=800",
+   "price": 24,
+   "was": 79.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-chino-shorts-dust-tab?variant=59407348531574",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1400-82_2_636bf907-a236-40c4-b1b4-0dfacb15108c.jpg?v=1723129899&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -3439,14 +3437,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby midweight t-shirt",
-   "detail": "White · Size S",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3454,7 +3452,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -3562,44 +3560,42 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "PENCIL Tee POPPY RED",
-   "detail": "Sizes XXS–S",
+   "name": "x-tra MONSTER GOTHIC Denim WASHED BLUE TAB",
+   "detail": "Size 25",
    "shop": "HOMEBOY",
-   "price": 14.99,
-   "was": 40,
-   "category": "T-shirts",
-   "url": "https://homeboy.eu/products/pencil-tee-poppy-red?variant=58393927287158",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/PENCILTEERED.png?v=1740144399&width=800",
-   "tag": "Statement color",
+   "price": 39.99,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-gothic-denim-washed-blue-tab?variant=58393868697974",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1900-81x-traMONSTERGOTHICDenimWASHEDBLUE.png?v=1738152507&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XXS",
-    "S"
-   ]
+   "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Aitkin lightweight t-shirt",
-   "detail": "White · Size S",
+   "name": "Loose Wave lightweight t-shirt",
+   "detail": "Black · Sizes XS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
+   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562906298",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "S"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -3709,42 +3705,44 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "MASTERBOY Tee BLACK",
-   "detail": "Size XXS",
+   "name": "PENCIL Tee POPPY RED",
+   "detail": "Sizes XXS–S",
    "shop": "HOMEBOY",
    "price": 14.99,
    "was": 40,
    "category": "T-shirts",
-   "url": "https://homeboy.eu/products/masterboy-tee-black?variant=58393950421366",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01TS3065-10MASTERBOYTEEBLACKFRONT.jpg?v=1740049938&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/pencil-tee-poppy-red?variant=58393927287158",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/PENCILTEERED.png?v=1740144399&width=800",
+   "tag": "Statement color",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Not specified",
    "sizes": [
-    "XXS"
+    "XXS",
+    "S"
    ]
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Icon midweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88go0wh1-white?variant=45766570311866",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GO0WH-1_c31a6ab5-c40b-4cbe-9627-d9781ce53a39.jpg?v=1779221480&width=800",
+   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -3858,43 +3856,42 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra CARGO PANTS Olive",
-   "detail": "Sizes 26–31",
+   "name": "MASTERBOY Tee BLACK",
+   "detail": "Size XXS",
    "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 99.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive?variant=47463942553879",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
-   "tag": "Utility pick",
+   "price": 14.99,
+   "was": 40,
+   "category": "T-shirts",
+   "url": "https://homeboy.eu/products/masterboy-tee-black?variant=58393950421366",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01TS3065-10MASTERBOYTEEBLACKFRONT.jpg?v=1740049938&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XXS"
+   ]
   },
   {
    "brand": "Dickies",
-   "name": "Loose Wave lightweight t-shirt",
-   "detail": "Black · Sizes XS–M · Women",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562906298",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M"
+    "XS"
    ]
   },
   {
@@ -4000,40 +3997,41 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim washed Black TAB",
-   "detail": "Sizes 22–26",
+   "name": "x-tra CARGO PANTS Olive",
+   "detail": "Sizes 26–31",
    "shop": "HOMEBOY",
    "price": 39.99,
    "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-black-tab?variant=58393922896246",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085_x-traMONSTERDenimWASHED_BLACK_front_resized.jpg?v=1761824185&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-cargo-pants-olive?variant=47463942553879",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/201512_Product.jpg?v=1702290324&width=800",
+   "tag": "Utility pick",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Icon midweight t-shirt",
-   "detail": "White · Size S · Women",
+   "name": "Dry Ridge lightweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
+   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -4140,14 +4138,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Washed Blue TAB",
-   "detail": "Sizes 22–34",
+   "name": "x-tra MONSTER Denim washed Black TAB",
+   "detail": "Sizes 22–26",
    "shop": "HOMEBOY",
    "price": 39.99,
    "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-blue-tab?variant=58393936527734",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1081x-tramonsterdenimwashedblueback.jpg?v=1761751066&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-black-tab?variant=58393922896246",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1085_x-traMONSTERDenimWASHED_BLACK_front_resized.jpg?v=1761824185&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -4158,14 +4156,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Dry Ridge lightweight t-shirt",
+   "detail": "Light grey · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
+   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853a281-grey?variant=45766527320250",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853A28-1_0e4ee0e8-a776-4f36-a3b6-0c6450d673e8.jpg?v=1779221415&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4173,7 +4171,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -4282,36 +4280,32 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra BEACH BAGGY Linen Pant Butter",
-   "detail": "Sizes XS–S",
+   "name": "x-tra MONSTER Denim Washed Blue TAB",
+   "detail": "Sizes 22–34",
    "shop": "HOMEBOY",
-   "price": 28,
-   "was": 70,
+   "price": 39.99,
+   "was": 99.99,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
-   "tag": "Romantic find",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-washed-blue-tab?variant=58393936527734",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1081x-tramonsterdenimwashedblueback.jpg?v=1761751066&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "boho"
+    "streetwear"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S"
-   ]
+   "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Dry Ridge lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Summerdale lightweight t-shirt",
+   "detail": "Retro indigo · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4319,7 +4313,7 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -4349,32 +4343,36 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Cord DARK GREY TAB",
-   "detail": "Size 27",
+   "name": "x-tra BEACH BAGGY Linen Pant Butter",
+   "detail": "Sizes XS–S",
    "shop": "HOMEBOY",
-   "price": 44,
-   "was": 109.99,
+   "price": 28,
+   "was": 70,
    "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-beach-baggy-linen-pant-butter?variant=55816748728694",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA1200-68x-traBEACHBAGGYLinenPantBUTTER-68_1.1.jpg?v=1773436547&width=800",
+   "tag": "Romantic find",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "boho"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Dickies",
-   "name": "Dry Ridge lightweight t-shirt",
-   "detail": "Light grey · Size S",
+   "name": "Summerdale lightweight t-shirt",
+   "detail": "Beige · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853a281-grey?variant=45766527320250",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853A28-1_0e4ee0e8-a776-4f36-a3b6-0c6450d673e8.jpg?v=1779221415&width=800",
+   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yail441-white?variant=45766475382970",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIL44-1_a3fee9aa-92c9-4d2f-87ed-90d149c80986.jpg?v=1779221397&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4410,39 +4408,38 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
-   "detail": "Sizes 24–28",
+   "name": "x-tra MONSTER Cord DARK GREY TAB",
+   "detail": "Size 27",
    "shop": "HOMEBOY",
-   "price": 36,
-   "was": 89.99,
-   "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
-   "tag": "Retro find",
+   "price": 44,
+   "was": 109.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-monster-cord-dark-grey-tab?variant=58393920012662",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/MONSTERCORDDARKGREYFRONT.png?v=1748935651&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Summerdale lightweight t-shirt",
-   "detail": "Retro indigo · Size S",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yairi21-blue?variant=45766494781626",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIRI2-1_985f7d3a-6f66-4639-9818-9faccd719898.jpg?v=1779221433&width=800",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxwhx1-white?variant=45766663635130",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXWHX-1_0a5fa10f-3ecb-4249-baf6-14cd9663af1d.jpg?v=1779221443&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "S"
    ]
@@ -4473,14 +4470,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
-   "detail": "Sizes 22–36",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 24–28",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-black-tab?variant=59407370125686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-87_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1775632035&width=800",
    "tag": "Retro find",
    "styles": [
     "skate",
@@ -4492,22 +4489,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Summerdale lightweight t-shirt",
-   "detail": "Beige · Size S",
+   "name": "Derby raglan midweight t-shirt",
+   "detail": "White · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/summerdale-lightweight-t-shirt-dk0a4yail441-white?variant=45766475382970",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A4YAIL44-1_a3fee9aa-92c9-4d2f-87ed-90d149c80986.jpg?v=1779221397&width=800",
+   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -4538,14 +4535,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
+   "name": "x-tra DESPERADO Denim SHORTS VINTAGE BLUE TAB",
    "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "url": "https://homeboy.eu/products/x-tra-desperado-denim-shorts-vintage-blue-tab?variant=59407357837686",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH2200-86_x-tra_DESPERADOS_Denim_SHORTS_VINTAGE_BLUE-86_1.jpg?v=1775632835&width=800",
    "tag": "Retro find",
    "styles": [
     "skate",
@@ -4557,22 +4554,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "White · Size S · Women",
+   "name": "Irondale midweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxwhx1-white?variant=45766663635130",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXWHX-1_0a5fa10f-3ecb-4249-baf6-14cd9663af1d.jpg?v=1779221443&width=800",
+   "url": "https://dickies.eu/products/irondale-midweight-t-shirt-dk0a88pdc481-grey?variant=45766590365882",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PDC48-1_14ebd09d-5707-462b-96c9-f9a2437e5bf1.jpg?v=1779221430&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -4601,40 +4598,42 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
-   "detail": "Sizes 22–30",
+   "name": "x-tra Monster Vintage SHORTS VINTAGE BLACK TAB",
+   "detail": "Sizes 22–36",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
-   "tag": "Skate & baggy",
+   "url": "https://homeboy.eu/products/x-tra-monster-vintage-shorts-vintage-black-tab?variant=59407340634486",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1087-87_x-tra_MONSTER_Vintage_Denim_SHORTS_VINTAGE_BLACK-87_1.jpg?v=1742910280&width=800",
+   "tag": "Retro find",
    "styles": [
     "skate",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
    "department": "Not specified",
    "sizes": []
   },
   {
    "brand": "Dickies",
-   "name": "Derby raglan midweight t-shirt",
-   "detail": "White · Size XS · Women",
+   "name": "Torrey lightweight t-shirt",
+   "detail": "White · Sizes XS–S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
+   "url": "https://dickies.eu/products/torrey-lightweight-t-shirt-dk0a88890wh1-white?variant=45766540984506",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88890WH-1_5d63adce-0605-4aa2-b87b-b4f93bc76563.jpg?v=1779221463&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -4663,14 +4662,14 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
+   "name": "x-tra MONSTER Denim SHORTS Washed Grey TAB",
    "detail": "Sizes 22–30",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-grey-tab?variant=59407335915894",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-85x-traMONSTERDenimWASHEDGREY_2.jpg?v=1712829664&width=800",
    "tag": "Skate & baggy",
    "styles": [
     "skate",
@@ -4681,18 +4680,19 @@
   },
   {
    "brand": "Dickies",
-   "name": "Irondale midweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Plain City lightweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/irondale-midweight-t-shirt-dk0a88pdc481-grey?variant=45766590365882",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PDC48-1_14ebd09d-5707-462b-96c9-f9a2437e5bf1.jpg?v=1779221430&width=800",
-   "tag": "Workwear",
+   "url": "https://dickies.eu/products/plain-city-lightweight-t-shirt-dk0a88ji0wh1-white?variant=45766581059770",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JI0WH-1_42ce90ab-b74c-476e-858f-a11a99bec25b.jpg?v=1779221427&width=800",
+   "tag": "Quiet essential",
    "styles": [
     "skate",
-    "utility"
+    "utility",
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
@@ -4727,13 +4727,13 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "x-tra MONSTER Denim Shorts Washed Black",
-   "detail": "Sizes 32–34",
+   "name": "x-tra MONSTER Denim Shorts Washed Black TAB",
+   "detail": "Sizes 22–30",
    "shop": "HOMEBOY",
    "price": 36,
    "was": 89.99,
    "category": "Shorts",
-   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393918112118",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black-tab?variant=59407320514934",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
    "tag": "Skate & baggy",
    "styles": [
@@ -4745,23 +4745,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Torrey lightweight t-shirt",
-   "detail": "White · Sizes XS–S",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/torrey-lightweight-t-shirt-dk0a88890wh1-white?variant=45766540984506",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88890WH-1_5d63adce-0605-4aa2-b87b-b4f93bc76563.jpg?v=1779221463&width=800",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88jt0wh1-white?variant=45766582141114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JT0WH-1_726d7af4-73b1-4329-b28e-4966cc760cca.jpg?v=1779221444&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "M"
    ]
   },
   {
@@ -4774,6 +4773,67 @@
    "category": "T-shirts",
    "url": "https://www.reebok.eu/products/wardrobe-essentials-cropped-t-shirt-100254303-4508?variant=56638255759708",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254303_155331_FR_Model_eCom.jpg?v=1770918697&width=800",
+   "tag": "Retro sport",
+   "styles": [
+    "sport",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M"
+   ]
+  },
+  {
+   "brand": "HOMEBOY",
+   "name": "x-tra MONSTER Denim Shorts Washed Black",
+   "detail": "Sizes 31–34",
+   "shop": "HOMEBOY",
+   "price": 36,
+   "was": 89.99,
+   "category": "Shorts",
+   "url": "https://homeboy.eu/products/x-tra-monster-denim-shorts-washed-black?variant=58393918079350",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SH1084-84x-traMONSTERDenimSHORTSWASHEDBLACK-84-1.jpg?v=1775572702&width=800",
+   "tag": "Skate & baggy",
+   "styles": [
+    "skate",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Dickies",
+   "name": "Plainville ringer lightweight t-shirt",
+   "detail": "Stormy sea · Size M · Women",
+   "shop": "DICKIES",
+   "price": 15,
+   "was": 30,
+   "category": "T-shirts",
+   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrl371-blue?variant=45766575456442",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRL37-1_7823799c-beb6-4444-9db7-4d92a9147a58.jpg?v=1779221472&width=800",
+   "tag": "Workwear",
+   "styles": [
+    "skate",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": [
+    "M"
+   ]
+  },
+  {
+   "brand": "Reebok",
+   "name": "Athlete Men's T-shirt",
+   "detail": "Sizes XXS–M · Men",
+   "shop": "REEBOK",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-7-shorts-100254302-4479?variant=56638255300956",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254302_155331_FR_Model_eCom.jpg?v=1770918640&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4812,76 +4872,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Plain City lightweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Plainville ringer lightweight t-shirt",
+   "detail": "White · Sizes XS–L · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/plain-city-lightweight-t-shirt-dk0a88ji0wh1-white?variant=45766581059770",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JI0WH-1_42ce90ab-b74c-476e-858f-a11a99bec25b.jpg?v=1779221427&width=800",
-   "tag": "Quiet essential",
-   "styles": [
-    "skate",
-    "utility",
-    "minimal"
-   ],
-   "department": "Not specified",
-   "sizes": [
-    "XS"
-   ]
-  },
-  {
-   "brand": "Reebok",
-   "name": "Athlete Men's T-shirt",
-   "detail": "Sizes XXS–M · Men",
-   "shop": "REEBOK",
-   "price": 14,
-   "was": 35,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-7-shorts-100254302-4479?variant=56638255300956",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254302_155331_FR_Model_eCom.jpg?v=1770918640&width=800",
-   "tag": "Retro sport",
-   "styles": [
-    "sport",
-    "retro"
-   ],
-   "department": "Men",
-   "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M"
-   ]
-  },
-  {
-   "brand": "HOMEBOY",
-   "name": "x-tra BAGGY Denim WASHED GREY TAB",
-   "detail": "Sizes 22–27",
-   "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 89.99,
-   "category": "Trousers",
-   "url": "https://homeboy.eu/products/x-tra-baggy-denim-washed-grey-tab?variant=58393892749686",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01PA0380x-traBAGGYDenimWASHEDGREYfront_resized_205705ef-fc4f-4941-ae32-0d96712f46c1.jpg?v=1761822719&width=800",
-   "tag": "Skate & baggy",
-   "styles": [
-    "skate",
-    "streetwear"
-   ],
-   "department": "Not specified",
-   "sizes": []
-  },
-  {
-   "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size M · Women",
-   "shop": "DICKIES",
-   "price": 15,
-   "was": 30,
-   "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88jt0wh1-white?variant=45766582141114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JT0WH-1_726d7af4-73b1-4329-b28e-4966cc760cca.jpg?v=1779221444&width=800",
+   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrwhx1-white?variant=45766584762554",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRWHX-1_08e17620-2b1c-4f56-a10c-a5aa4a46f9d7.jpg?v=1779221436&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4889,7 +4887,9 @@
    ],
    "department": "Women",
    "sizes": [
-    "M"
+    "XS",
+    "S",
+    "L"
    ]
   },
   {
