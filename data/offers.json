@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:33:18.491Z",
+ "generatedAt": "2026-12-16T15:32:23.971Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,17 +14,17 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 871
+   "found": 870
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 234
+   "found": 231
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 371
+   "found": 370
   },
   {
    "source": "OVERKILL",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 1001
+   "found": 1030
   },
   {
    "source": "6PM",
@@ -181,12 +181,12 @@
   {
    "brand": "Armedangels",
    "name": "JAAMES BRUSHED T-SHIRT",
-   "detail": "fatigue green · Sizes L–XXL · Men",
+   "detail": "fatigue green · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525368133",
+   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525335365",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005836-3453_111.jpg?v=1791813569&width=800",
    "tag": "Sport edit",
    "styles": [
@@ -195,6 +195,7 @@
    ],
    "department": "Men",
    "sizes": [
+    "M",
     "L",
     "XL",
     "XXL"
@@ -323,7 +324,7 @@
   {
    "brand": "Armedangels",
    "name": "JILAANA T-SHIRT",
-   "detail": "moonlit lilac · Sizes XS–XL · Women",
+   "detail": "moonlit lilac · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -342,7 +343,8 @@
     "S",
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -523,23 +525,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Graphic Men's T-Shirt",
-   "detail": "Size 3XL · Men",
+   "name": "Trail Men's T-Shirt",
+   "detail": "Size XL · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 40,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-basketball-graphic-t-shirt-100242045-3295?variant=55324103770460",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242045_V1.jpg?v=1756402330&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/trail-t-shirt-100242217-3411?variant=55324124086620",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/143820-100242217_06.jpg?v=1758896711&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
     "retro",
-    "streetwear"
+    "utility"
    ],
    "department": "Men",
    "sizes": [
-    "3XL"
+    "XL"
    ]
   },
   {
@@ -552,10 +554,11 @@
    "category": "Shoes",
    "url": "https://www.asphaltgold.com/products/nike-wmns-rejuven-8-og-se-dark-field-brown-bright-cactus-brigt-cactus?variant=52895889981707",
    "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eramlwdxlfn-IO9932-200_Nike_Wmns-Rejuven-8-OG-SE-Dark-Field-Brown-Bright-Cactus-Brigt-Cactus_os-1.jpg?v=1771314541&width=800",
-   "tag": "Statement color",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
+    "retro",
     "statement"
    ],
    "department": "Women",
@@ -660,22 +663,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train 5\" Woven Men's Shorts",
-   "detail": "Size XL · Men",
+   "name": "ID Basketball Graphic Men's T-Shirt",
+   "detail": "Size 3XL · Men",
    "shop": "REEBOK",
-   "price": 18,
-   "was": 60,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
-   "tag": "Retro sport",
+   "price": 12,
+   "was": 40,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/reebok-identity-basketball-graphic-t-shirt-100242045-3295?variant=55324103770460",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242045_V1.jpg?v=1756402330&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Men",
    "sizes": [
-    "XL"
+    "3XL"
    ]
   },
   {
@@ -734,22 +738,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LAMINIAA TOP",
-   "detail": "seal grey · Size M",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/laminiaa-top-seal-grey?variant=55610405486917",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007707-3444_111.jpg?v=1791813491&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066665797",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
-    "M"
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -792,14 +799,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "RBK.B 7\" Stretch Woven Shorts",
-   "detail": "Size M · Men",
+   "name": "ID Train 5\" Woven Men's Shorts",
+   "detail": "Size XL · Men",
    "shop": "REEBOK",
    "price": 18,
    "was": 60,
    "category": "Shorts",
-   "url": "https://www.reebok.eu/products/rbk-b-7-stretch-woven-shorts-100243181-1315?variant=55324136636764",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243181_V1.jpg?v=1756398634&width=800",
+   "url": "https://www.reebok.eu/products/id-train-5-woven-shorts-100242119-11019?variant=55324114485596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242119_V1.jpg?v=1756323422&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -807,7 +814,7 @@
    ],
    "department": "Men",
    "sizes": [
-    "M"
+    "XL"
    ]
   },
   {
@@ -869,24 +876,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL · Men",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "silver melange-white · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -936,21 +943,23 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–38 · Kids",
+   "name": "RBK.B 7\" Stretch Woven Shorts",
+   "detail": "Size M · Men",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
+   "price": 18,
+   "was": 60,
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/rbk-b-7-stretch-woven-shorts-100243181-1315?variant=55324136636764",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243181_V1.jpg?v=1756398634&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "M"
+   ]
   },
   {
    "brand": "Nike",
@@ -1012,13 +1021,13 @@
   {
    "brand": "Armedangels",
    "name": "KANITAA GESTREIFTES TOP",
-   "detail": "silver melange-white · Sizes XS–M · Women",
+   "detail": "white-foam · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1028,7 +1037,9 @@
    "sizes": [
     "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XXL"
    ]
   },
   {
@@ -1073,13 +1084,13 @@
   {
    "brand": "Reebok",
    "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–36.5 · Kids",
+   "detail": "Sizes 34.5–38 · Kids",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1146,18 +1157,17 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "white-foam · Sizes XS–XXL · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
@@ -1165,8 +1175,7 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -1209,20 +1218,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Court Advance Surge Women's Sneakers",
-   "detail": "Sizes 37–40 · Women",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–36.5 · Kids",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Kids",
    "sizes": []
   },
   {
@@ -1283,23 +1292,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Sizes S–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183796549",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
     "S",
-    "M",
     "L",
     "XL"
    ]
@@ -1344,20 +1353,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Zig Hypnotica Running Shoes",
-   "detail": "Size 40.5 · Unisex",
+   "name": "Court Advance Surge Women's Sneakers",
+   "detail": "Sizes 37–40 · Women",
    "shop": "REEBOK",
-   "price": 30,
-   "was": 100,
+   "price": 24,
+   "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/zig-hypnotica-unisex-sneaker-100238014-2948?variant=55323976204636",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100238014_V1.jpg?v=1758894308&width=800",
+   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -1370,10 +1379,11 @@
    "category": "Shoes",
    "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-metallic-silver-black-anthracite-volt?variant=52819938738443",
    "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9ajvgrh5r3p-IB5824-001_Nike_Wmns-Air-Superfly_Metallic-Silver-Black-Anthracite-Volt_os-1.jpg?v=1768919389&width=800",
-   "tag": "Statement color",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
+    "retro",
     "statement"
    ],
    "department": "Women",
@@ -1417,23 +1427,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Size S · Women",
+   "name": "KARDAA T-SHIRT",
+   "detail": "foam · Sizes XL–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183796549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear",
     "sport"
    ],
    "department": "Women",
    "sizes": [
-    "S"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1551,22 +1561,23 @@
   {
    "brand": "Armedangels",
    "name": "KARDAA T-SHIRT",
-   "detail": "foam · Sizes XL–XXL · Women",
+   "detail": "pink mist · Sizes S–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
+   "url": "https://www.armedangels.com/products/kardaa-pink-mist?variant=55610216743237",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3433_111.jpg?v=1796320395&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "XL",
-    "XXL"
+    "S",
+    "XL"
    ]
   },
   {
@@ -1631,7 +1642,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–44.5 · Women",
+   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
    "price": 36,
    "was": 99,
@@ -1823,7 +1834,7 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Size S",
+   "detail": "white-foam · Sizes S–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -1837,7 +1848,9 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "S"
+    "S",
+    "L",
+    "XL"
    ]
   },
   {
@@ -1927,7 +1940,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797349089&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797433026&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2014,12 +2027,12 @@
   {
    "brand": "Reebok",
    "name": "DMX Comfort + Classic Walking Shoes",
-   "detail": "Sizes 35–44.5 · Unisex",
+   "detail": "Sizes 39–44.5 · Unisex",
    "shop": "REEBOK",
    "price": 36,
    "was": 120,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230757724",
+   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230921564",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
    "tag": "Retro sport",
    "styles": [
@@ -2521,6 +2534,7 @@
    "sizes": [
     "S",
     "M",
+    "L",
     "XL",
     "XXL"
    ]
@@ -2795,22 +2809,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "white · Size XS · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "sunflower · Size L · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-white?variant=56485797298501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-sunflower?variant=56186066141509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3456_111.jpg?v=1797010908&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "L"
    ]
   },
   {
@@ -2888,10 +2902,11 @@
    "category": "Shoes",
    "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
    "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
-   "tag": "Statement color",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
+    "retro",
     "statement"
    ],
    "department": "Women",
@@ -2937,24 +2952,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S · Women",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "white · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-white?variant=56485797298501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -3084,21 +3097,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "white · Size XS",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797298501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -3225,22 +3241,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Sizes XS–S",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "white · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797298501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -3311,12 +3326,12 @@
   {
    "brand": "Jordan",
    "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Anthracite / Metallic Silver · Sizes 36.5–43 · Women",
+   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
    "shop": "ASPHALTGOLD",
    "price": 75,
    "was": 159,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859309835",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
    "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
    "tag": "Statement color",
    "styles": [
@@ -3366,24 +3381,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Sizes S–XXL",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "S",
-    "M",
-    "XL",
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -3450,7 +3463,7 @@
   {
    "brand": "Nike",
    "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–38 · Unisex",
+   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
    "shop": "ASPHALTGOLD",
    "price": 95,
    "was": 199,
@@ -3468,20 +3481,21 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Cortez",
-   "detail": "Size 7 · Women",
+   "name": "Nike ACG Phassad",
+   "detail": "Sizes 10.5–13 · Men",
    "shop": "AFEW",
-   "price": 53.99,
-   "was": 99.99,
+   "price": 65.99,
+   "was": 119.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-cortez-lt-orewood-brn-fauna-brown-sail?variant=51870601412874",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-cortez-lt-orewood-brn-fauna-brown-sail-ib1857-100-footwear_20_3E_20sneaker.jpg?v=1759217738&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406478602",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797407054&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "utility"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
@@ -3505,20 +3519,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes S–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
+    "S",
+    "M",
     "L",
     "XL",
     "XXL"
@@ -3614,21 +3630,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike ACG Phassad",
-   "detail": "Sizes 10.5–13 · Men",
+   "name": "Nike WMNS Air Max Moto 2K SE",
+   "detail": "Sizes 7–7.5 · Women",
    "shop": "AFEW",
-   "price": 65.99,
-   "was": 119.99,
+   "price": 76.99,
+   "was": 139.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406478602",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797332356&width=800",
-   "tag": "Utility pick",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white?variant=52706683519242",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white-io4862-002-footwear_20_3E_20sneaker.jpg?v=1773398795&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "utility"
+    "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3653,23 +3668,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "sunflower · Size L",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066141509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "L"
    ]
   },
   {
@@ -3760,20 +3773,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Air Max Moto 2K SE",
-   "detail": "Sizes 7–7.5 · Women",
+   "name": "Nike Air Max Dn8",
+   "detail": "Sizes 8.5–12 · Men",
    "shop": "AFEW",
-   "price": 76.99,
-   "was": 139.99,
+   "price": 115.99,
+   "was": 209.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white?variant=52706683519242",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white-io4862-002-footwear_20_3E_20sneaker.jpg?v=1773398795&width=800",
+   "url": "https://www.afew-store.com/products/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey?variant=52597104345354",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797307214&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
@@ -3797,21 +3810,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA",
-   "detail": "tinted navy · Size XS · Women",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -3900,20 +3915,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max Dn8",
-   "detail": "Sizes 8.5–12 · Men",
+   "name": "Nike WMNS Shox Z",
+   "detail": "Sizes 6.5–9 · Women",
    "shop": "AFEW",
-   "price": 115.99,
-   "was": 209.99,
+   "price": 71.99,
+   "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey?variant=52597104345354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797307214&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52706605760778",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-silver-metallic-silver-black-io7843-002-footwear_20_3E_20sneaker.jpg?v=1773397715&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3937,18 +3952,17 @@
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA T-SHIRT",
-   "detail": "blue glow · Size XS · Women",
+   "name": "FARIBAA LEGGINGS",
+   "detail": "tinted navy · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-blue-glow?variant=55098961985861",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3432_111.jpg?v=1791813383&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
@@ -4038,20 +4052,22 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Shox Z",
-   "detail": "Sizes 6.5–9 · Women",
+   "name": "Nike ACG ULTRAFLY TRAIL SP",
+   "detail": "Sizes 8.5–12 · Men",
    "shop": "AFEW",
-   "price": 71.99,
-   "was": 129.99,
+   "price": 138.99,
+   "was": 249.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52706605760778",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-silver-metallic-silver-black-io7843-002-footwear_20_3E_20sneaker.jpg?v=1773397715&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "utility",
+    "statement"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
@@ -4076,23 +4092,21 @@
   {
    "brand": "Armedangels",
    "name": "IDAARA T-SHIRT",
-   "detail": "mars red · Sizes XS–S · Women",
+   "detail": "blue glow · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
+   "url": "https://www.armedangels.com/products/idaara-t-shirt-blue-glow?variant=55098961985861",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3432_111.jpg?v=1791813383&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -4181,20 +4195,18 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike ACG ULTRAFLY TRAIL SP",
-   "detail": "Sizes 8.5–12 · Men",
+   "name": "Nike Air Max Dn8",
+   "detail": "Sizes 8–13 · Men",
    "shop": "AFEW",
-   "price": 138.99,
-   "was": 249.99,
+   "price": 116.99,
+   "was": 209.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
-   "tag": "Utility pick",
+   "url": "https://www.afew-store.com/products/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown?variant=52683784880394",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown-io4479-200-footwear_20_3E_20sneaker.jpg?v=1773051636&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "utility",
-    "statement"
+    "streetwear"
    ],
    "department": "Men",
    "sizes": []
@@ -4220,18 +4232,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "blue glow-tinted navy · Sizes XS–S · Women",
+   "name": "IDAARA T-SHIRT",
+   "detail": "mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
+   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
