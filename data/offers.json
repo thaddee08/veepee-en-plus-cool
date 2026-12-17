@@ -1,35 +1,35 @@
 {
- "generatedAt": "2026-12-17T11:06:04.211Z",
+ "generatedAt": "2026-12-17T20:41:28.365Z",
  "sources": [
   {
    "source": "HOMEBOY",
    "ok": true,
-   "found": 109
+   "found": 108
   },
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 550
+   "found": 547
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 946
+   "found": 936
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 227
+   "found": 225
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 370
+   "found": 367
   },
   {
    "source": "OVERKILL",
    "ok": true,
-   "found": 110
+   "found": 111
   },
   {
    "source": "A.P.C.",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 1021
+   "found": 966
   },
   {
    "source": "6PM",
@@ -123,14 +123,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Max SNDR SE",
-   "detail": "White / Metallic Silver / Black · Size 38.5 · Women",
+   "name": "Nike Wmns Total 90 Shox Magia QS",
+   "detail": "Taupe Grey / Metallic Silver / Light Violet Ore · Sizes 36.5–42.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 48,
-   "was": 189,
+   "price": 43,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-sndr-se?variant=51870539120907",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/XcBxWNQ4bolmd7j46IuD_HJ4130-100-Nike-Wmns-Air-Max-SNDR-SE-White-Metallic-Silver-Black-OS-1.jpg?v=1752065078&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-total-90-shox-magia-qs-taupe-grey-metallic-silver-light-violet-ore?variant=52985058165003",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/w2my5ybesp-IO9300-201_Nike_Wmns-Total-90-Shox-Magia-QS-Taupe-Grey-Metallic-Silver-Light-Violet-Ore_os-1.jpg?v=1774452700&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -181,12 +181,12 @@
   {
    "brand": "Armedangels",
    "name": "JAAMES BRUSHED T-SHIRT",
-   "detail": "fatigue green · Sizes M–XXL · Men",
+   "detail": "fatigue green · Size XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525335365",
+   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525433669",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005836-3453_111.jpg?v=1791813569&width=800",
    "tag": "Sport edit",
    "styles": [
@@ -195,9 +195,6 @@
    ],
    "department": "Men",
    "sizes": [
-    "M",
-    "L",
-    "XL",
     "XXL"
    ]
   },
@@ -266,21 +263,19 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Total 90 Shox Magia QS",
-   "detail": "Taupe Grey / Metallic Silver / Light Violet Ore · Sizes 36.5–42.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Jordan Pointe",
+   "detail": "Black / Sail · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 43,
-   "was": 149,
+   "price": 35,
+   "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-total-90-shox-magia-qs-taupe-grey-metallic-silver-light-violet-ore?variant=52985058165003",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/w2my5ybesp-IO9300-201_Nike_Wmns-Total-90-Shox-Magia-QS-Taupe-Grey-Metallic-Silver-Light-Violet-Ore_os-1.jpg?v=1774452700&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-black-sail?variant=53034572775691",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/uhnjm12fhqm-IB8597-001_Nike_Wmns-Jordan-Pointe-Black-Sail_os-1.jpg?v=1776085386&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -305,18 +300,19 @@
   },
   {
    "brand": "Nike",
-   "name": "Wmns T90",
-   "detail": "Sizes 37.5–38.5 · Unisex",
+   "name": "W Air Max Dolce Lthr",
+   "detail": "Sizes 39–45.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 35,
-   "was": 120,
+   "price": 50,
+   "was": 179,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-t90-ih2314-002-black-cocnut-milk-gum-dark-brown?variant=55191576641916",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2314-002_1_a80fcad4-3d75-44b4-9306-0a2e5f34360b.jpg?v=1747041858&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-air-max-dolce-ir8665-600-pearl-pink-pearl-pink-pale-pink-black?variant=58105633341820",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8665-600_1.jpg?v=1794223941&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Unisex",
    "sizes": []
@@ -324,7 +320,7 @@
   {
    "brand": "Armedangels",
    "name": "JILAANA T-SHIRT",
-   "detail": "moonlit lilac · Sizes XS–XXL · Women",
+   "detail": "moonlit lilac · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -343,8 +339,7 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -411,19 +406,21 @@
    ]
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Jordan Pointe",
-   "detail": "Black / Sail · Sizes 36–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Rejuven8 OG SE",
+   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–37.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 35,
-   "was": 119,
+   "price": 44,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-black-sail?variant=53034572775691",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/uhnjm12fhqm-IB8597-001_Nike_Wmns-Jordan-Pointe-Black-Sail_os-1.jpg?v=1776085386&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-rejuven-8-og-se-dark-field-brown-bright-cactus-brigt-cactus?variant=52895889981707",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eramlwdxlfn-IO9932-200_Nike_Wmns-Rejuven-8-OG-SE-Dark-Field-Brown-Bright-Cactus-Brigt-Cactus_os-1.jpg?v=1771314541&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -448,22 +445,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Wmns Air Max Muse SE",
-   "detail": "Sizes 37.5–40 · Women",
+   "name": "Wmns T90",
+   "detail": "Sizes 37.5–38.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 50,
-   "was": 159,
+   "price": 35,
+   "was": 120,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-air-max-muse-se-ib4396-001-black-metallic-silver-bright-crimson?variant=55573519892860",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4396-001_1.jpg?v=1753875142&width=800",
-   "tag": "Retro find",
+   "url": "https://www.overkillshop.com/products/nike-wmns-t90-ih2314-002-black-cocnut-milk-gum-dark-brown?variant=55191576641916",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2314-002_1_a80fcad4-3d75-44b4-9306-0a2e5f34360b.jpg?v=1747041858&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -547,19 +542,17 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Rejuven8 OG SE",
-   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–37.5 · Women",
+   "detail": "Black / Muslin / Rust Factor · Sizes 35.5–40 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 44,
+   "price": 45,
    "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-rejuven-8-og-se-dark-field-brown-bright-cactus-brigt-cactus?variant=52895889981707",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eramlwdxlfn-IO9932-200_Nike_Wmns-Rejuven-8-OG-SE-Dark-Field-Brown-Bright-Cactus-Brigt-Cactus_os-1.jpg?v=1771314541&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-rejuven-8-og-se-black-muslin-rust-factor?variant=52882428133643",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8xug5ntrxxg-IO9932-001_Nike_Wmns-Rejuven-8-OG-SE-Black-Muslin-Rust-Factor_os-1.jpg?v=1770909468&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -573,7 +566,7 @@
    "was": 129.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52460159336714",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog-iq7574-663-footwear_20_3E_20sneaker.jpg?v=1797304449&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog-iq7574-663-footwear_20_3E_20sneaker.jpg?v=1797534864&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -585,41 +578,44 @@
   },
   {
    "brand": "Nike",
-   "name": "Wmns Field General",
-   "detail": "Sizes 37.5–38 · Women",
+   "name": "Wmns Air Max Muse SE",
+   "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
-   "price": 35,
-   "was": 99,
+   "price": 50,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-wmns-field-general-hj6000-300-malachite-soft-pearl-gum-dark-brown?variant=55181390020988",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ6000-300_1.jpg?v=1747132703&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-wmns-air-max-muse-se-ib4396-001-black-metallic-silver-bright-crimson?variant=55573519892860",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB4396-001_1.jpg?v=1753875142&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "LAMINIAA TOP",
-   "detail": "washed berry · Sizes L–XL · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/laminiaa-top-washed-berry?variant=55610405880133",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007707-3563_111.jpg?v=1791813635&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -684,18 +680,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Rejuven8 OG SE",
-   "detail": "Black / Muslin / Rust Factor · Sizes 35.5–40 · Women",
+   "name": "Nike Wmns Total 90 Shox Magia",
+   "detail": "Sail / Metallic Silver / Pale Ivory / Sail · Size 35.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 45,
    "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-rejuven-8-og-se-black-muslin-rust-factor?variant=52882428133643",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8xug5ntrxxg-IO9932-001_Nike_Wmns-Rejuven-8-OG-SE-Black-Muslin-Rust-Factor_os-1.jpg?v=1770909468&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-total-90-shox-magia-sail-metallic-silver-pale-ivory-sail?variant=52811338481931",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bc3hovz9iil-IO9300-100_Nike_Wmns-Total-90-Shox-Magia-Sail-Metallic-Silver-Pale-Ivory-Sail_os-1.jpg?v=1768474512&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -720,42 +718,42 @@
   },
   {
    "brand": "Nike",
-   "name": "Clogposite",
-   "detail": "Sizes 40.5–42 · Men",
+   "name": "Wmns Field General",
+   "detail": "Sizes 37.5–38 · Women",
    "shop": "OVERKILL",
-   "price": 50,
-   "was": 139,
+   "price": 35,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343485820",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ4478-100_1.jpg?v=1749052591&width=800",
+   "url": "https://www.overkillshop.com/products/nike-wmns-field-general-hj6000-300-malachite-soft-pearl-gum-dark-brown?variant=55181390020988",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ6000-300_1.jpg?v=1747132703&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL · Men",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "silver melange-white · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -818,14 +816,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Total 90 Shox Magia",
-   "detail": "Sail / Metallic Silver / Pale Ivory / Sail · Size 35.5 · Women",
+   "name": "Nike Wmns Sprint Sister",
+   "detail": "Metallic Silver / White / Grey Fog / White · Sizes 36–41 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 45,
-   "was": 149,
+   "price": 29,
+   "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-total-90-shox-magia-sail-metallic-silver-pale-ivory-sail?variant=52811338481931",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bc3hovz9iil-IO9300-100_Nike_Wmns-Total-90-Shox-Magia-Sail-Metallic-Silver-Pale-Ivory-Sail_os-1.jpg?v=1768474512&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-metallic-silver-white-grey-fog-white?variant=52982944104715",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6bc5asthm3h-II6984-001_Nike_Wmns-Sprint-Sister_Metallic-Silver-White-Grey-Fog-White_Os-1.jpg?v=1774452336&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -856,33 +854,32 @@
   },
   {
    "brand": "Nike",
-   "name": "T90",
-   "detail": "Size 40 · Unisex",
+   "name": "Clogposite",
+   "detail": "Sizes 40.5–42 · Men",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 110,
+   "price": 50,
+   "was": 139,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-t90-hq2851-100-white-black-gym-red?variant=55539362791804",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253&width=800",
-   "tag": "Statement color",
+   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343485820",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ4478-100_1.jpg?v=1749052591&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Armedangels",
    "name": "KANITAA GESTREIFTES TOP",
-   "detail": "silver melange-white · Sizes XS–M · Women",
+   "detail": "white-foam · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -892,7 +889,8 @@
    "sizes": [
     "XS",
     "S",
-    "M"
+    "M",
+    "L"
    ]
   },
   {
@@ -961,20 +959,19 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Sprint Sister",
-   "detail": "Metallic Silver / White / Grey Fog / White · Sizes 36–41 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Jordan Pointe",
+   "detail": "Metallic Silver / Photon Dust / Smoke Grey · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 29,
-   "was": 89,
+   "price": 39,
+   "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-metallic-silver-white-grey-fog-white?variant=52982944104715",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6bc5asthm3h-II6984-001_Nike_Wmns-Sprint-Sister_Metallic-Silver-White-Grey-Fog-White_Os-1.jpg?v=1774452336&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-metallic-silver-photon-dust-smoke-grey?variant=52987057963275",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ynfrj47e0ac-IB8597-002_Nike_Wmns-Jordan-Pointe-Metallic-Silver-Photon-Dust-Smoke-Grey_os-1.jpg?v=1774452090&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "statement"
    ],
    "department": "Women",
@@ -989,7 +986,7 @@
    "was": 194.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown?variant=52477139124490",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown-ih1413-200-footwear_20_3E_20sneaker.jpg?v=1797282264&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown-ih1413-200-footwear_20_3E_20sneaker.jpg?v=1797535946&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1000,37 +997,36 @@
   },
   {
    "brand": "Nike",
-   "name": "W LD-1000",
-   "detail": "Sizes 37.5–40 · Women",
+   "name": "T90",
+   "detail": "Size 40 · Unisex",
    "shop": "OVERKILL",
    "price": 40,
-   "was": 99,
+   "was": 110,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-ld-1000-hf3227-702-desert-ochre-hyper-royal-white?variant=55581171745148",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-702_1.jpg?v=1753972670&width=800",
-   "tag": "Retro find",
+   "url": "https://www.overkillshop.com/products/nike-t90-hq2851-100-white-black-gym-red?variant=55539362791804",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "white-foam · Sizes XS–XXL · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
@@ -1038,7 +1034,7 @@
     "S",
     "M",
     "L",
-    "XXL"
+    "XL"
    ]
   },
   {
@@ -1101,19 +1097,20 @@
    ]
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Jordan Pointe",
-   "detail": "Metallic Silver / Photon Dust / Smoke Grey · Sizes 36–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Pinksicle / Black · Size 43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 39,
-   "was": 119,
+   "price": 45,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-metallic-silver-photon-dust-smoke-grey?variant=52987057963275",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ynfrj47e0ac-IB8597-002_Nike_Wmns-Jordan-Pointe-Metallic-Silver-Photon-Dust-Smoke-Grey_os-1.jpg?v=1774452090&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pinksicle-black?variant=52536281530635",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6pRsWgNG0NkxR6QX2yD7-HQ7540-601-Nike-Wmns-Shox-Z-Pinksicle-Black-Glace-Rose-Noir-os-1.jpg?v=1761829897&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
+    "retro",
     "statement"
    ],
    "department": "Women",
@@ -1121,14 +1118,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Shox TL",
-   "detail": "Size 11.5 · Women",
+   "name": "Nike WMNS Zoom Skylon 11",
+   "detail": "Sizes 6–10 · Women",
    "shop": "AFEW",
-   "price": 85.99,
-   "was": 179.99,
+   "price": 63.99,
+   "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-tattoo-tattoo-black?variant=52326464258314",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-tattoo-tattoo-black-ib1087-500-footwear_20_3E_20sneaker.jpg?v=1766993130&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-p-6000-white-cacao-wow-metallic-silver?variant=53447656538378",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-p-6000-white-cacao-wow-metallic-silver-iu7360-102-footwear_20_3E_20sneaker.jpg?v=1785322167&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1140,13 +1137,13 @@
   {
    "brand": "Nike",
    "name": "W LD-1000",
-   "detail": "Sizes 37.5–38.5 · Women",
+   "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
    "price": 40,
    "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-hf3227-401-university-blue-safety-orange-sail-black?variant=55526926582140",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-401_1.jpg?v=1752498422&width=800",
+   "url": "https://www.overkillshop.com/products/nike-w-ld-1000-hf3227-702-desert-ochre-hyper-royal-white?variant=55581171745148",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-702_1.jpg?v=1753972670&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -1158,25 +1155,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-AA yellow · Size L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299191005509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "L"
    ]
   },
   {
@@ -1237,14 +1233,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Pinksicle / Black · Size 43 · Women",
+   "name": "Nike Wmns Air Superfly",
+   "detail": "Metallic Silver / Black / Anthracite / Volt · Sizes 37.5–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 45,
-   "was": 129,
+   "price": 35,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pinksicle-black?variant=52536281530635",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6pRsWgNG0NkxR6QX2yD7-HQ7540-601-Nike-Wmns-Shox-Z-Pinksicle-Black-Glace-Rose-Noir-os-1.jpg?v=1761829897&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-metallic-silver-black-anthracite-volt?variant=52819938738443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9ajvgrh5r3p-IB5824-001_Nike_Wmns-Air-Superfly_Metallic-Silver-Black-Anthracite-Volt_os-1.jpg?v=1768919389&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -1257,61 +1253,60 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Zoom Skylon 11",
-   "detail": "Sizes 6–10 · Women",
+   "name": "Nike Zoom Vomero 5",
+   "detail": "Sizes 4.5–6.5 · Men",
    "shop": "AFEW",
-   "price": 63.99,
-   "was": 129.99,
+   "price": 79.99,
+   "was": 159.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-p-6000-white-cacao-wow-metallic-silver?variant=53447656538378",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-p-6000-white-cacao-wow-metallic-silver-iu7360-102-footwear_20_3E_20sneaker.jpg?v=1785322167&width=800",
+   "url": "https://www.afew-store.com/products/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver?variant=52695627890954",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver-im3486-002-footwear_20_3E_20sneaker.jpg?v=1773225341&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "W Air Superfly",
-   "detail": "Sizes 36.5–38 · Unisex",
+   "name": "W LD-1000",
+   "detail": "Sizes 37.5–38.5 · Women",
    "shop": "OVERKILL",
    "price": 40,
    "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-air-superfly-hq79555-200-ale-brown-team-red-treeline?variant=55380946321788",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ7955-200_1.jpg?v=1752244054&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-hf3227-401-university-blue-safety-orange-sail-black?variant=55526926582140",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HF3227-401_1.jpg?v=1752498422&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Sizes L–XL · Women",
+   "name": "KARDAA T-SHIRT",
+   "detail": "foam · Sizes XL–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299191005509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1371,20 +1366,19 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Superfly",
-   "detail": "Metallic Silver / Black / Anthracite / Volt · Sizes 37.5–40.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Air Jordan Mule",
+   "detail": "Summit White / Metallic Silver / Black · Sizes 35.5–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 35,
-   "was": 99,
+   "price": 53,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-metallic-silver-black-anthracite-volt?variant=52819938738443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9ajvgrh5r3p-IB5824-001_Nike_Wmns-Air-Superfly_Metallic-Silver-Black-Anthracite-Volt_os-1.jpg?v=1768919389&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-summit-white-metallic-silver-black?variant=52759466082571",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/k78djxd9zih-HJ4292-100_Nike_Wmns-Air-Jordan-Mule-Summit-White-Metallic-Silver-Black_os-1.jpg?v=1765811472&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "statement"
    ],
    "department": "Women",
@@ -1392,14 +1386,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Zoom Vomero 5",
-   "detail": "Sizes 4.5–6.5 · Men",
+   "name": "Nike SHOX R4 QS",
+   "detail": "Sizes 4.5–9 · Men",
    "shop": "AFEW",
    "price": 79.99,
    "was": 159.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver?variant=52695627890954",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-zoom-vomero-5-grey-fog-chrome-metallic-silver-im3486-002-footwear_20_3E_20sneaker.jpg?v=1773225341&width=800",
+   "url": "https://www.afew-store.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52450134032650",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-shox-r4-qs-natural-net-metallic-silver-io4544-100-footwear_20_3E_20sneaker.jpg?v=1769296168&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1410,14 +1404,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Reactx Rejuven8 Slide QS .Swoosh Touch Grass",
-   "detail": "Sizes 37.5–46 · Unisex",
+   "name": "W Air Superfly",
+   "detail": "Sizes 36.5–38 · Unisex",
    "shop": "OVERKILL",
-   "price": 35,
-   "was": 70,
+   "price": 40,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-reactx-rejuven8-slide-qs-swoosh-touch-grass-ir0459-001-dark-smoke-grey-black-klly-green?variant=56696905892220",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR0459-001_1.jpg?v=1778483138&width=800",
+   "url": "https://www.overkillshop.com/products/nike-w-air-superfly-hq79555-200-ale-brown-team-red-treeline?variant=55380946321788",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ7955-200_1.jpg?v=1752244054&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1428,24 +1422,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Sizes S–XL · Women",
+   "name": "KARDAA T-SHIRT",
+   "detail": "pink mist · Size XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183796549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/kardaa-pink-mist?variant=55610216841541",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3433_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "S",
-    "L",
     "XL"
    ]
   },
@@ -1507,52 +1499,52 @@
    "sizes": []
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Summit White / Metallic Silver / Black · Sizes 35.5–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 53,
-   "was": 149,
+   "price": 36,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-summit-white-metallic-silver-black?variant=52759466082571",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/k78djxd9zih-HJ4292-100_Nike_Wmns-Air-Jordan-Mule-Summit-White-Metallic-Silver-Black_os-1.jpg?v=1765811472&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike SHOX R4 QS",
-   "detail": "Sizes 4.5–9 · Men",
+   "name": "Nike WMNS Shox TL",
+   "detail": "Sizes 7–7.5 · Women",
    "shop": "AFEW",
-   "price": 79.99,
-   "was": 159.99,
+   "price": 89.99,
+   "was": 179.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-shox-r4-qs-natural-net-metallic-silver?variant=52450134032650",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-shox-r4-qs-natural-net-metallic-silver-io4544-100-footwear_20_3E_20sneaker.jpg?v=1769296168&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-black-black-cave-stone?variant=52695823483146",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-black-black-cave-stone-hm9612-010-footwear_20_3E_20sneaker.jpg?v=1773228522&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Cryoshot Air Speed M England",
-   "detail": "Sizes 36.5–48.5 · Unisex",
+   "name": "Reactx Rejuven8 Slide QS .Swoosh Touch Grass",
+   "detail": "Sizes 37.5–46 · Unisex",
    "shop": "OVERKILL",
-   "price": 100,
-   "was": 200,
+   "price": 35,
+   "was": 70,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/palace-x-nike-cryoshot-air-speed-m-england-im0705-001-black-white-crimson?variant=56855332454780",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0702-001_1.jpg?v=1781269156&width=800",
+   "url": "https://www.overkillshop.com/products/nike-reactx-rejuven8-slide-qs-swoosh-touch-grass-ir0459-001-dark-smoke-grey-black-klly-green?variant=56696905892220",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR0459-001_1.jpg?v=1778483138&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1563,23 +1555,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "foam · Sizes XL–XXL · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XL",
-    "XXL"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -1643,19 +1637,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
+   "name": "Nike Wmns Sprint Sister",
+   "detail": "Linen / Sail / Linen · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 36,
-   "was": 99,
+   "price": 34,
+   "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "boho"
    ],
    "department": "Women",
    "sizes": []
@@ -1663,59 +1658,58 @@
   {
    "brand": "Nike",
    "name": "Nike WMNS Shox TL",
-   "detail": "Sizes 7–7.5 · Women",
+   "detail": "Sizes 12–14 · Women",
    "shop": "AFEW",
    "price": 89.99,
    "was": 179.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-black-black-cave-stone?variant=52695823483146",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-black-black-cave-stone-hm9612-010-footwear_20_3E_20sneaker.jpg?v=1773228522&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Cryoshot Mercurial Vapor R9 Netherlands",
-   "detail": "Sizes 36–47.5 · Unisex",
-   "shop": "OVERKILL",
-   "price": 100,
-   "was": 200,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/patta-x-nike-cryoshot-mercurial-vapor-r9-netherlands-im0589-001-metallic-silver-hyper-crimson-black?variant=56855331799420",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0589-001_1.jpg?v=1781269042&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink?variant=52492330467594",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink-iq0273-045-footwear_20_3E_20sneaker.jpg?v=1770020140&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
     "statement"
    ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Cryoshot Air Speed M England",
+   "detail": "Sizes 36.5–48.5 · Unisex",
+   "shop": "OVERKILL",
+   "price": 100,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/palace-x-nike-cryoshot-air-speed-m-england-im0705-001-black-white-crimson?variant=56855332454780",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0702-001_1.jpg?v=1781269156&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
    "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "pink mist · Size XL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-AA yellow · Size L",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-pink-mist?variant=55610216841541",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3433_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299191005509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XL"
+    "L"
    ]
   },
   {
@@ -1777,81 +1771,76 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Sprint Sister",
-   "detail": "Linen / Sail / Linen · Size 36.5 · Women",
+   "detail": "Sail / Black / Sail · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 34,
    "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-sail-black-sail?variant=52985081200907",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/n701j3mq1sf-IB7102-100_Nike_Wmns-Sprint-Sister_Sail-Black-Sail_os-1.jpg?v=1774452040&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "boho"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Shox TL",
-   "detail": "Sizes 12–14 · Women",
+   "name": "Nike AIR MAX 95 Big Bubble Woven",
+   "detail": "Sizes 8–12 · Men",
    "shop": "AFEW",
-   "price": 89.99,
-   "was": 179.99,
+   "price": 99.99,
+   "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink?variant=52492330467594",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-tl-off-noir-metallic-silver-hyper-pink-iq0273-045-footwear_20_3E_20sneaker.jpg?v=1770020140&width=800",
+   "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797499746&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Cryoshot Mercurial Vapor R9 Netherlands",
+   "detail": "Sizes 36–47.5 · Unisex",
+   "shop": "OVERKILL",
+   "price": 100,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/patta-x-nike-cryoshot-mercurial-vapor-r9-netherlands-im0589-001-metallic-silver-hyper-crimson-black?variant=56855331799420",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0589-001_1.jpg?v=1781269042&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
     "statement"
    ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Gato",
-   "detail": "Size 47 · Unisex",
-   "shop": "OVERKILL",
-   "price": 55,
-   "was": 109,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-gato-hq6020-400-coastal-blue-white-gum-light-brown?variant=54875123319164",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ6020-400_1.jpg?v=1737543832&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
    "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "XS"
    ]
   },
   {
@@ -1913,38 +1902,39 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Sprint Sister",
-   "detail": "Sail / Black / Sail · Size 36.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Jordan Pointe",
+   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 34,
-   "was": 89,
+   "price": 47,
+   "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-sail-black-sail?variant=52985081200907",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/n701j3mq1sf-IB7102-100_Nike_Wmns-Sprint-Sister_Sail-Black-Sail_os-1.jpg?v=1774452040&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike AIR MAX 95 Big Bubble Woven",
-   "detail": "Sizes 8–12 · Men",
+   "name": "Nike LeBron XXIII 'LeBronto'",
+   "detail": "Sizes 8–10.5 · Men",
    "shop": "AFEW",
    "price": 99.99,
    "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797499746&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943837962",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black-ih1513-602-footwear_20_3E_20sneaker.jpg?v=1773052365&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
    "department": "Men",
    "sizes": []
@@ -1952,13 +1942,13 @@
   {
    "brand": "Nike",
    "name": "Gato",
-   "detail": "Sizes 37.5–42.5 · Unisex",
+   "detail": "Size 47 · Unisex",
    "shop": "OVERKILL",
-   "price": 35,
-   "was": 69,
+   "price": 55,
+   "was": 109,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-gato-ib8509-001-black-varsity-maize-white-gum-dark-brown?variant=55261173350780",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB8509-001_1.jpg?v=1748326804&width=800",
+   "url": "https://www.overkillshop.com/products/nike-gato-hq6020-400-coastal-blue-white-gum-light-brown?variant=54875123319164",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ6020-400_1.jpg?v=1737543832&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1969,24 +1959,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Sizes S–XL",
+   "name": "V-NECK T-SHIRT",
+   "detail": "white · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183796549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear"
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "S",
-    "L",
-    "XL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -2046,34 +2035,33 @@
    "sizes": []
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Jordan Pointe",
-   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Hemp · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 47,
-   "was": 119,
+   "price": 52,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike LeBron XXIII 'LeBronto'",
-   "detail": "Sizes 8–10.5 · Men",
+   "name": "Nike LEBRON XXIII 'Green With Envy'",
+   "detail": "Sizes 9–12 · Men",
    "shop": "AFEW",
    "price": 99.99,
    "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943837962",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black-ih1513-602-footwear_20_3E_20sneaker.jpg?v=1773052365&width=800",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797539419&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -2085,42 +2073,41 @@
   },
   {
    "brand": "Nike",
-   "name": "NFF Nigeria Lightweight Track Jacket",
-   "detail": "Size XS · Unisex",
+   "name": "Gato",
+   "detail": "Sizes 37.5–42.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 80,
-   "was": 150,
-   "category": "Jackets",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-jacket-iu7644-100-white-black?variant=56854737682812",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7644-100_1.jpg?v=1781172499&width=800",
-   "tag": "Retro find",
+   "price": 35,
+   "was": 69,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-gato-ib8509-001-black-varsity-maize-white-gum-dark-brown?variant=55261173350780",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IB8509-001_1.jpg?v=1748326804&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
    "department": "Unisex",
-   "sizes": [
-    "XS"
-   ]
+   "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -2182,14 +2169,34 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Black / Hemp · Size 36.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "White / Metallic Silver · Sizes 36.5–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 52,
+   "price": 53,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868101899",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Air Max Muse SE",
+   "detail": "Sizes 6.5–9 · Women",
+   "shop": "AFEW",
+   "price": 85.99,
+   "was": 169.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-muse-se-black-black-metallic-silver?variant=52767110922506",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-muse-se-black-black-metallic-silver-ir0145-001-footwear_20_3E_20sneaker.jpg?v=1774394036&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2200,61 +2207,43 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike LEBRON XXIII 'Green With Envy'",
-   "detail": "Sizes 9–12 · Men",
-   "shop": "AFEW",
-   "price": 99.99,
-   "was": 199.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797304389&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Total90 Shox Magia",
-   "detail": "Sizes 37.5–40 · Women",
+   "name": "NFF Nigeria Lightweight Track Jacket",
+   "detail": "Size XS · Unisex",
    "shop": "OVERKILL",
    "price": 80,
-   "was": 149,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-002-black-spinach-green-yellow-diamond-black?variant=57217643676028",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-002_1.jpg?v=1785484741&width=800",
+   "was": 150,
+   "category": "Jackets",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-jacket-iu7644-100-white-black?variant=56854737682812",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7644-100_1.jpg?v=1781172499&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Unisex",
+   "sizes": [
+    "XS"
+   ]
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "white · Sizes XS–S · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "pure · Size XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-pure?variant=56485743722821",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-3233_111.jpg?v=1791813628&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S"
+    "XXL"
    ]
   },
   {
@@ -2315,34 +2304,32 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "White / Metallic Silver · Sizes 36.5–40.5 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 53,
+   "price": 54,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868101899",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Air Max Muse SE",
-   "detail": "Sizes 6.5–9 · Women",
+   "name": "Nike WMNS Rejuven8 Run",
+   "detail": "Sizes 6.5–14.5 · Women",
    "shop": "AFEW",
-   "price": 85.99,
-   "was": 169.99,
+   "price": 75.99,
+   "was": 149.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-air-max-muse-se-black-black-metallic-silver?variant=52767110922506",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-muse-se-black-black-metallic-silver-ir0145-001-footwear_20_3E_20sneaker.jpg?v=1774394036&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki?variant=52707462480138",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki-iq0310-355-footwear_20_3E_20sneaker.jpg?v=1797534856&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2354,13 +2341,13 @@
   {
    "brand": "Nike",
    "name": "Total90 Shox Magia",
-   "detail": "Sizes 37.5–40.5 · Women",
+   "detail": "Sizes 37.5–40 · Women",
    "shop": "OVERKILL",
    "price": 80,
    "was": 149,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-100-white-metallic-silver-black?variant=57217643872636",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-100_1.jpg?v=1785485653&width=800",
+   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-002-black-spinach-green-yellow-diamond-black?variant=57217643676028",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-002_1.jpg?v=1785484741&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -2372,23 +2359,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Sizes XS–S · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes S–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743362373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S"
+    "S",
+    "XXL"
    ]
   },
   {
@@ -2449,32 +2436,34 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Pink Foam / Metallic Silver / Grey Fog · Sizes 36.5–41 · Women",
    "shop": "ASPHALTGOLD",
    "price": 54,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Rejuven8 Run",
-   "detail": "Sizes 6.5–14.5 · Women",
+   "name": "Nike WMNS REJUVEN8 Run",
+   "detail": "Sizes 8–12 · Women",
    "shop": "AFEW",
    "price": 75.99,
    "was": 149.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki?variant=52707462480138",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki-iq0310-355-footwear_20_3E_20sneaker.jpg?v=1797304461&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus?variant=52591994011914",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus-io9932-200-footwear_20_3E_20sneaker.jpg?v=1797535403&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2485,44 +2474,40 @@
   },
   {
    "brand": "Nike",
-   "name": "NFF Nigeria Fleece Hoodie",
-   "detail": "Sizes XS–S · Unisex",
+   "name": "Total90 Shox Magia",
+   "detail": "Sizes 37.5–40.5 · Women",
    "shop": "OVERKILL",
-   "price": 60,
-   "was": 110,
-   "category": "Hoodies",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-hoodie-ir5219-010-black-poison-green-white?variant=56854738633084",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5219-010_1.jpg?v=1781172392&width=800",
-   "tag": "Utility pick",
+   "price": 80,
+   "was": 149,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-total90-shox-magia-ir-176-100-white-metallic-silver-black?variant=57217643872636",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8176-100_1.jpg?v=1785485653&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "utility"
+    "retro"
    ],
-   "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S"
-   ]
+   "department": "Women",
+   "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "pure · Sizes XL–XXL · Men",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "foam · Size XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-pure?variant=56485743690053",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-3233_111.jpg?v=1791813628&width=800",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797855557",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "XL",
     "XXL"
    ]
   },
@@ -2567,7 +2552,7 @@
   {
    "brand": "Reebok",
    "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XXS–M · Unisex",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 32,
@@ -2584,40 +2569,38 @@
    "sizes": [
     "XXS",
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Pink Foam / Metallic Silver / Grey Fog · Sizes 36.5–41 · Women",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 54,
-   "was": 129,
+   "price": 43,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS REJUVEN8 Run",
-   "detail": "Sizes 8–12 · Women",
+   "name": "Nike WMNS REJUVEN8 OG SE",
+   "detail": "Sizes 8–13 · Women",
    "shop": "AFEW",
    "price": 75.99,
    "was": 149.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus?variant=52591994011914",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus-io9932-200-footwear_20_3E_20sneaker.jpg?v=1797305412&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-og-se-black-muslin-rust-factor?variant=52588743262474",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-black-muslin-rust-factor-io9932-001-footwear_20_3E_20sneaker.jpg?v=1771455990&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2628,48 +2611,48 @@
   },
   {
    "brand": "Nike",
-   "name": "NFF Nigeria Fleece Pants",
-   "detail": "Sizes XS–M · Unisex",
+   "name": "NFF Nigeria Fleece Hoodie",
+   "detail": "Sizes XS–S · Unisex",
    "shop": "OVERKILL",
    "price": 60,
    "was": 110,
-   "category": "Trousers",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-pants-ir5218-010-black-poison-green-white?variant=56854739026300",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5218-010_1.jpg?v=1781172273&width=800",
-   "tag": "Retro find",
+   "category": "Hoodies",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-hoodie-ir5219-010-black-poison-green-white?variant=56854738633084",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5219-010_1.jpg?v=1781172392&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "utility"
    ],
    "department": "Unisex",
    "sizes": [
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Sizes S–XXL · Men",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743362373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XS",
     "S",
     "M",
-    "XXL"
+    "L"
    ]
   },
   {
@@ -2737,59 +2720,63 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 43,
-   "was": 99,
+   "price": 58,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS REJUVEN8 OG SE",
-   "detail": "Sizes 8–13 · Women",
+   "name": "Nike BOOK 2 'The Phoenix'",
+   "detail": "Sizes 8–13 · Men",
    "shop": "AFEW",
    "price": 75.99,
    "was": 149.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-og-se-black-muslin-rust-factor?variant=52588743262474",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-black-muslin-rust-factor-io9932-001-footwear_20_3E_20sneaker.jpg?v=1771455990&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-book-2-sundial-medium-ash-black-safety-orange?variant=52408291033354",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-book-2-sundial-medium-ash-black-safety-orange-ib6687-700-footwear_20_3E_20sneaker.jpg?v=1797501726&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "NFF Nigeria Lightweight Track Pants",
-   "detail": "Sizes S–M · Unisex",
+   "name": "NFF Nigeria Fleece Pants",
+   "detail": "Sizes XS–M · Unisex",
    "shop": "OVERKILL",
    "price": 60,
    "was": 110,
    "category": "Trousers",
-   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-pants-iu7645-100-white-black?variant=56854738862460",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7645-100_1.jpg?v=1781172623&width=800",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-fleece-pants-ir5218-010-black-poison-green-white?variant=56854739026300",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR5218-010_1.jpg?v=1781172273&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "utility"
    ],
    "department": "Unisex",
    "sizes": [
+    "XS",
     "S",
     "M"
    ]
@@ -2797,19 +2784,18 @@
   {
    "brand": "Armedangels",
    "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Size XXL · Women",
+   "detail": "foam · Size XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797855557",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797855557",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XXL"
    ]
@@ -2882,79 +2868,79 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Rift",
-   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
+   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 58,
+   "price": 59,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Air Max Moto 2K",
+   "detail": "Sizes 6.5–10 · Women",
+   "shop": "AFEW",
+   "price": 65.99,
+   "was": 129.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-wolf-grey-pure-platinum-cool-grey?variant=52609079607562",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-wolf-grey-pure-platinum-cool-grey-hq2056-010-footwear_20_3E_20sneaker.jpg?v=1771856139&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "NFF Nigeria Lightweight Track Pants",
+   "detail": "Sizes S–M · Unisex",
+   "shop": "OVERKILL",
+   "price": 60,
+   "was": 110,
+   "category": "Trousers",
+   "url": "https://www.overkillshop.com/products/slawn-x-nike-nff-nigeria-lightweight-track-pants-iu7645-100-white-black?variant=56854738862460",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7645-100_1.jpg?v=1781172623&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike BOOK 2 'The Phoenix'",
-   "detail": "Sizes 8–13 · Men",
-   "shop": "AFEW",
-   "price": 75.99,
-   "was": 149.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-book-2-sundial-medium-ash-black-safety-orange?variant=52408291033354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-book-2-sundial-medium-ash-black-safety-orange-ib6687-700-footwear_20_3E_20sneaker.jpg?v=1797501726&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Cryoshot Tiempo 94 Canada",
-   "detail": "Sizes 36–42.5 · Unisex",
-   "shop": "OVERKILL",
-   "price": 110,
-   "was": 200,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nocta-x-nike-cryoshot-tiempo-94-canada-im0703-700-university-gold-black-white?variant=56855333732732",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0703-700_1.jpg?v=1781269254&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
+    "retro"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "S",
+    "M"
+   ]
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "white · Size XS · Women",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-white?variant=56485797298501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -3021,86 +3007,79 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
+   "name": "Nike Dunk Low Retro Premium *Corduroy*",
+   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 59,
+   "price": 60,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Air Max Moto 2K",
-   "detail": "Sizes 6.5–10 · Women",
+   "name": "Nike Astrograbber",
+   "detail": "Sizes 8–13 · Men",
    "shop": "AFEW",
    "price": 65.99,
    "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-wolf-grey-pure-platinum-cool-grey?variant=52609079607562",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-wolf-grey-pure-platinum-cool-grey-hq2056-010-footwear_20_3E_20sneaker.jpg?v=1771856139&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-pecan-tough-red-coconut-milk?variant=52493490749706",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-astrograbber-qs-pecan-tough-red-coconut-milk-io9281-201-footwear_20_3E_20sneaker.jpg?v=1770040299&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "statement"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "FA England Varsity Jacket",
-   "detail": "Sizes XS–XL · Unisex",
+   "name": "Cryoshot Tiempo 94 Canada",
+   "detail": "Sizes 36–42.5 · Unisex",
    "shop": "OVERKILL",
-   "price": 450,
-   "was": 800,
-   "category": "Jackets",
-   "url": "https://www.overkillshop.com/products/palace-x-nike-fa-england-varsity-jacket-im6636-065-cool-grey-white-bright-crimson?variant=56854737092988",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM6636-065_1.jpg?v=1781171865&width=800",
-   "tag": "Quiet essential",
+   "price": 110,
+   "was": 200,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nocta-x-nike-cryoshot-tiempo-94-canada-im0703-700-university-gold-black-white?variant=56855333732732",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM0703-700_1.jpg?v=1781269254&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "minimal"
+    "statement"
    ],
    "department": "Unisex",
-   "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–M · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes S–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
     "S",
-    "M"
+    "XXL"
    ]
   },
   {
@@ -3168,80 +3147,86 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Dunk Low Retro Premium *Corduroy*",
-   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
+   "brand": "Jordan",
+   "name": "Nike Wmns Air Jordan Mule",
+   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 60,
-   "was": 129,
+   "price": 75,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Astrograbber",
-   "detail": "Sizes 8–13 · Men",
-   "shop": "AFEW",
-   "price": 65.99,
-   "was": 129.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-pecan-tough-red-coconut-milk?variant=52493490749706",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-astrograbber-qs-pecan-tough-red-coconut-milk-io9281-201-footwear_20_3E_20sneaker.jpg?v=1770040299&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
     "statement"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "W Zoom Vomero 5",
-   "detail": "Sizes 37.5–42 · Women",
-   "shop": "OVERKILL",
-   "price": 90,
-   "was": 159,
+   "name": "Nike WMNS P-6000",
+   "detail": "Sizes 6.5–9.5 · Women",
+   "shop": "AFEW",
+   "price": 61.99,
+   "was": 119.99,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-zoom-vomero-5-ll6235-500-tattoo-particle-rose-particle-rose?variant=56396084117884",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/II6236-500_1.jpg?v=1772525269&width=800",
-   "tag": "Retro find",
+   "url": "https://www.afew-store.com/products/nike-wmns-p-6000-white-white-mica-green-camo-green?variant=53249509556490",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-p-6000-white-white-mica-green-camo-green-im9013-101-footwear_20_3E_20sneaker.jpg?v=1782300773&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
   },
   {
+   "brand": "Nike",
+   "name": "FA England Varsity Jacket",
+   "detail": "Sizes XS–XL · Unisex",
+   "shop": "OVERKILL",
+   "price": 450,
+   "was": 800,
+   "category": "Jackets",
+   "url": "https://www.overkillshop.com/products/palace-x-nike-fa-england-varsity-jacket-im6636-065-cool-grey-white-bright-crimson?variant=56854737092988",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IM6636-065_1.jpg?v=1781171865&width=800",
+   "tag": "Quiet essential",
+   "styles": [
+    "sport",
+    "streetwear",
+    "minimal"
+   ],
+   "department": "Unisex",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "white · Size XS",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797298501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3287,7 +3272,7 @@
   {
    "brand": "Reebok",
    "name": "ID 2-Colour Logo Women's T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "detail": "Sizes XXS–L · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
@@ -3306,84 +3291,88 @@
     "XS",
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ]
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
+   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 75,
-   "was": 159,
+   "price": 95,
+   "was": 199,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
-   "tag": "Statement color",
-   "styles": [
-    "sport",
-    "streetwear",
-    "statement"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike WMNS P-6000",
-   "detail": "Sizes 6.5–9.5 · Women",
-   "shop": "AFEW",
-   "price": 61.99,
-   "was": 119.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-p-6000-white-white-mica-green-camo-green?variant=53249509556490",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-p-6000-white-white-mica-green-camo-green-im9013-101-footwear_20_3E_20sneaker.jpg?v=1782300773&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Zoom Vomero 5",
-   "detail": "Sizes 40.5–47 · Men",
-   "shop": "OVERKILL",
-   "price": 90,
-   "was": 159,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-zoom-vomero-5-fj4151-007-metallic-silver-black-college-grey?variant=55913608380796",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/FJ4151-007_1.jpg?v=1762187469&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro"
    ],
+   "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike ACG Phassad",
+   "detail": "Sizes 10.5–13 · Men",
+   "shop": "AFEW",
+   "price": 65.99,
+   "was": 119.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406478602",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797407054&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "sport",
+    "streetwear",
+    "utility"
+   ],
    "department": "Men",
    "sizes": []
   },
   {
+   "brand": "Nike",
+   "name": "W Zoom Vomero 5",
+   "detail": "Sizes 37.5–42 · Women",
+   "shop": "OVERKILL",
+   "price": 90,
+   "was": 159,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-w-zoom-vomero-5-ll6235-500-tattoo-particle-rose-particle-rose?variant=56396084117884",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/II6236-500_1.jpg?v=1772525269&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Sizes XS–S",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–L",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Not specified",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L"
    ]
   },
   {
@@ -3456,81 +3445,78 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 199,
+   "price": 62,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
-   ],
-   "department": "Unisex",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike ACG Phassad",
-   "detail": "Sizes 10.5–13 · Men",
-   "shop": "AFEW",
-   "price": 65.99,
-   "was": 119.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406478602",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797407054&width=800",
-   "tag": "Utility pick",
-   "styles": [
-    "sport",
-    "streetwear",
-    "utility"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Jordan",
-   "name": "Wmns Air Jordan 3 Retro Sport Renaissance",
-   "detail": "Sizes 36.5–42 · Women",
-   "shop": "OVERKILL",
-   "price": 120,
-   "was": 209,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/wmns-air-jordan-j3-retro-sport-renaissance-ck9246-400-obsidian-chalk-track-red?variant=57257036153212",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CK9246-400_7.jpg?v=1786363293&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
   },
   {
+   "brand": "Nike",
+   "name": "Nike WMNS Air Max Moto 2K SE",
+   "detail": "Sizes 7–7.5 · Women",
+   "shop": "AFEW",
+   "price": 76.99,
+   "was": 139.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white?variant=52706683519242",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white-io4862-002-footwear_20_3E_20sneaker.jpg?v=1773398795&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Zoom Vomero 5",
+   "detail": "Sizes 40.5–47 · Men",
+   "shop": "OVERKILL",
+   "price": 90,
+   "was": 159,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-zoom-vomero-5-fj4151-007-metallic-silver-black-college-grey?variant=55913608380796",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/FJ4151-007_1.jpg?v=1762187469&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Sizes S–XXL",
+   "name": "TOTAA BOLD TOTE BAG",
+   "detail": "dark cranberry · Unisex",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Conscious basics",
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/totaa-bold-dark-cranberry?variant=54973696475461",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007919-3320_111.jpg?v=1791813502&width=800",
+   "tag": "Statement color",
    "styles": [
-    "minimal"
+    "minimal",
+    "statement"
    ],
-   "department": "Not specified",
-   "sizes": [
-    "S",
-    "M",
-    "XXL"
-   ]
+   "department": "Unisex",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3598,14 +3584,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
+   "name": "Nike Wmns Moon Shoe OG",
+   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 62,
-   "was": 129,
+   "price": 48,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -3618,61 +3604,58 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Air Max Moto 2K SE",
-   "detail": "Sizes 7–7.5 · Women",
+   "name": "Nike Air Max Dn8",
+   "detail": "Sizes 8.5–12 · Men",
    "shop": "AFEW",
-   "price": 76.99,
-   "was": 139.99,
+   "price": 115.99,
+   "was": 209.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white?variant=52706683519242",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-moto-2k-se-pure-platinum-wolf-grey-white-io4862-002-footwear_20_3E_20sneaker.jpg?v=1773398795&width=800",
+   "url": "https://www.afew-store.com/products/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey?variant=52597104345354",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797535642&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
     "streetwear"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "W LD-1000 SE",
-   "detail": "Sizes 40–41 · Women",
+   "brand": "Jordan",
+   "name": "Wmns Air Jordan 3 Retro Sport Renaissance",
+   "detail": "Sizes 36.5–42 · Women",
    "shop": "OVERKILL",
-   "price": 40,
-   "was": 69,
+   "price": 120,
+   "was": 209,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-se-ih2128-800-ember-glow-beyond-pink-sail-alabaster?variant=55526925861244",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2128-800_1.jpg?v=1752498649&width=800",
+   "url": "https://www.overkillshop.com/products/wmns-air-jordan-j3-retro-sport-renaissance-ck9246-400-obsidian-chalk-track-red?variant=57257036153212",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CK9246-400_7.jpg?v=1786363293&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "FARIBAA LEGGINGS",
+   "detail": "tinted navy · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -3740,14 +3723,52 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG",
-   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
+   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
+   "detail": "Cargo Khaki / Medium Olive · Size 36 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 48,
-   "was": 99,
+   "price": 95,
+   "was": 195,
+   "category": "Accessories",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro",
+    "utility"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Shox Z",
+   "detail": "Sizes 6.5–9 · Women",
+   "shop": "AFEW",
+   "price": 71.99,
+   "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
+   "url": "https://www.afew-store.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52706605760778",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-silver-metallic-silver-black-io7843-002-footwear_20_3E_20sneaker.jpg?v=1773397715&width=800",
+   "tag": "Nike pick",
+   "styles": [
+    "sport",
+    "streetwear"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "W LD-1000 SE",
+   "detail": "Sizes 40–41 · Women",
+   "shop": "OVERKILL",
+   "price": 40,
+   "was": 69,
+   "category": "Shoes",
+   "url": "https://www.overkillshop.com/products/nike-w-wld-1000-se-ih2128-800-ember-glow-beyond-pink-sail-alabaster?variant=55526925861244",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IH2128-800_1.jpg?v=1752498649&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -3759,62 +3780,25 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Air Max Dn8",
-   "detail": "Sizes 8.5–12 · Men",
-   "shop": "AFEW",
-   "price": 115.99,
-   "was": 209.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey?variant=52597104345354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797307214&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
-   "sizes": []
-  },
-  {
-   "brand": "Nike",
-   "name": "Air Max Moto 2K",
-   "detail": "Sizes 36.5–42 · Women",
-   "shop": "OVERKILL",
-   "price": 75,
-   "was": 129,
-   "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-air-max-moto-2k-hq2056-013-pure-platinum-gridiron-metallic-silver?variant=57171902005628",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2056-013_1.jpg?v=1785407837&width=800",
-   "tag": "Retro find",
-   "styles": [
-    "sport",
-    "streetwear",
-    "retro"
-   ],
-   "department": "Women",
-   "sizes": []
-  },
-  {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–M",
+   "name": "IDAARA T-SHIRT",
+   "detail": "mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -3883,52 +3867,54 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
-   "detail": "Cargo Khaki / Medium Olive · Size 36 · Women",
+   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
+   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Size 38.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 195,
-   "category": "Accessories",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
+   "price": 88,
+   "was": 179,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "utility"
+    "statement"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Nike WMNS Shox Z",
-   "detail": "Sizes 6.5–9 · Women",
+   "name": "Nike ACG ULTRAFLY TRAIL SP",
+   "detail": "Sizes 8.5–12 · Men",
    "shop": "AFEW",
-   "price": 71.99,
-   "was": 129.99,
+   "price": 138.99,
+   "was": 249.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52706605760778",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-silver-metallic-silver-black-io7843-002-footwear_20_3E_20sneaker.jpg?v=1773397715&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
+   "tag": "Utility pick",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "utility",
+    "statement"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Zoom Skylon 11",
-   "detail": "Sizes 39–40.5 · Women",
+   "name": "Air Max Moto 2K",
+   "detail": "Sizes 36.5–42 · Women",
    "shop": "OVERKILL",
    "price": 75,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-zoom-skylon-11-iu7360-103-white-metallic-silver-grey-fog?variant=57217253736828",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7360-103_1.jpg?v=1785402938&width=800",
+   "url": "https://www.overkillshop.com/products/nike-air-max-moto-2k-hq2056-013-pure-platinum-gridiron-metallic-silver?variant=57171902005628",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2056-013_1.jpg?v=1785407837&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -3940,21 +3926,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA LEGGINGS",
-   "detail": "tinted navy · Size XS · Women",
+   "name": "KARDAA T-SHIRT",
+   "detail": "blue glow · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kardaa-t-shirt-blue-glow?variant=55099699200325",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3432_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "L",
+    "XXL"
    ]
   },
   {
@@ -4023,40 +4013,41 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
-   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Size 38.5 · Unisex",
+   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
+   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 88,
-   "was": 179,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
-   "tag": "Retro find",
+   "price": 44,
+   "was": 89,
+   "category": "Shorts",
+   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "statement"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "S",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
-   "name": "Nike ACG ULTRAFLY TRAIL SP",
-   "detail": "Sizes 8.5–12 · Men",
+   "name": "Nike Air Max Dn8",
+   "detail": "Sizes 8–13 · Men",
    "shop": "AFEW",
-   "price": 138.99,
-   "was": 249.99,
+   "price": 116.99,
+   "was": 209.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold?variant=52537420775690",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-ultrafly-trail-sp-dutch-green-barely-volt-vegas-gold-ir7317-300-footwear_20_3E_20sneaker.jpg?v=1770809198&width=800",
-   "tag": "Utility pick",
+   "url": "https://www.afew-store.com/products/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown?variant=52683784880394",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown-io4479-200-footwear_20_3E_20sneaker.jpg?v=1773051636&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "utility",
-    "statement"
+    "streetwear"
    ],
    "department": "Men",
    "sizes": []
@@ -4064,37 +4055,36 @@
   {
    "brand": "Nike",
    "name": "Zoom Skylon 11",
-   "detail": "Sizes 40–47 · Men",
+   "detail": "Sizes 39–40.5 · Women",
    "shop": "OVERKILL",
    "price": 75,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-zoom-skylon-11-iu1863-101-summit-white-metallic-silver-black-light-smoke-grey?variant=57217254261116",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU1869-101_1.jpg?v=1785409429&width=800",
+   "url": "https://www.overkillshop.com/products/nike-zoom-skylon-11-iu7360-103-white-metallic-silver-grey-fog?variant=57217253736828",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU7360-103_1.jpg?v=1785402938&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA T-SHIRT",
-   "detail": "mars red · Sizes XS–S · Women",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "blue glow-tinted navy · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
@@ -4171,55 +4161,52 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
-   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
+   "name": "Nike Wmns Zoom Streak 3",
+   "detail": "Cream II / Sail · Sizes 38–48.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 44,
-   "was": 89,
-   "category": "Shorts",
-   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
+   "price": 54,
+   "was": 109,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-zoom-streak-3-cream-ii-sail?variant=53244585705739",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5vzf0rhkmbq-IQ8020-200_Nike_Wmns-Zoom-Streak-3-Cream-II-Sail_os-1.jpg?v=1785500770&width=800",
+   "tag": "Retro find",
+   "styles": [
+    "sport",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
+   "brand": "Nike",
+   "name": "Nike WMNS Air Max Muse SE",
+   "detail": "Sizes 7.5–8.5 · Women",
+   "shop": "AFEW",
+   "price": 94.99,
+   "was": 169.99,
+   "category": "Shoes",
+   "url": "https://www.afew-store.com/products/nike-wmns-air-max-muse-se-silt-red-peony-burgundy-crush-sail?variant=52536750997770",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-muse-se-silt-red-peony-burgundy-crush-sail-iq1152-666-footwear_20_3E_20sneaker.jpg?v=1770797365&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
     "statement"
    ],
-   "department": "Unisex",
-   "sizes": [
-    "S",
-    "L",
-    "XL"
-   ]
-  },
-  {
-   "brand": "Nike",
-   "name": "Nike Air Max Dn8",
-   "detail": "Sizes 8–13 · Men",
-   "shop": "AFEW",
-   "price": 116.99,
-   "was": 209.99,
-   "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown?variant=52683784880394",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-dark-hazel-pale-ivory-fauna-brown-io4479-200-footwear_20_3E_20sneaker.jpg?v=1773051636&width=800",
-   "tag": "Nike pick",
-   "styles": [
-    "sport",
-    "streetwear"
-   ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
    "brand": "Nike",
-   "name": "Air Max Moto 2K",
-   "detail": "Sizes 40–47.5 · Men",
+   "name": "Zoom Skylon 11",
+   "detail": "Sizes 40–47 · Men",
    "shop": "OVERKILL",
    "price": 75,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-air-max-moto-2k-io9279-006-anthracite-wild-grape-black?variant=56396081070460",
-   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IO9279-008_1.jpg?v=1773051525&width=800",
+   "url": "https://www.overkillshop.com/products/nike-zoom-skylon-11-iu1863-101-summit-white-metallic-silver-black-light-smoke-grey?variant=57217254261116",
+   "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IU1869-101_1.jpg?v=1785409429&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -4231,23 +4218,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "blue glow-tinted navy · Sizes XS–S · Women",
+   "name": "FARIBAA LEGGINGS",
+   "detail": "night sky · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/faribaa-night-sky?variant=54722967699781",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-1237_111.jpg?v=1796838106&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -4291,7 +4276,7 @@
   {
    "brand": "Reebok",
    "name": "ID Football Sidewinder Men's T-Shirt",
-   "detail": "Sizes XXS–L · Men",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4308,8 +4293,7 @@
     "XXS",
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
@@ -4545,7 +4529,7 @@
   {
    "brand": "Reebok",
    "name": "High Density Logo T-Shirt",
-   "detail": "Sizes XS–L · Unisex",
+   "detail": "Sizes XS–M · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4562,8 +4546,7 @@
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
@@ -4828,24 +4811,21 @@
   },
   {
    "brand": "HOMEBOY",
-   "name": "BOLD BOY Zipper BLACK",
-   "detail": "Size M · Kids",
+   "name": "x-tra BAGGY Cord CHOCOLATE BROWN",
+   "detail": "Sizes 24–28",
    "shop": "HOMEBOY",
-   "price": 39.99,
-   "was": 89.99,
-   "category": "Hoodies",
-   "url": "https://homeboy.eu/products/bold-boy-zipper-black?variant=58393958220150",
-   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SW3070-10BOLDBOYZIPPERBLACK_1.png?v=1740144246&width=800",
-   "tag": "Statement color",
+   "price": 44.5,
+   "was": 99.99,
+   "category": "Trousers",
+   "url": "https://homeboy.eu/products/x-tra-baggy-cord-pants-chocolate-brown?variant=53530596082038",
+   "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/x-traMONSTERvs.BAGGYCordCHOCOLATEBROWN-43_1.jpg?v=1756809790&width=800",
+   "tag": "Skate & baggy",
    "styles": [
     "skate",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
-   "department": "Kids",
-   "sizes": [
-    "M"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "Dickies",
