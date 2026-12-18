@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:41:28.365Z",
+ "generatedAt": "2026-12-18T10:42:22.815Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,17 +9,17 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 547
+   "found": 546
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 936
+   "found": 927
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 225
+   "found": 224
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 966
+   "found": 985
   },
   {
    "source": "6PM",
@@ -1156,12 +1156,12 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Size L · Women",
+   "detail": "white-AA yellow · Sizes S–L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299191005509",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299190939973",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
    "tag": "Street edit",
    "styles": [
@@ -1172,6 +1172,8 @@
    ],
    "department": "Women",
    "sizes": [
+    "S",
+    "M",
     "L"
    ]
   },
@@ -1290,23 +1292,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "foam · Sizes XL–XXL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Sizes S–L · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183796549",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
+    "streetwear",
     "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XL",
-    "XXL"
+    "S",
+    "L"
    ]
   },
   {
@@ -1423,22 +1426,22 @@
   {
    "brand": "Armedangels",
    "name": "KARDAA T-SHIRT",
-   "detail": "pink mist · Size XL · Women",
+   "detail": "foam · Sizes XL–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-pink-mist?variant=55610216841541",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3433_111.jpg?v=1796320395&width=800",
+   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1598,7 +1601,7 @@
   {
    "brand": "Dickies",
    "name": "Summerdale light weight t-shirt",
-   "detail": "Burgundy · Sizes XS–M · Women",
+   "detail": "Burgundy · Sizes XS–S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
@@ -1613,8 +1616,7 @@
    "department": "Women",
    "sizes": [
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -1695,12 +1697,12 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Size L",
+   "detail": "white-foam · Sizes S–L",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299191005509",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183796549",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
    "tag": "Street edit",
    "styles": [
@@ -1709,6 +1711,7 @@
    ],
    "department": "Not specified",
    "sizes": [
+    "S",
     "L"
    ]
   },
@@ -2493,22 +2496,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Size XXL · Women",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797855557",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "XXL"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -2633,26 +2639,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–L · Women",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
-    "S",
-    "M",
-    "L"
+    "S"
    ]
   },
   {
@@ -2783,20 +2785,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Size XXL",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes S–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797855557",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
+    "S",
     "XXL"
    ]
   },
@@ -2925,22 +2928,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Sizes XS–S",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3064,22 +3068,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Sizes S–XXL",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–M",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743362373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Not specified",
    "sizes": [
+    "XS",
     "S",
-    "XXL"
+    "M"
    ]
   },
   {
@@ -3210,24 +3216,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "TOTAA BOLD TOTE BAG",
+   "detail": "dark cranberry · Unisex",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
-   "tag": "Conscious basics",
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/totaa-bold-dark-cranberry?variant=54973696475461",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007919-3320_111.jpg?v=1791813502&width=800",
+   "tag": "Statement color",
    "styles": [
-    "minimal"
+    "minimal",
+    "statement"
    ],
-   "department": "Not specified",
-   "sizes": [
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Unisex",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3354,25 +3357,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–L",
+   "name": "FARIBAA LEGGINGS",
+   "detail": "tinted navy · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L"
+    "XS"
    ]
   },
   {
@@ -3502,21 +3501,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TOTAA BOLD TOTE BAG",
-   "detail": "dark cranberry · Unisex",
+   "name": "IDAARA T-SHIRT",
+   "detail": "mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Accessories",
-   "url": "https://www.armedangels.com/products/totaa-bold-dark-cranberry?variant=54973696475461",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007919-3320_111.jpg?v=1791813502&width=800",
-   "tag": "Statement color",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
+    "sport",
     "statement"
    ],
-   "department": "Unisex",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -3641,21 +3644,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA LEGGINGS",
-   "detail": "tinted navy · Size XS · Women",
+   "name": "KARDAA T-SHIRT",
+   "detail": "blue glow · Sizes XS–XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kardaa-t-shirt-blue-glow?variant=55099699200325",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3432_111.jpg?v=1796320395&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "L",
+    "XXL"
    ]
   },
   {
@@ -3781,19 +3788,18 @@
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA T-SHIRT",
-   "detail": "mars red · Sizes XS–S · Women",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "blue glow-tinted navy · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
@@ -3926,25 +3932,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "blue glow · Sizes XS–XXL · Women",
+   "name": "FARIBAA LEGGINGS",
+   "detail": "night sky · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-t-shirt-blue-glow?variant=55099699200325",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3432_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/faribaa-night-sky?variant=54722967699781",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-1237_111.jpg?v=1796838106&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "L",
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -4073,23 +4075,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "blue glow-tinted navy · Sizes XS–S · Women",
+   "name": "NALAANNIA BLUSE",
+   "detail": "tinted navy · Sizes XS–XXL",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/nalaannia-blouse-tinted-navy?variant=56678924845381",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006918-3232_111.jpg?v=1791813638&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -4218,21 +4222,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA LEGGINGS",
-   "detail": "night sky · Size XS · Women",
+   "name": "MEDITAA",
+   "detail": "iron cast · Size XL · Women",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-night-sky?variant=54722967699781",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-1237_111.jpg?v=1796838106&width=800",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Skirts",
+   "url": "https://www.armedangels.com/products/meditaa-iron-cast?variant=54723942711621",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006619-2964_111.jpg?v=1791813413&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XL"
    ]
   },
   {
