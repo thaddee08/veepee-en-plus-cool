@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:40:04.569Z",
+ "generatedAt": "2026-12-19T10:12:15.813Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,12 +9,12 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 545
+   "found": 544
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 911
+   "found": 909
   },
   {
    "source": "ASPHALTGOLD",
@@ -24,7 +24,7 @@
   {
    "source": "AFEW",
    "ok": true,
-   "found": 367
+   "found": 366
   },
   {
    "source": "OVERKILL",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 950
+   "found": 928
   },
   {
    "source": "6PM",
@@ -301,12 +301,12 @@
   {
    "brand": "Nike",
    "name": "W Air Max Dolce Lthr",
-   "detail": "Sizes 39–45.5 · Unisex",
+   "detail": "Size 45.5 · Unisex",
    "shop": "OVERKILL",
    "price": 50,
    "was": 179,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-air-max-dolce-ir8665-600-pearl-pink-pearl-pink-pale-pink-black?variant=58105633341820",
+   "url": "https://www.overkillshop.com/products/nike-air-max-dolce-ir8665-600-pearl-pink-pearl-pink-pale-pink-black?variant=58105633669500",
    "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IR8665-600_1.jpg?v=1794223941&width=800",
    "tag": "Statement color",
    "styles": [
@@ -1793,7 +1793,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797499746&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797627547&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2151,7 +2151,7 @@
   {
    "brand": "Reebok",
    "name": "DMX Comfort + Classic Walking Shoes",
-   "detail": "Sizes 36–47 · Unisex",
+   "detail": "Sizes 36–45 · Unisex",
    "shop": "REEBOK",
    "price": 36,
    "was": 120,
