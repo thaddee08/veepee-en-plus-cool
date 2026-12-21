@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:01:39.860Z",
+ "generatedAt": "2026-12-21T23:09:41.848Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,17 +14,17 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 885
+   "found": 877
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 220
+   "found": 227
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 364
+   "found": 363
   },
   {
    "source": "OVERKILL",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 906
+   "found": 879
   },
   {
    "source": "6PM",
@@ -180,22 +180,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BRUSHED T-SHIRT",
-   "detail": "fatigue green · Size XXL · Men",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-brushed-t-shirt-fatigue-green?variant=55111525433669",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005836-3453_111.jpg?v=1791813569&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts-sandstone?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -318,26 +317,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JILAANA T-SHIRT",
-   "detail": "moonlit lilac · Sizes S–XL · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jilaana-t-shirt-moonlit-lilac?variant=56678886637893",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004769-3633_111.jpg?v=1791813625&width=800",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "S",
-    "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -463,21 +460,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts-sandstone?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -596,24 +597,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL · Men",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-AA yellow · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt-washed-berry?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-3563_111.jpg?v=1797010908&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299190907205",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport"
+    "streetwear",
+    "sport",
+    "statement"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -717,12 +718,12 @@
   {
    "brand": "Nike",
    "name": "Clogposite",
-   "detail": "Size 40.5 · Men",
+   "detail": "Sizes 40–40.5 · Men",
    "shop": "OVERKILL",
    "price": 50,
    "was": 139,
    "category": "Shoes",
-   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343485820",
+   "url": "https://www.overkillshop.com/products/nike-clogposite-hj4478-100-summit-white-photon-dust?variant=55394343453052",
    "image": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HJ4478-100_1.jpg?v=1749052591&width=800",
    "tag": "Nike pick",
    "styles": [
@@ -734,23 +735,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "silver melange-white · Sizes XS–S · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-silver-melange-white?variant=55610342474053",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3599_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -870,26 +873,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "white-foam · Sizes XS–XXL · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-AA yellow · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-white-foam?variant=55610340376901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3560_111.jpg?v=1796751698&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299190907205",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -1015,25 +1014,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL · Women",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop-undyed-black?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "XS"
    ]
   },
   {
@@ -1152,14 +1147,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "foam · Sizes XL–XXL · Women",
+   "name": "V-NECK T-SHIRT",
+   "detail": "white · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-foam?variant=55610217398597",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3472_111.jpg?v=1796320395&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1167,8 +1162,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XL",
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -1285,25 +1279,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "XS"
    ]
   },
   {
@@ -1402,7 +1393,7 @@
   {
    "brand": "Nike",
    "name": "Reactx Rejuven8 Slide QS .Swoosh Touch Grass",
-   "detail": "Sizes 37.5–45 · Unisex",
+   "detail": "Sizes 37.5–46 · Unisex",
    "shop": "OVERKILL",
    "price": 35,
    "was": 70,
@@ -1419,21 +1410,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Size XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743493445",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "XXL"
    ]
   },
   {
@@ -1550,22 +1542,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "white · Size XS · Women",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport"
+    "sport",
+    "statement"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1687,19 +1681,18 @@
   {
    "brand": "Armedangels",
    "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS · Women",
+   "detail": "black · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Sport edit",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS"
    ]
@@ -1788,7 +1781,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797852129&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797890226&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1818,19 +1811,18 @@
   {
    "brand": "Armedangels",
    "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL · Men",
+   "detail": "black · Size XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743493445",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743493445",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Sport edit",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Not specified",
    "sizes": [
     "XXL"
    ]
@@ -1952,24 +1944,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -2013,12 +2004,12 @@
   {
    "brand": "Reebok",
    "name": "DMX Comfort + Classic Walking Shoes",
-   "detail": "Sizes 36–44.5 · Unisex",
+   "detail": "Sizes 38.5–44.5 · Unisex",
    "shop": "REEBOK",
    "price": 36,
    "was": 120,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230790492",
+   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230888796",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
    "tag": "Retro sport",
    "styles": [
@@ -2031,7 +2022,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Rift",
-   "detail": "Black / Hemp · Sizes 36.5–38 · Women",
+   "detail": "Black / Hemp · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 52,
    "was": 129,
@@ -2088,21 +2079,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -2220,21 +2213,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL",
+   "name": "LAIDAA",
+   "detail": "nutshell · Size S · Women",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743493445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "S"
    ]
   },
   {
@@ -2355,23 +2348,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
+   "detail": "dark steel · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "XS",
+    "S",
+    "M",
+    "L"
    ]
   },
   {
@@ -2499,24 +2493,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S",
+   "name": "CCL - NAAILO DENIM SHORT",
+   "detail": "black washed authentic",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S"
-   ]
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -2582,22 +2572,22 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Air Jordan 6 Retro *GS* *Infrared Salesman*",
+   "detail": "Black / Light Crimson · Size 38 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 43,
-   "was": 99,
+   "price": 64,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-air-jordan-6-retro-gs-infrared-salesman-black-light-crimson?variant=52882403787019",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/nlgyo0hc7xe-IQ1275-001_Nike_Air-Jordan-6-Retro-GS-Infrared-Salesman-Black-Light-Crimson_os-1.jpg?v=1770909494&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2644,22 +2634,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA LEGGINGS",
-   "detail": "tinted navy · Size XS · Women",
+   "name": "CCL - BAGGY DENIM SHORT",
+   "detail": "corno",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
+   "price": 29.9,
+   "was": 79.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-leggings-tinted-navy?variant=55098904609093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-3232_111.jpg?v=1796838106&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "skate"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -2727,20 +2717,19 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 58,
-   "was": 129,
+   "price": 43,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
@@ -2788,25 +2777,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "IDAARA T-SHIRT",
-   "detail": "mars red · Sizes XS–S · Women",
+   "name": "CCL - THALINAA DENIM SHORT",
+   "detail": "pink mist",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/idaara-t-shirt-mars-red?variant=55098960183621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001811-3428_111.jpg?v=1791813566&width=800",
-   "tag": "Sport edit",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -2873,17 +2857,19 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Rift",
-   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
+   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 59,
+   "price": 58,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2909,7 +2895,7 @@
   {
    "brand": "Nike",
    "name": "Cryoshot Tiempo 94 Canada",
-   "detail": "Sizes 36–42.5 · Unisex",
+   "detail": "Sizes 36–46 · Unisex",
    "shop": "OVERKILL",
    "price": 110,
    "was": 200,
@@ -2927,24 +2913,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARDAA T-SHIRT",
-   "detail": "blue glow · Sizes XS–XXL · Women",
+   "name": "CCL - SHEAARI DENIM SHORT",
+   "detail": "wavy blue",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kardaa-t-shirt-blue-glow?variant=55099699200325",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30004660-3432_111.jpg?v=1796320395&width=800",
-   "tag": "Sport edit",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "XXL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3011,21 +2993,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Dunk Low Retro Premium *Corduroy*",
-   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 60,
+   "price": 59,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro"
+    "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3074,22 +3055,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KANITAA GESTREIFTES TOP",
-   "detail": "blue glow-tinted navy · Size XS · Women",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "washed berry-granit · Sizes S–XXL · Men",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-blue-glow-tinted-navy?variant=55111532577093",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3552_111.jpg?v=1796751698&width=800",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-washed-berry-granit?variant=57299144180037",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3629_111.jpg?v=1791813641&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "S",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3160,22 +3144,22 @@
    ]
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Dunk Low Retro Premium *Corduroy*",
+   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 75,
-   "was": 159,
+   "price": 60,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "statement"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -3218,21 +3202,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FARIBAA LEGGINGS",
-   "detail": "night sky · Size XS · Women",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "tinted navy-wedgwood · Sizes S–XL · Men",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/faribaa-night-sky?variant=54722967699781",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30001810-1237_111.jpg?v=1796838106&width=800",
-   "tag": "Conscious basics",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-tinted-navy-wedgwood?variant=57299143917893",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3628_111.jpg?v=1791813483&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "S",
+    "XL"
    ]
   },
   {
@@ -3298,22 +3284,22 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
+   "brand": "Jordan",
+   "name": "Nike Wmns Air Jordan Mule",
+   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 199,
+   "price": 75,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3325,7 +3311,7 @@
    "was": 119.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-acg-phassad-anthracite-mink-iron-grey-black?variant=52477406478602",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797850028&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-acg-phassad-anthracite-mink-iron-grey-black-hm7133-003-footwear_20_3E_20sneaker.jpg?v=1797857912&width=800",
    "tag": "Utility pick",
    "styles": [
     "sport",
@@ -3356,24 +3342,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NALAANNIA BLUSE",
-   "detail": "tinted navy · Sizes XS–XL",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "foam-oatmilk · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shirts",
-   "url": "https://www.armedangels.com/products/nalaannia-blouse-tinted-navy?variant=56678924845381",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006918-3232_111.jpg?v=1791813638&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143524677",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S",
     "M",
-    "XL"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3444,22 +3431,21 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
+   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
+   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 62,
-   "was": 129,
+   "price": 95,
+   "was": 199,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "statement"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -3501,22 +3487,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LAIDAA",
-   "detail": "nutshell · Size S · Women",
+   "name": "THAALINA MID WAIST JEANS-SHORTS",
+   "detail": "barrea · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shorts",
-   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
+   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-barrea?variant=57299233210693",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008463-3393_111.jpg?v=1797354535&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
-   "sizes": [
-    "S"
-   ]
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3586,14 +3570,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG",
-   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 48,
-   "was": 99,
+   "price": 62,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -3644,14 +3628,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
-   "detail": "dark steel · Sizes XS–L · Women",
+   "name": "POPLIN LARISAANA BLUSE",
+   "detail": "true camel · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
@@ -3660,8 +3644,7 @@
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
@@ -3731,20 +3714,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
-   "detail": "Cargo Khaki / Medium Olive · Sizes 36–37.5 · Women",
+   "name": "Nike Wmns Moon Shoe OG",
+   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 195,
-   "category": "Accessories",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
+   "price": 48,
+   "was": 99,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "utility"
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -3788,20 +3771,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - NAAILO DENIM SHORT",
-   "detail": "black washed authentic",
+   "name": "BAUMWOLL-STRICKSHIRT",
+   "detail": "tinted navy · Size L · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-tinted-navy?variant=57299240550725",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3232_111.jpg?v=1791813416&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "L"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -3868,22 +3853,22 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
-   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Size 38.5 · Unisex",
+   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
+   "detail": "Cargo Khaki / Medium Olive · Sizes 36–37.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 88,
-   "was": 179,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
+   "price": 95,
+   "was": 195,
+   "category": "Accessories",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "statement"
+    "utility"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3927,22 +3912,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - BAGGY DENIM SHORT",
-   "detail": "corno",
+   "name": "BAUMWOLL-STRICKSHIRT",
+   "detail": "pure · Size S · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
-   "tag": "Street edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-pure?variant=57299240911173",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3233_111.jpg?v=1791813528&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "skate"
+    "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -4007,26 +3992,23 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
-   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
+   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
+   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Size 38.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 44,
-   "was": 89,
-   "category": "Shorts",
-   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
-   "tag": "Statement color",
+   "price": 88,
+   "was": 179,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
+    "retro",
     "statement"
    ],
    "department": "Unisex",
-   "sizes": [
-    "S",
-    "L",
-    "XL"
-   ]
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -4067,20 +4049,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - THALINAA DENIM SHORT",
-   "detail": "pink mist",
+   "name": "POPLIN LARISAANA BLUSE",
+   "detail": "white · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-white?variant=57299165413701",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-188_111.jpg?v=1791813668&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -4150,22 +4134,26 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Zoom Streak 3",
-   "detail": "Cream II / Sail · Sizes 38–48.5 · Women",
+   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
+   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 54,
-   "was": 109,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-zoom-streak-3-cream-ii-sail?variant=53244585705739",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5vzf0rhkmbq-IQ8020-200_Nike_Wmns-Zoom-Streak-3-Cream-II-Sail_os-1.jpg?v=1785500770&width=800",
-   "tag": "Retro find",
+   "price": 44,
+   "was": 89,
+   "category": "Shorts",
+   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Unisex",
+   "sizes": [
+    "S",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
@@ -4207,19 +4195,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - SHEAARI DENIM SHORT",
-   "detail": "wavy blue",
+   "name": "THAALINA MID WAIST JEANS-SHORTS",
+   "detail": "pink mist · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
-   "tag": "Conscious basics",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-pink-mist?variant=57299222331717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-3433_111.jpg?v=1797369336&width=800",
+   "tag": "Statement color",
    "styles": [
-    "minimal"
+    "minimal",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": []
   },
   {
