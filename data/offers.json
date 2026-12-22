@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:09:41.848Z",
+ "generatedAt": "2026-12-22T11:48:42.717Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,7 +14,7 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 877
+   "found": 878
   },
   {
    "source": "ASPHALTGOLD",
@@ -24,7 +24,7 @@
   {
    "source": "AFEW",
    "ok": true,
-   "found": 363
+   "found": 360
   },
   {
    "source": "OVERKILL",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 879
+   "found": 914
   },
   {
    "source": "6PM",
@@ -598,7 +598,7 @@
   {
    "brand": "Armedangels",
    "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Size XS · Women",
+   "detail": "white-AA yellow · Sizes XS–XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
@@ -614,7 +614,8 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "XL"
    ]
   },
   {
@@ -735,24 +736,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Size XL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183894853",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
     "XL"
    ]
   },
@@ -873,22 +872,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-AA yellow · Size XS",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299190907205",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
-   "tag": "Street edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear"
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -984,7 +986,7 @@
    "was": 194.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown?variant=52477139124490",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown-ih1413-200-footwear_20_3E_20sneaker.jpg?v=1797535946&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-air-max-95-big-bubble-lt-british-tan-flax-velvet-brown-ih1413-200-footwear_20_3E_20sneaker.jpg?v=1797901758&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1014,21 +1016,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Size XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183894853",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "XL"
    ]
   },
   {
@@ -1147,20 +1150,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "white · Size XS · Women",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS"
    ]
@@ -1280,13 +1282,13 @@
   {
    "brand": "Armedangels",
    "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS · Women",
+   "detail": "white · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1294,7 +1296,8 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1410,22 +1413,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL · Men",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743493445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1542,24 +1546,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Size XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743493445",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S"
+    "XXL"
    ]
   },
   {
@@ -1680,21 +1682,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "foam · Size XXL · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797855557",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "XXL"
    ]
   },
   {
@@ -1738,12 +1741,12 @@
   {
    "brand": "Reebok",
    "name": "Club C Bulc CLN Sneakers",
-   "detail": "Sizes 39–41 · Unisex",
+   "detail": "Size 41 · Unisex",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986428252",
+   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986526556",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
    "tag": "Retro sport",
    "styles": [
@@ -1781,7 +1784,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797890226&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797939247&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1810,21 +1813,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743493445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1944,22 +1950,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "foam · Size XXL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797855557",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "L",
-    "XL",
     "XXL"
    ]
   },
@@ -2046,7 +2050,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797539419&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797936127&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -2079,18 +2083,17 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
@@ -2213,21 +2216,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LAIDAA",
-   "detail": "nutshell · Size S · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Size XXL",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743493445",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "S"
+    "XXL"
    ]
   },
   {
@@ -2271,12 +2274,12 @@
   {
    "brand": "Reebok",
    "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XXS–S · Unisex",
+   "detail": "Sizes XS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 32,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082452828",
+   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082485596",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
    "tag": "Street edit",
    "styles": [
@@ -2286,7 +2289,6 @@
    ],
    "department": "Unisex",
    "sizes": [
-    "XXS",
     "XS",
     "S"
    ]
@@ -2348,24 +2350,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
-   "detail": "dark steel · Sizes XS–L · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -2493,20 +2494,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - NAAILO DENIM SHORT",
-   "detail": "black washed authentic",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
-   "tag": "Conscious basics",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2634,22 +2639,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - BAGGY DENIM SHORT",
-   "detail": "corno",
+   "name": "LAIDAA",
+   "detail": "nutshell · Size S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
-   "tag": "Street edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "skate"
+    "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2777,20 +2782,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - THALINAA DENIM SHORT",
-   "detail": "pink mist",
+   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
+   "detail": "dark steel · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2913,14 +2923,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - SHEAARI DENIM SHORT",
-   "detail": "wavy blue",
+   "name": "CCL - NAAILO DENIM SHORT",
+   "detail": "black washed authentic",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
+   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
@@ -3055,26 +3065,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "washed berry-granit · Sizes S–XXL · Men",
+   "name": "CCL - BAGGY DENIM SHORT",
+   "detail": "corno",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-washed-berry-granit?variant=57299144180037",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3629_111.jpg?v=1791813641&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport"
+    "streetwear",
+    "skate"
    ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3202,24 +3208,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "tinted navy-wedgwood · Sizes S–XL · Men",
+   "name": "CCL - THALINAA DENIM SHORT",
+   "detail": "pink mist",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-tinted-navy-wedgwood?variant=57299143917893",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3628_111.jpg?v=1791813483&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "XL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3342,26 +3344,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "foam-oatmilk · Sizes M–XXL · Men",
+   "name": "CCL - SHEAARI DENIM SHORT",
+   "detail": "wavy blue",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143524677",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
-   "sizes": [
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3487,20 +3483,26 @@
   },
   {
    "brand": "Armedangels",
-   "name": "THAALINA MID WAIST JEANS-SHORTS",
-   "detail": "barrea · Women",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "washed berry-granit · Sizes S–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-barrea?variant=57299233210693",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008463-3393_111.jpg?v=1797354535&width=800",
-   "tag": "Conscious basics",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-washed-berry-granit?variant=57299144180037",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3629_111.jpg?v=1791813641&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -3628,23 +3630,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "true camel · Sizes XS–M · Women",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "tinted navy-wedgwood · Sizes S–XL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-tinted-navy-wedgwood?variant=57299143917893",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3628_111.jpg?v=1791813483&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS",
     "S",
-    "M"
+    "XL"
    ]
   },
   {
@@ -3771,21 +3773,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "BAUMWOLL-STRICKSHIRT",
-   "detail": "tinted navy · Size L · Men",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "foam-oatmilk · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-tinted-navy?variant=57299240550725",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3232_111.jpg?v=1791813416&width=800",
-   "tag": "Conscious basics",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143524677",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Men",
    "sizes": [
-    "L"
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3912,22 +3918,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "BAUMWOLL-STRICKSHIRT",
-   "detail": "pure · Size S · Men",
+   "name": "THAALINA MID WAIST JEANS-SHORTS",
+   "detail": "barrea · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-pure?variant=57299240911173",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3233_111.jpg?v=1791813528&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-barrea?variant=57299233210693",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008463-3393_111.jpg?v=1797354535&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
-   "sizes": [
-    "S"
-   ]
+   "department": "Women",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -4050,20 +4054,22 @@
   {
    "brand": "Armedangels",
    "name": "POPLIN LARISAANA BLUSE",
-   "detail": "white · Size XS · Women",
+   "detail": "true camel · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-white?variant=57299165413701",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-188_111.jpg?v=1791813668&width=800",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -4195,21 +4201,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "THAALINA MID WAIST JEANS-SHORTS",
-   "detail": "pink mist · Women",
+   "name": "BAUMWOLL-STRICKSHIRT",
+   "detail": "tinted navy · Sizes L–XL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-pink-mist?variant=57299222331717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-3433_111.jpg?v=1797369336&width=800",
-   "tag": "Statement color",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-tinted-navy?variant=57299240550725",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3232_111.jpg?v=1791813416&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
-   "sizes": []
+   "department": "Men",
+   "sizes": [
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "HOMEBOY",
