@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:36:40.874Z",
+ "generatedAt": "2026-12-23T11:40:27.753Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,12 +14,12 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 874
+   "found": 872
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 222
+   "found": 224
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 895
+   "found": 940
   },
   {
    "source": "6PM",
@@ -403,7 +403,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Rejuven8 OG SE",
-   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–37.5 · Women",
+   "detail": "Dark Field Brown / Bright Cactus / Brigt Cactus · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 44,
    "was": 149,
@@ -567,7 +567,7 @@
    "was": 129.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52460159336714",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog-iq7574-663-footwear_20_3E_20sneaker.jpg?v=1797534864&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog-iq7574-663-footwear_20_3E_20sneaker.jpg?v=1797975917&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -597,25 +597,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes XS–XL",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-AA yellow · Size M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-aa-yellow?variant=57299190972741",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3664_111.jpg?v=1791813538&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -736,21 +735,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Size M · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183829317",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "M"
    ]
   },
   {
@@ -870,33 +871,36 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "white · Size XS · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287867717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
    "brand": "HOMEBOY",
    "name": "hb. Sweater Vest GREY HEATHER",
-   "detail": "Sizes XS–XL",
+   "detail": "Sizes S–XL",
    "shop": "HOMEBOY",
    "price": 19.99,
    "was": 69.99,
    "category": "Jackets",
-   "url": "https://homeboy.eu/products/hb-sweater-vest-grey-heather?variant=58393873777014",
+   "url": "https://homeboy.eu/products/hb-sweater-vest-grey-heather?variant=58393873711478",
    "image": "https://cdn.shopify.com/s/files/1/0837/1404/8279/files/01SW3300-12hb.SweaterVestFront.jpg?v=1740574893&width=800",
    "tag": "Skate & baggy",
    "styles": [
@@ -905,7 +909,6 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
     "S",
     "M",
     "L",
@@ -935,23 +938,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "RBK.B 7\" Stretch Woven Shorts",
-   "detail": "Size M · Men",
+   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
+   "detail": "Sizes 34.5–38 · Kids",
    "shop": "REEBOK",
-   "price": 18,
-   "was": 60,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/rbk-b-7-stretch-woven-shorts-100243181-1315?variant=55324136636764",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243181_V1.jpg?v=1756398634&width=800",
+   "price": 24,
+   "was": 80,
+   "category": "Shoes",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
-   "sizes": [
-    "M"
-   ]
+   "department": "Kids",
+   "sizes": []
   },
   {
    "brand": "Jordan",
@@ -981,7 +982,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797954069&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797976334&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -1012,22 +1013,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS · Women",
+   "name": "TARJAA GRAPHIC T-SHIRT",
+   "detail": "white-foam · Size M",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183829317",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport"
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "M"
    ]
   },
   {
@@ -1072,13 +1073,13 @@
   {
    "brand": "Reebok",
    "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–38 · Kids",
+   "detail": "Sizes 34.5–36.5 · Kids",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100229552-233631?variant=55776792117596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100229552_SLC_eCom.jpg?v=1761057864&width=800",
+   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1146,22 +1147,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL · Men",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743493445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Not specified",
    "sizes": [
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -1204,20 +1204,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Tobe x Reebok Junior Chukwu Abuo Sneakers",
-   "detail": "Sizes 34.5–36.5 · Kids",
+   "name": "Court Advance Surge Women's Sneakers",
+   "detail": "Sizes 37–40 · Women",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/tobe-x-reebok-unisex-chukwu-abuo-100247055-243069?variant=55776781959516",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100247055_SLC_eCom.jpg?v=1761058347&width=800",
+   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Kids",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -1249,7 +1249,7 @@
    "was": 149.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki?variant=52707462480138",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki-iq0310-355-footwear_20_3E_20sneaker.jpg?v=1797534856&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-run-sequoia-sequoia-lt-khaki-iq0310-355-footwear_20_3E_20sneaker.jpg?v=1797980302&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1278,14 +1278,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Size XXL · Women",
+   "name": "V-NECK T-SHIRT",
+   "detail": "white · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797855557",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-white?variant=56485768626501",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-188_111.jpg?v=1791813434&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
@@ -1293,7 +1293,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XXL"
+    "XS"
    ]
   },
   {
@@ -1336,14 +1336,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Court Advance Surge Women's Sneakers",
-   "detail": "Sizes 37–40 · Women",
+   "name": "Club C Revenge Women's Sneakers",
+   "detail": "Sizes 35–42 · Women",
    "shop": "REEBOK",
-   "price": 24,
-   "was": 80,
+   "price": 33,
+   "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/reebok-court-advance-surge-sneakers-100202648-1319?variant=54323844874588",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/23357227_53839673_800.webp?v=1744656927&width=800",
+   "url": "https://www.reebok.eu/products/club-c-revenge-womens-sneakers-100246147-4267?variant=56776515649884",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100246147_SLC_eCom.jpg?v=1782396661&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1380,7 +1380,7 @@
    "was": 149.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus?variant=52591994011914",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus-io9932-200-footwear_20_3E_20sneaker.jpg?v=1797535403&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-wmns-rejuven8-og-se-dk-field-brown-bright-cactus-io9932-200-footwear_20_3E_20sneaker.jpg?v=1797978370&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -1409,24 +1409,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S · Women",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt-black?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "sport"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -1470,14 +1468,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Revenge Women's Sneakers",
-   "detail": "Sizes 35–42 · Women",
+   "name": "Club C 85 Vintage Women's Sneakers",
+   "detail": "Sizes 35.5–39 · Women",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-revenge-womens-sneakers-100246147-4267?variant=56776515649884",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100246147_SLC_eCom.jpg?v=1782396661&width=800",
+   "url": "https://www.reebok.eu/products/club-c-85-vintage-womens-sneakers-100244925-4126?variant=56698405519708",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244925_SLC_eCom.jpg?v=1772729135&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -1543,20 +1541,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LUALAA EMBRO T-SHIRT",
-   "detail": "foam · Size XXL",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797855557",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt-black?variant=56485743427909",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
+    "L",
     "XXL"
    ]
   },
@@ -1602,20 +1602,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C 85 Vintage Women's Sneakers",
-   "detail": "Sizes 35.5–39 · Women",
+   "name": "Club C Bulc CLN Sneakers",
+   "detail": "Size 41 · Unisex",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-85-vintage-womens-sneakers-100244925-4126?variant=56698405519708",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244925_SLC_eCom.jpg?v=1772729135&width=800",
+   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986526556",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -1677,21 +1677,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "V-NECK T-SHIRT",
-   "detail": "black · Size XS",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "foam · Size S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt-foam?variant=56485797724485",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-3472_111.jpg?v=1791813466&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -1734,20 +1735,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Club C Bulc CLN Sneakers",
-   "detail": "Size 41 · Unisex",
+   "name": "Hammer Street Women's Sneakers",
+   "detail": "Sizes 38.5–39 · Women",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/club-c-bulc-cln-unisex-sneaker-100239221-2987?variant=55323986526556",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100239221_V1.jpg?v=1756477865&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/hammer-street-womens-sneaker-100229534-2649?variant=55323924300124",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100229534_V1.jpg?v=1756224190&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -1807,21 +1809,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "JAAMES BIKE T-SHIRT",
-   "detail": "black · Size XXL",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743493445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1866,21 +1871,20 @@
   },
   {
    "brand": "Reebok",
-   "name": "Hammer Street Women's Sneakers",
-   "detail": "Sizes 38.5–39 · Women",
+   "name": "DMX Comfort + Classic Walking Shoes",
+   "detail": "Sizes 38.5–44.5 · Unisex",
    "shop": "REEBOK",
-   "price": 33,
-   "was": 110,
+   "price": 36,
+   "was": 120,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/hammer-street-womens-sneaker-100229534-2649?variant=55323924300124",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100229534_V1.jpg?v=1756224190&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230888796",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -1940,23 +1944,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MAARKOS MID WEIGHT T-SHIRT",
-   "detail": "washed berry · Sizes L–XXL",
+   "name": "LUALAA EMBRO T-SHIRT",
+   "detail": "foam · Size S",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
+   "url": "https://www.armedangels.com/products/lualaa-embro-t-shirt?variant=56485797724485",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008210-188_111.jpg?v=1791813541&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "L",
-    "XL",
-    "XXL"
+    "S"
    ]
   },
   {
@@ -1999,14 +2001,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "DMX Comfort + Classic Walking Shoes",
-   "detail": "Sizes 38.5–44.5 · Unisex",
+   "name": "Question Golf Shoes",
+   "detail": "Sizes 39–48.5 · Unisex",
    "shop": "REEBOK",
-   "price": 36,
-   "was": 120,
+   "price": 57,
+   "was": 190,
    "category": "Shoes",
-   "url": "https://www.reebok.eu/products/dmx-comfort-classic-sneakers-100244665-8825?variant=56638230888796",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100244665_SLC_eCom.jpg?v=1770727313&width=800",
+   "url": "https://www.reebok.eu/products/question-golf-unisex-shoes-100228246-3810?variant=55281785766236",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100228246_SLC_eCom.jpg?v=1755600583&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2074,23 +2076,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S",
+   "name": "V-NECK T-SHIRT",
+   "detail": "black · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.armedangels.com/products/v-neck-t-shirt?variant=56485768397125",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008178-105_111.jpg?v=1791813530&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -2133,21 +2133,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "Question Golf Shoes",
-   "detail": "Sizes 39–48.5 · Unisex",
+   "name": "Patch Logo T-Shirt",
+   "detail": "Sizes XS–S · Unisex",
    "shop": "REEBOK",
-   "price": 57,
-   "was": 190,
-   "category": "Shoes",
-   "url": "https://www.reebok.eu/products/question-golf-unisex-shoes-100228246-3810?variant=55281785766236",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100228246_SLC_eCom.jpg?v=1755600583&width=800",
-   "tag": "Retro sport",
+   "price": 12,
+   "was": 32,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082485596",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "Nike",
@@ -2208,21 +2212,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LAIDAA",
-   "detail": "nutshell · Size S · Women",
+   "name": "JAAMES BIKE T-SHIRT",
+   "detail": "black · Sizes L–XXL",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/jaames-bike-t-shirt?variant=56485743427909",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008062-105_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "S"
+    "L",
+    "XXL"
    ]
   },
   {
@@ -2265,24 +2270,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XS–S · Unisex",
+   "name": "ID Basketball Mesh Women's Top",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 12,
-   "was": 32,
+   "price": 15,
+   "was": 38,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/patch-logo-t-shirt-rk25668asu-100077?variant=58096082485596",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25668ASU_100077_Unisex_Model_eComA.jpg?v=1781870696&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/street-sport-washed-jogger-pants-100254859-11019?variant=56776568766812",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254859_155567_FR_Model_eCom.jpg?v=1771597521&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -2342,24 +2350,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
-   "detail": "dark steel · Sizes XS–L · Women",
+   "name": "MAARKOS MID WEIGHT T-SHIRT",
+   "detail": "washed berry · Sizes L–XXL",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/maarkos-mid-weight-t-shirt?variant=56186066698565",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008566-2235_111.jpg?v=1797010908&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -2402,22 +2409,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Basketball Mesh Women's Top",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
-   "price": 15,
-   "was": 38,
+   "price": 10,
+   "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/street-sport-washed-jogger-pants-100254859-11019?variant=56776568766812",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254859_155567_FR_Model_eCom.jpg?v=1771597521&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/dreamblend-spacer-vector-track-jacket-100257294-4455?variant=56638289707356",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100257294_142803_FR_Model_eCom.jpg?v=1770922662&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
@@ -2488,20 +2495,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - NAAILO DENIM SHORT",
-   "detail": "black washed authentic",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
-   "tag": "Conscious basics",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Not specified",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2543,23 +2554,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
-   "detail": "Sizes XS–XL · Women",
+   "name": "ID Cap Sleeve Women's T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/dreamblend-spacer-vector-track-jacket-100257294-4455?variant=56638289707356",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100257294_142803_FR_Model_eCom.jpg?v=1770922662&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/id-cap-sleeve-t-shirt-100252978-4455?variant=56638242324828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100252978_153972_FR_Model_eCom.jpg?v=1770250171&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Women",
    "sizes": [
-    "XS",
+    "XXS",
     "S",
     "M",
     "L",
@@ -2594,7 +2604,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1797952745&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1798023546&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2629,21 +2639,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - BAGGY DENIM SHORT",
-   "detail": "corno",
+   "name": "YENAAS BOLD KAPPE",
+   "detail": "blue glow · Unisex",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
-   "tag": "Street edit",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "Accessories",
+   "url": "https://www.armedangels.com/products/yenaas-bold-cap-blue-glow?variant=55099399471429",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30003749-3432_111.jpg?v=1796838103&width=800",
+   "tag": "Statement color",
    "styles": [
     "minimal",
-    "streetwear",
-    "skate"
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2688,14 +2697,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Cap Sleeve Women's T-Shirt",
+   "name": "ID Train DP Women's Tank",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-cap-sleeve-t-shirt-100252978-4455?variant=56638242324828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100252978_153972_FR_Model_eCom.jpg?v=1770250171&width=800",
+   "url": "https://www.reebok.eu/products/id-train-dp-womens-tank-100266260-266260?variant=58180138893660",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266260_155556_FR_Model_eCom_4d42f5e2-b641-4f57-9f22-a915fcf24cff.jpg?v=1783090843&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -2704,8 +2713,8 @@
    "department": "Women",
    "sizes": [
     "XXS",
+    "XS",
     "S",
-    "M",
     "L",
     "XL"
    ]
@@ -2772,20 +2781,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - THALINAA DENIM SHORT",
-   "detail": "pink mist",
+   "name": "KANITAA GESTREIFTES TOP",
+   "detail": "light oatmilk-mars red-dynamo blue · Size XS · Women",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
-   "tag": "Conscious basics",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/kanitaa-stripes-top-light-oatmilk-mars-red-dynamo-blue?variant=55111532380485",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006917-3544_111.jpg?v=1796751702&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2827,26 +2840,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train DP Women's Tank",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID 2-Colour Logo Women's T-Shirt",
+   "detail": "Sizes XXS–L · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-dp-womens-tank-100266260-266260?variant=58180138893660",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100266260_155556_FR_Model_eCom_4d42f5e2-b641-4f57-9f22-a915fcf24cff.jpg?v=1783090843&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/reebok-identity-2-color-logo-t-shirt-100241387-1313?variant=55324064153948",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241387_143446_FR_Model_eCom.jpg?v=1770248498&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "L",
-    "XL"
+    "M",
+    "L"
    ]
   },
   {
@@ -2878,7 +2892,7 @@
    "was": 209.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey?variant=52597104345354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797535642&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-dn8-cool-grey-gym-red-barely-volt-wolf-grey-io4479-001-footwear_20_3E_20sneaker.jpg?v=1797980057&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2908,20 +2922,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CCL - SHEAARI DENIM SHORT",
-   "detail": "wavy blue",
+   "name": "LAIDAA",
+   "detail": "nutshell · Size S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/laidaa-nutshell?variant=54723833921861",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006171-2774_111.jpg?v=1791813583&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2963,14 +2979,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID 2-Colour Logo Women's T-Shirt",
-   "detail": "Sizes XXS–L · Women",
+   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 10,
    "was": 25,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-2-color-logo-t-shirt-100241387-1313?variant=55324064153948",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241387_143446_FR_Model_eCom.jpg?v=1770248498&width=800",
+   "url": "https://www.reebok.eu/products/sadie-2-colour-logo-crw-cropped-ss-tee-100241317-1315?variant=56776560640348",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241317_142803_FR_Model_eCom.jpg?v=1771598859&width=800",
    "tag": "Street edit",
    "styles": [
     "sport",
@@ -2983,7 +2999,8 @@
     "XS",
     "S",
     "M",
-    "L"
+    "L",
+    "XL"
    ]
   },
   {
@@ -3051,25 +3068,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "washed berry-granit · Sizes S–XXL · Men",
+   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
+   "detail": "dark steel · Sizes XS–L · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-washed-berry-granit?variant=57299144180037",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3629_111.jpg?v=1791813641&width=800",
-   "tag": "Sport edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-dark-steel?variant=56686547566917",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-312_111.jpg?v=1796320373&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
+    "XS",
     "S",
-    "L",
-    "XL",
-    "XXL"
+    "M",
+    "L"
    ]
   },
   {
@@ -3115,19 +3131,18 @@
   },
   {
    "brand": "Reebok",
-   "name": "Sadie 2 Colour Logo Women's Cropped T-Shirt",
+   "name": "ID Train Women's T-Shirt",
    "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
-   "price": 10,
-   "was": 25,
+   "price": 12,
+   "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/sadie-2-colour-logo-crw-cropped-ss-tee-100241317-1315?variant=56776560640348",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100241317_142803_FR_Model_eCom.jpg?v=1771598859&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/id-train-tee-100254546-4455?variant=56638257987932",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254546_145007_FR_Model_eCom.jpg?v=1773336318&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
    "department": "Women",
    "sizes": [
@@ -3135,7 +3150,6 @@
     "XS",
     "S",
     "M",
-    "L",
     "XL"
    ]
   },
@@ -3198,24 +3212,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "tinted navy-wedgwood · Sizes S–XL · Men",
+   "name": "CCL - NAAILO DENIM SHORT",
+   "detail": "black washed authentic",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-tinted-navy-wedgwood?variant=57299143917893",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3628_111.jpg?v=1791813483&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-naailo-denim-short?variant=57299327058245",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007335-3198_111.jpg?v=1797354561&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
-   "sizes": [
-    "S",
-    "XL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3257,26 +3267,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Women's T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID Train Blocked Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-train-tee-100254546-4455?variant=56638257987932",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254546_145007_FR_Model_eCom.jpg?v=1773336318&width=800",
+   "url": "https://www.reebok.eu/products/heritage-dance-track-pants-100255207-4509?variant=56638271586652",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255207_155708_FR_Model_eCom.jpg?v=1770922174&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3307,7 +3316,7 @@
    "was": 149.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-book-2-sundial-medium-ash-black-safety-orange?variant=52408291033354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-book-2-sundial-medium-ash-black-safety-orange-ib6687-700-footwear_20_3E_20sneaker.jpg?v=1797950658&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-book-2-sundial-medium-ash-black-safety-orange-ib6687-700-footwear_20_3E_20sneaker.jpg?v=1798022589&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -3338,26 +3347,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "foam-oatmilk · Sizes M–XXL · Men",
+   "name": "CCL - BAGGY DENIM SHORT",
+   "detail": "corno",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143524677",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
-   "tag": "Sport edit",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213025605",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport"
+    "streetwear",
+    "skate"
    ],
-   "department": "Men",
-   "sizes": [
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3403,25 +3408,28 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train Blocked Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "Dynamic Puff Women's T-Shirt",
+   "detail": "Sizes XXS–XXL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/heritage-dance-track-pants-100255207-4509?variant=56638271586652",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255207_155708_FR_Model_eCom.jpg?v=1770922174&width=800",
+   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253619-253619?variant=56638250844508",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253619_154007_FR_Model_eCom.jpg?v=1770912536&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3483,19 +3491,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "THAALINA MID WAIST JEANS-SHORTS",
-   "detail": "barrea · Women",
+   "name": "CCL - THALINAA DENIM SHORT",
+   "detail": "pink mist",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-barrea?variant=57299233210693",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008463-3393_111.jpg?v=1797354535&width=800",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-thalinaa-denim-short?variant=57299222331717",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": []
   },
   {
@@ -3546,8 +3554,8 @@
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253619-253619?variant=56638250844508",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253619_154007_FR_Model_eCom.jpg?v=1770912536&width=800",
+   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253617-253617?variant=56638250090844",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253617_154007_FR_Model_eCom.jpg?v=1770889480&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -3593,7 +3601,7 @@
    "was": 114.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-giannis-freak-7-black-bright-crimson-laser-orange-volt?variant=52597102936330",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-giannis-freak-7-black-bright-crimson-laser-orange-volt-hf3450-007-footwear_20_3E_20sneaker.jpg?v=1797933185&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-giannis-freak-7-black-bright-crimson-laser-orange-volt-hf3450-007-footwear_20_3E_20sneaker.jpg?v=1798013768&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -3625,24 +3633,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "true camel · Sizes XS–M · Women",
+   "name": "CCL - SHEAARI DENIM SHORT",
+   "detail": "wavy blue",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-sheaari-denim-short?variant=54723854205253",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30006235-2272_111.jpg?v=1797354550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3685,22 +3689,21 @@
   },
   {
    "brand": "Reebok",
-   "name": "Dynamic Puff Women's T-Shirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "name": "ID Train 9\" Knit Men's Shorts",
+   "detail": "Sizes XS–XXL · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/dynamic-puff-t-shirt-100253617-253617?variant=56638250090844",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253617_154007_FR_Model_eCom.jpg?v=1770889480&width=800",
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-9-knit-short-100243173-3417?variant=55324137161052",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243173_V1.jpg?v=1756401803&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
@@ -3768,22 +3771,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "BAUMWOLL-STRICKSHIRT",
-   "detail": "tinted navy · Sizes L–XL · Men",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "washed berry-granit · Sizes S–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-tinted-navy?variant=57299240550725",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3232_111.jpg?v=1791813416&width=800",
-   "tag": "Conscious basics",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-washed-berry-granit?variant=57299144180037",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3629_111.jpg?v=1791813641&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Men",
    "sizes": [
+    "S",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -3826,14 +3832,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train 9\" Knit Men's Shorts",
-   "detail": "Sizes XS–XXL · Men",
+   "name": "ID Football Sidewinder Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-9-knit-short-100243173-3417?variant=55324137161052",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243173_V1.jpg?v=1756401803&width=800",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267562-267562?variant=58351706636636",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267562_165865_FR_Model_eCom.jpg?v=1787755505&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -3841,12 +3847,10 @@
    ],
    "department": "Men",
    "sizes": [
+    "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "M"
    ]
   },
   {
@@ -3908,21 +3912,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "BAUMWOLL-STRICKSHIRT",
-   "detail": "pure · Size S · Men",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "tinted navy-wedgwood · Sizes S–XL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/baumwoll-strickshirt-pure?variant=57299240911173",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008492-3233_111.jpg?v=1791813528&width=800",
-   "tag": "Conscious basics",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-tinted-navy-wedgwood?variant=57299143917893",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3628_111.jpg?v=1791813483&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
    "department": "Men",
    "sizes": [
-    "S"
+    "S",
+    "XL"
    ]
   },
   {
@@ -3971,8 +3977,8 @@
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267562-267562?variant=58351706636636",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267562_165865_FR_Model_eCom.jpg?v=1787755505&width=800",
+   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267568-267568?variant=58351677833564",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267568_165865_FR_Model_eCom.jpg?v=1787754920&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4049,21 +4055,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "white · Size XS · Women",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "foam-oatmilk · Sizes M–XXL · Men",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-white?variant=57299165413701",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-188_111.jpg?v=1791813668&width=800",
-   "tag": "Conscious basics",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143524677",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
+   "tag": "Sport edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "sport"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
-    "XS"
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -4111,25 +4121,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Football Sidewinder Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "Graphic T-Shirt",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-sidewinder-t-shirt-mens-t-shirt-100267568-267568?variant=58351677833564",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100267568_165865_FR_Model_eCom.jpg?v=1787754920&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/graphic-t-shirt-rk25669asu-100242?variant=58096090644828",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25669ASU_100242_Unisex_Model_eComB.jpg?v=1781869990&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Men",
+   "department": "Unisex",
    "sizes": [
     "XXS",
     "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -4151,6 +4161,7 @@
    "department": "Unisex",
    "sizes": [
     "S",
+    "M",
     "L",
     "XL"
    ]
@@ -4196,17 +4207,16 @@
   {
    "brand": "Armedangels",
    "name": "THAALINA MID WAIST JEANS-SHORTS",
-   "detail": "pink mist · Women",
+   "detail": "barrea · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shorts",
-   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-pink-mist?variant=57299222331717",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-3433_111.jpg?v=1797369336&width=800",
-   "tag": "Statement color",
+   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-barrea?variant=57299233210693",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008463-3393_111.jpg?v=1797354535&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "statement"
+    "minimal"
    ],
    "department": "Women",
    "sizes": []
@@ -4252,25 +4262,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "Graphic T-Shirt",
-   "detail": "Sizes XXS–S · Unisex",
+   "name": "ID Train HR Booty Shorts DP",
+   "detail": "Sizes XS–XXL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/graphic-t-shirt-rk25669asu-100242?variant=58096090644828",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/RK25669ASU_100242_Unisex_Model_eComB.jpg?v=1781869990&width=800",
-   "tag": "Street edit",
+   "category": "Shorts",
+   "url": "https://www.reebok.eu/products/id-train-hr-booty-short-dp-100256357-11019?variant=56638282793308",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256357_155710_FR_Model_eCom.jpg?v=1774281182&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -4314,27 +4326,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train HR Booty Shorts DP",
-   "detail": "Sizes XS–XXL · Women",
+   "name": "High Density Logo T-Shirt",
+   "detail": "Sizes XS–M · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "Shorts",
-   "url": "https://www.reebok.eu/products/id-train-hr-booty-short-dp-100256357-11019?variant=56638282793308",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256357_155710_FR_Model_eCom.jpg?v=1774281182&width=800",
-   "tag": "Retro sport",
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/high-density-logo-t-shirt-100256474-1315?variant=56776541372764",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256474_156163_FR_Model_eCom.jpg?v=1771602349&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "M"
    ]
   },
   {
@@ -4378,22 +4388,22 @@
   },
   {
    "brand": "Reebok",
-   "name": "High Density Logo T-Shirt",
-   "detail": "Sizes XS–M · Unisex",
+   "name": "ID Run Men's T-Shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/high-density-logo-t-shirt-100256474-1315?variant=56776541372764",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100256474_156163_FR_Model_eCom.jpg?v=1771602349&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/street-sport-vector-icon-track-jacket-100255197-4508?variant=56638272995676",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255197_155707_FR_Model_eCom.jpg?v=1770922004&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Men",
    "sizes": [
+    "XXS",
     "XS",
     "S",
     "M"
@@ -4442,25 +4452,27 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Run Men's T-Shirt",
-   "detail": "Sizes XXS–M · Men",
+   "name": "ID Core Melange T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/street-sport-vector-icon-track-jacket-100255197-4508?variant=56638272995676",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100255197_155707_FR_Model_eCom.jpg?v=1770922004&width=800",
+   "url": "https://www.reebok.eu/products/reebok-identity-core-melange-t-shirt-100243210-1315?variant=55324139585884",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243210_V1.jpg?v=1756909449&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
     "retro"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -4503,14 +4515,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Core Melange T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "ID Train High Rise 4\" Short Leggings",
+   "detail": "Sizes XS–XL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
-   "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/reebok-identity-core-melange-t-shirt-100243210-1315?variant=55324139585884",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100243210_V1.jpg?v=1756909449&width=800",
+   "category": "Trousers",
+   "url": "https://www.reebok.eu/products/id-train-high-rise-4-short-leggings-100241907-11019?variant=55324092105052",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241907_F_Model_eCom.jpg?v=1756323607&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4518,7 +4530,6 @@
    ],
    "department": "Women",
    "sizes": [
-    "XXS",
     "XS",
     "S",
     "M",
@@ -4571,14 +4582,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "ID Train High Rise 4\" Short Leggings",
-   "detail": "Sizes XS–XL · Women",
+   "name": "Embossed Edge T-Shirt",
+   "detail": "Sizes XXS–L · Women",
    "shop": "REEBOK",
-   "price": 12,
-   "was": 30,
-   "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-high-rise-4-short-leggings-100241907-11019?variant=55324092105052",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/JPG-100241907_F_Model_eCom.jpg?v=1756323607&width=800",
+   "price": 14,
+   "was": 35,
+   "category": "T-shirts",
+   "url": "https://www.reebok.eu/products/embossed-edge-t-shirt-100253629-1713?variant=56698410729820",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253629_154012_FR_Model_eCom.jpg?v=1770912633&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4586,11 +4597,11 @@
    ],
    "department": "Women",
    "sizes": [
+    "XXS",
     "XS",
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ]
   },
   {
@@ -4633,18 +4644,19 @@
   },
   {
    "brand": "Reebok",
-   "name": "Embossed Edge T-Shirt",
-   "detail": "Sizes XXS–L · Women",
+   "name": "Studded Logo T-Shirt",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 14,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/embossed-edge-t-shirt-100253629-1713?variant=56698410729820",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253629_154012_FR_Model_eCom.jpg?v=1770912633&width=800",
-   "tag": "Retro sport",
+   "url": "https://www.reebok.eu/products/studded-logo-t-shirt-100253950-10300?variant=56698411843932",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253950_155035_FR_Model_eCom.jpg?v=1770914939&width=800",
+   "tag": "Street edit",
    "styles": [
     "sport",
-    "retro"
+    "retro",
+    "streetwear"
    ],
    "department": "Women",
    "sizes": [
@@ -4652,7 +4664,8 @@
     "XS",
     "S",
     "M",
-    "L"
+    "L",
+    "XL"
    ]
   },
   {
@@ -4700,28 +4713,25 @@
   },
   {
    "brand": "Reebok",
-   "name": "Studded Logo T-Shirt",
-   "detail": "Sizes XXS–XL · Women",
+   "name": "Athlete Men's T-shirt",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 14,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/studded-logo-t-shirt-100253950-10300?variant=56698411843932",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253950_155035_FR_Model_eCom.jpg?v=1770914939&width=800",
-   "tag": "Street edit",
+   "url": "https://www.reebok.eu/products/wardrobe-essentials-cropped-t-shirt-100254303-4508?variant=56638255759708",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254303_155331_FR_Model_eCom.jpg?v=1770918697&width=800",
+   "tag": "Retro sport",
    "styles": [
     "sport",
-    "retro",
-    "streetwear"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Men",
    "sizes": [
     "XXS",
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -4771,8 +4781,8 @@
    "price": 14,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/wardrobe-essentials-cropped-t-shirt-100254303-4508?variant=56638255759708",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254303_155331_FR_Model_eCom.jpg?v=1770918697&width=800",
+   "url": "https://www.reebok.eu/products/id-football-7-shorts-100254302-4479?variant=56638255300956",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254302_155331_FR_Model_eCom.jpg?v=1770918640&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
@@ -4826,14 +4836,14 @@
   },
   {
    "brand": "Reebok",
-   "name": "Athlete Men's T-shirt",
+   "name": "Reebok World Men's T-Shirt",
    "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 14,
    "was": 35,
    "category": "T-shirts",
-   "url": "https://www.reebok.eu/products/id-football-7-shorts-100254302-4479?variant=56638255300956",
-   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100254302_155331_FR_Model_eCom.jpg?v=1770918640&width=800",
+   "url": "https://www.reebok.eu/products/reebok-world-t-shirt-100253217-4457?variant=56638247633244",
+   "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100253217_154393_FR_Model_eCom.jpg?v=1770888953&width=800",
    "tag": "Retro sport",
    "styles": [
     "sport",
