@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:43:25.746Z",
+ "generatedAt": "2026-12-24T21:24:49.639Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,12 +14,12 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 911
+   "found": 909
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 229
+   "found": 228
   },
   {
    "source": "AFEW",
@@ -29,7 +29,7 @@
   {
    "source": "OVERKILL",
    "ok": true,
-   "found": 109
+   "found": 108
   },
   {
    "source": "A.P.C.",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 891
+   "found": 895
   },
   {
    "source": "6PM",
@@ -976,13 +976,13 @@
   {
    "brand": "Nike",
    "name": "Nike LEBRON XXIII 'Green With Envy'",
-   "detail": "Sizes 9–12 · Men",
+   "detail": "Sizes 9–11.5 · Men",
    "shop": "AFEW",
    "price": 89.99,
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember?variant=52460174180618",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1797976334&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-volt-tint-multi-color-black-magic-ember-ih1513-700-footwear_20_3E_20sneaker.jpg?v=1798145167&width=800",
    "tag": "Statement color",
    "styles": [
     "sport",
@@ -2040,7 +2040,7 @@
   {
    "brand": "Nike",
    "name": "Nike Zoom Vomero 5",
-   "detail": "Sizes 4.5–6.5 · Men",
+   "detail": "Sizes 4.5–5.5 · Men",
    "shop": "AFEW",
    "price": 79.99,
    "was": 159.99,
@@ -2417,7 +2417,6 @@
    "sizes": [
     "XS",
     "S",
-    "M",
     "XL"
    ]
   },
@@ -4462,7 +4461,7 @@
   {
    "brand": "Reebok",
    "name": "High Density Logo T-Shirt",
-   "detail": "Sizes XS–L · Unisex",
+   "detail": "Sizes XS–M · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4479,8 +4478,7 @@
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
