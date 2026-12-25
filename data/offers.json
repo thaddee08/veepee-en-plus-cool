@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:42:03.456Z",
+ "generatedAt": "2026-12-25T21:26:21.238Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,22 +9,22 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 633
+   "found": 631
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 908
+   "found": 905
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 230
+   "found": 225
   },
   {
    "source": "AFEW",
    "ok": true,
-   "found": 372
+   "found": 371
   },
   {
    "source": "OVERKILL",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 875
+   "found": 862
   },
   {
    "source": "6PM",
@@ -523,7 +523,7 @@
   {
    "brand": "Reebok",
    "name": "Trail Men's T-Shirt",
-   "detail": "Sizes S–M · Men",
+   "detail": "Size S · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 40,
@@ -538,8 +538,7 @@
    ],
    "department": "Men",
    "sizes": [
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -1074,12 +1073,12 @@
   {
    "brand": "Reebok",
    "name": "ID Train Woven Jogger Pants",
-   "detail": "Sizes M–L · Men",
+   "detail": "Size L · Men",
    "shop": "REEBOK",
    "price": 21,
    "was": 70,
    "category": "Trousers",
-   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242074-1315?variant=55324108128604",
+   "url": "https://www.reebok.eu/products/id-train-woven-jogger-pants-100242074-1315?variant=55324108161372",
    "image": "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/100242074_V1.jpg?v=1756323876&width=800",
    "tag": "Retro sport",
    "styles": [
@@ -1088,7 +1087,6 @@
    ],
    "department": "Men",
    "sizes": [
-    "M",
     "L"
    ]
   },
@@ -1226,20 +1224,19 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Air Superfly",
-   "detail": "Metallic Silver / Black / Anthracite / Volt · Size 37.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Air Jordan Mule",
+   "detail": "Summit White / Metallic Silver / Black · Sizes 35.5–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 35,
-   "was": 99,
+   "price": 53,
+   "was": 149,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-superfly-metallic-silver-black-anthracite-volt?variant=52819938738443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9ajvgrh5r3p-IB5824-001_Nike_Wmns-Air-Superfly_Metallic-Silver-Black-Anthracite-Volt_os-1.jpg?v=1768919389&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-summit-white-metallic-silver-black?variant=52759466082571",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/k78djxd9zih-HJ4292-100_Nike_Wmns-Air-Jordan-Mule-Summit-White-Metallic-Silver-Black_os-1.jpg?v=1765811472&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "statement"
    ],
    "department": "Women",
@@ -1358,20 +1355,20 @@
    "sizes": []
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Summit White / Metallic Silver / Black · Sizes 35.5–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 53,
-   "was": 149,
+   "price": 36,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-summit-white-metallic-silver-black?variant=52759466082571",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/k78djxd9zih-HJ4292-100_Nike_Wmns-Air-Jordan-Mule-Summit-White-Metallic-Silver-Black_os-1.jpg?v=1765811472&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "statement"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
@@ -1476,7 +1473,7 @@
   {
    "brand": "Reebok",
    "name": "Court Advance Surge Women's Sneakers",
-   "detail": "Sizes 37–41 · Women",
+   "detail": "Sizes 37–40 · Women",
    "shop": "REEBOK",
    "price": 24,
    "was": 80,
@@ -1493,19 +1490,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Summit White / Team Crimson / Gum Light Brown · Sizes 36–43 · Women",
+   "name": "Nike Wmns Sprint Sister",
+   "detail": "Linen / Sail / Linen · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 36,
-   "was": 99,
+   "price": 34,
+   "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-summit-white-team-crimson-gum-light-brown?variant=53011398656267",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/2wws34nh3pa-II0407-100_Nike_Wmns-Moon-Racer-OG-SP_Summit-White-Team-Crimson-Gum-Light-Brown_os-1.jpg?v=1774958439&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "boho"
    ],
    "department": "Women",
    "sizes": []
@@ -1626,19 +1624,18 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Sprint Sister",
-   "detail": "Linen / Sail / Linen · Size 36.5 · Women",
+   "detail": "Sail / Black / Sail · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 34,
    "was": 89,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-linen-sail-linen?variant=53183306367243",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/d1chssmht3s-IB7102-200_Nike_Wmns-Sprint-Sister-Linen-Sail-Linen_os-1.jpg?v=1781705535&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-sail-black-sail?variant=52985081200907",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/n701j3mq1sf-IB7102-100_Nike_Wmns-Sprint-Sister_Sail-Black-Sail_os-1.jpg?v=1774452040&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "boho"
+    "retro"
    ],
    "department": "Women",
    "sizes": []
@@ -1755,20 +1752,20 @@
    "sizes": []
   },
   {
-   "brand": "Nike",
-   "name": "Nike Wmns Sprint Sister",
-   "detail": "Sail / Black / Sail · Size 36.5 · Women",
+   "brand": "Jordan",
+   "name": "Nike Wmns Jordan Pointe",
+   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 34,
-   "was": 89,
+   "price": 47,
+   "was": 119,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-sprint-sister-sail-black-sail?variant=52985081200907",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/n701j3mq1sf-IB7102-100_Nike_Wmns-Sprint-Sister_Sail-Black-Sail_os-1.jpg?v=1774452040&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -1885,20 +1882,19 @@
    "sizes": []
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Jordan Pointe",
-   "detail": "Iced Carmine / Coconut Milk / Elemental Pink · Sizes 36.5–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Hemp · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 47,
-   "was": 119,
+   "price": 52,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-jordan-pointe-iced-carmine-coconut-milk-elemental-pink?variant=52987059634443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/0vcqb03ork1-IB8597-607_Nike_Wmns-Jordan-Pointe-Iced-Carmine-Coconut-Milk-Elemental-Pink_os-1.jpg?v=1774452140&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -1906,12 +1902,12 @@
   {
    "brand": "Nike",
    "name": "Nike Astrograbber",
-   "detail": "Sizes 9.5–13 · Men",
+   "detail": "Sizes 10–13 · Men",
    "shop": "AFEW",
    "price": 59.99,
    "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster?variant=52503255220490",
+   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster?variant=52503255253258",
    "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster-io9281-200-footwear_20_3E_20sneaker.jpg?v=1770215734&width=800",
    "tag": "Nike pick",
    "styles": [
@@ -2019,18 +2015,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Black / Hemp · Size 36.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "White / Metallic Silver · Sizes 36.5–40.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 52,
+   "price": 53,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-hemp?variant=52982894919947",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jhwdrwgtwjg-IR5696-010_Nike_Wmns-Air-Rift_Black-Hemp_os-1.jpg?v=1774452913&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868101899",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2153,20 +2151,18 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "White / Metallic Silver · Sizes 36.5–40.5 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 53,
+   "price": 54,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-white-metallic-silver?variant=52981868101899",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/92twrad39pj-HQ7540-103_Nike_Wmns-Shox-Z_White-Metallic-Silver_os-1.jpg?v=1774451950&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -2286,18 +2282,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Cream / Cream/ Light Orewood Brown · Sizes 36.5–44.5 · Women",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Pink Foam / Metallic Silver / Grey Fog · Size 36.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 54,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-cream-cream-light-orewood-brown?variant=53179085947147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ku60uxl2zp-HM8288-200_Nike_Wmns-Air-Rift-Cream-Cream--Light-Orewood-Brown_os-1.jpg?v=1781704979&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2380,14 +2378,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Amberley lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Sunflower lightweight t-shirt",
+   "detail": "Dark brown · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/amberley-lightweight-t-shirt-dk0a8e1oc481-white?variant=45766670287034",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8E1OC48-1_044b3104-e047-4046-a2b5-c31e2d550579.jpg?v=1779221468&width=800",
+   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2418,22 +2416,23 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Pink Foam / Metallic Silver / Grey Fog · Size 36.5 · Women",
+   "name": "Nike Air Max 95 *Big Bubble* *Paisley Bandana*",
+   "detail": "Sail / Volt / University Red / Sport Green · Sizes 40.5–42.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 54,
-   "was": 129,
+   "price": 83,
+   "was": 195,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-pink-foam-metallic-silver-grey-fog?variant=52872647377163",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jbyab53m11-IQ7574-663_Nike_Wmns-Shox-Z_Pink-Foam-Metallic-Silver-Grey-Fog_os-1.jpg?v=1770217195&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-sail-volt-university-red-sport-green?variant=52960885932299",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gijh16f0yav-IQ0620-100_Nike_Air-Max-95-Big-Bubble-Paisley-Bandana-Sail-Volt-University-Red-Sport-Green_os-1.jpg?v=1773406675&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
+    "boho",
     "statement"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -2517,20 +2516,20 @@
   },
   {
    "brand": "Dickies",
-   "name": "Sunflower lightweight t-shirt",
-   "detail": "Dark brown · Size XS",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "Bridal rose · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/sunflower-lightweight-t-shirt-dk0a88f40db1-brown?variant=45766669697210",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88F40DB-1_510f5dd9-edb4-4564-89d3-a93a28da87a8.jpg?v=1779221460&width=800",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS"
    ]
@@ -2538,7 +2537,7 @@
   {
    "brand": "Reebok",
    "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XS–XL · Unisex",
+   "detail": "Sizes XS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 32,
@@ -2554,29 +2553,26 @@
    "department": "Unisex",
    "sizes": [
     "XS",
-    "S",
-    "XL"
+    "S"
    ]
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Paisley Bandana*",
-   "detail": "Sail / Volt / University Red / Sport Green · Sizes 40.5–42.5 · Unisex",
+   "name": "Nike Wmns Moon Shoe OG SP",
+   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 83,
-   "was": 195,
+   "price": 43,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-sail-volt-university-red-sport-green?variant=52960885932299",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gijh16f0yav-IQ0620-100_Nike_Air-Max-95-Big-Bubble-Paisley-Bandana-Sail-Volt-University-Red-Sport-Green_os-1.jpg?v=1773406675&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
-    "boho",
-    "statement"
+    "retro"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -2661,14 +2657,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "Bridal rose · Size XS · Women",
+   "name": "Polk midweight t-shirt",
+   "detail": "White · Sizes XS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxl471-pink?variant=45766662553786",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXL47-1_26b2293a-a230-4fd1-bde5-8e7ed15fd9ef.jpg?v=1779221441&width=800",
+   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2676,7 +2672,9 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -2706,19 +2704,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG SP",
-   "detail": "Soft Pearl / Black / Black · Sizes 36–44.5 · Women",
+   "name": "Nike Wmns Air Rift",
+   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 43,
-   "was": 99,
+   "price": 58,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-sp-soft-pearl-black-black?variant=53018060194059",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/8f4ynxf97n2-II0407-001_Nike_Wmns-Moon-Racer-OG-SP-Soft-Pearl-Black-Black_os-1.jpg?v=1775122079&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
    "department": "Women",
    "sizes": []
@@ -2726,12 +2725,12 @@
   {
    "brand": "Nike",
    "name": "Nike LeBron XXIII 'LeBronto'",
-   "detail": "Sizes 8–10.5 · Men",
+   "detail": "Sizes 8.5–10.5 · Men",
    "shop": "AFEW",
    "price": 99.99,
    "was": 199.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943837962",
+   "url": "https://www.afew-store.com/products/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black?variant=52683943870730",
    "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-lebron-xxiii-lebronto-silt-red-metallic-copper-black-ih1513-602-footwear_20_3E_20sneaker.jpg?v=1773052365&width=800",
    "tag": "Statement color",
    "styles": [
@@ -2803,24 +2802,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Polk midweight t-shirt",
-   "detail": "White · Sizes XS–M · Women",
+   "name": "Derby midweight t-shirt",
+   "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/polk-midweight-t-shirt-dk0a88pc0wh1-white?variant=45766591316154",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PC0WH-1_e85bcd59-57da-4505-93b1-30f6b7790d2d.jpg?v=1779221461&width=800",
+   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -2851,19 +2848,17 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Air Rift",
-   "detail": "Black / Metallic Silver / Black · Sizes 35.5–36.5 · Women",
+   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 58,
+   "price": 59,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-black-metallic-silver-black?variant=52882392187147",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/bhd93ds9oq8-IB8954-001_Nike_Wmns-Air-Rift-Black-Metallic-Silver-Black_os-1.jpg?v=1770909723&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
+   "tag": "Nike pick",
    "styles": [
     "sport",
-    "streetwear",
-    "retro",
-    "statement"
+    "streetwear"
    ],
    "department": "Women",
    "sizes": []
@@ -2946,14 +2941,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby midweight t-shirt",
+   "name": "Aitkin lightweight t-shirt",
    "detail": "White · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgwhx1-white?variant=45766580699322",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGWHX-1_c00caf54-7bf3-4b4a-ab6e-861bfbef7806.jpg?v=1779221452&width=800",
+   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -2990,20 +2985,21 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Rift",
-   "detail": "Light Orewood Brown / Light Orewood / Brown · Sizes 35.5–44.5 · Women",
+   "name": "Nike Dunk Low Retro Premium *Corduroy*",
+   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 59,
+   "price": 60,
    "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-rift-light-orewood-brown-light-orewood-brown?variant=51540607861003",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Om3HWx5rj2BwlqEWunoX_HM8288-100-Nike-Wmns-Air-Rift-Light-Orewood-Brown-Light-Orewood-Brown-os-1.jpg?v=1749562689&width=800",
-   "tag": "Nike pick",
+   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
-    "streetwear"
+    "streetwear",
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -3088,22 +3084,24 @@
   },
   {
    "brand": "Dickies",
-   "name": "Aitkin lightweight t-shirt",
-   "detail": "White · Size S",
+   "name": "Loose Wave lightweight t-shirt",
+   "detail": "Black · Sizes XS–M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/aitkin-lightweight-t-shirt-dk0a88gl0wh1-white?variant=45766571491514",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88GL0WH-1_50593c74-c8ad-4940-b824-07d181c8c172.jpg?v=1779221478&width=800",
+   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562906298",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "S"
+    "XS",
+    "S",
+    "M"
    ]
   },
   {
@@ -3131,22 +3129,22 @@
    ]
   },
   {
-   "brand": "Nike",
-   "name": "Nike Dunk Low Retro Premium *Corduroy*",
-   "detail": "Light British Tan / Light British Tan · Sizes 38.5–40 · Unisex",
+   "brand": "Jordan",
+   "name": "Nike Wmns Air Jordan Mule",
+   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 60,
-   "was": 129,
+   "price": 75,
+   "was": 159,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-light-british-tan?variant=52819560726795",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/978oewsxluo-IB7746-200_Nike_Dunk-Low-Retro-Premium-Corduroy-Light-British-Tan-Light-British-Tan_os-1.jpg?v=1768918070&width=800",
-   "tag": "Retro find",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "statement"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3232,14 +3230,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Loose Wave lightweight t-shirt",
-   "detail": "Black · Sizes XS–M · Women",
+   "name": "Icon midweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fdblk1-black?variant=45766562906298",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FDBLK-1_a80df320-43a4-47c9-a1b1-70e9f5b11e93.jpg?v=1779221463&width=800",
+   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3247,9 +3245,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS",
-    "S",
-    "M"
+    "S"
    ]
   },
   {
@@ -3278,22 +3274,22 @@
    ]
   },
   {
-   "brand": "Jordan",
-   "name": "Nike Wmns Air Jordan Mule",
-   "detail": "Anthracite / Metallic Silver · Sizes 38–43 · Women",
+   "brand": "Nike",
+   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
+   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 75,
-   "was": 159,
+   "price": 95,
+   "was": 199,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-mule-anthracite-metallic-silver?variant=53113859375371",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mwlt34429r9-IO7702-001_Nike_Wmns-Air-Jordan-Mule-SE-Anthracite-Metallic-Silver_os-1.jpg?v=1779882092&width=800",
-   "tag": "Statement color",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "statement"
+    "retro"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -3378,22 +3374,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Icon midweight t-shirt",
-   "detail": "White · Size S · Women",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/icon-midweight-t-shirt-dk0a888j0wh1-white?variant=45766545998010",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A888J0WH-1_a1542240-9cc3-4f16-a3c5-d2f73c2ec2c2.jpg?v=1779221483&width=800",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -3424,21 +3420,22 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Leather*",
-   "detail": "Black / Black / Black · Sizes 36–36.5 · Unisex",
+   "name": "Nike Wmns Shox Z",
+   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 199,
+   "price": 62,
+   "was": 129,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-leather-black-black-black?variant=52700896690443",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/u7hh7jte2pk-IM0696-001_Nike_Air-Max-95-Big-Bubble-Leather-Black-Black-Black_os-1.jpg?v=1764341065&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "retro"
+    "retro",
+    "statement"
    ],
-   "department": "Unisex",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3523,14 +3520,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Dry Ridge lightweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88860wh1-white?variant=45766541181114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88860WH-1_bd9d0b2f-fadd-4e82-9d5b-b7dc2099bfbc.jpg?v=1779221462&width=800",
+   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3567,14 +3564,14 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Shox Z",
-   "detail": "Silver / Metallic Silver / Black · Sizes 36–39 · Women",
+   "name": "Nike Wmns Moon Shoe OG",
+   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 62,
-   "was": 129,
+   "price": 48,
+   "was": 99,
    "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-shox-z-silver-metallic-silver-black?variant=52985086017803",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/gqiwy2erjcp-IO7843-002_Nike_Wmns-Shox-Z_Silver-Metallic-Silver-Black_os-1.jpg?v=1774452668&width=800",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
@@ -3667,22 +3664,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Dry Ridge lightweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Glade Springs lightweight t-shirt",
+   "detail": "White · Size S · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/dry-ridge-lightweight-t-shirt-dk0a8853c481-grey?variant=45766527484090",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8853C48-1_b084698f-525b-449e-8b94-8cda68cfc42b.jpg?v=1779221438&width=800",
+   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxwhx1-white?variant=45766663635130",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXWHX-1_0a5fa10f-3ecb-4249-baf6-14cd9663af1d.jpg?v=1779221443&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "S"
    ]
   },
   {
@@ -3710,20 +3707,20 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Moon Shoe OG",
-   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
+   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
+   "detail": "Cargo Khaki / Medium Olive · Sizes 36–37.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 48,
-   "was": 99,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-moon-shoe-og-soft-yellow-soft-pearl-black?variant=53068745113867",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/xd9mlfe15ka-IW0955-700_Nike_Wmns-Moon-Shoe-OG-Soft-Yellow-Soft-Pearl-Black_os-1.jpg?v=1777469181&width=800",
+   "price": 95,
+   "was": 195,
+   "category": "Accessories",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "statement"
+    "utility"
    ],
    "department": "Women",
    "sizes": []
@@ -3806,14 +3803,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Glade Springs lightweight t-shirt",
-   "detail": "White · Size S · Women",
+   "name": "Derby raglan midweight t-shirt",
+   "detail": "White · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/glade-springs-lightweight-t-shirt-dk0a8dnxwhx1-white?variant=45766663635130",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A8DNXWHX-1_0a5fa10f-3ecb-4249-baf6-14cd9663af1d.jpg?v=1779221443&width=800",
+   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -3821,7 +3818,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "S"
+    "XS"
    ]
   },
   {
@@ -3852,22 +3849,22 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Wmns Air Max 95 *Big Bubble* *Jewel Swoosh*",
-   "detail": "Cargo Khaki / Medium Olive · Sizes 36–37.5 · Women",
+   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
+   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Sizes 38.5–42.5 · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 95,
-   "was": 195,
-   "category": "Accessories",
-   "url": "https://www.asphaltgold.com/products/nike-wmns-air-max-95-big-bubble-jewel-swoosh-cargo-khaki-medium-olive?variant=52882421743883",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ezg9c9dizyn-IH1413-300_Nike_Wmns-Air-Max-95-Big-Bubble-Jewel-Swoosh-Cargo-Khaki-Medium-Olive_os-1.jpg?v=1770909523&width=800",
+   "price": 88,
+   "was": 179,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
    "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
     "retro",
-    "utility"
+    "statement"
    ],
-   "department": "Women",
+   "department": "Unisex",
    "sizes": []
   },
   {
@@ -3952,20 +3949,20 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby raglan midweight t-shirt",
-   "detail": "White · Size XS · Women",
+   "name": "Irondale midweight t-shirt",
+   "detail": "Egret · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-raglan-midweight-t-shirt-dk0a883a0wh1-white?variant=45766506610874",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A883A0WH-1_73159187-2905-4373-97b1-5e12661fb855.jpg?v=1779221418&width=800",
+   "url": "https://dickies.eu/products/irondale-midweight-t-shirt-dk0a88pdc481-grey?variant=45766590365882",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PDC48-1_14ebd09d-5707-462b-96c9-f9a2437e5bf1.jpg?v=1779221430&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS"
    ]
@@ -3998,23 +3995,27 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
-   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Sizes 38.5–42.5 · Unisex",
+   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
+   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
    "shop": "ASPHALTGOLD",
-   "price": 88,
-   "was": 179,
-   "category": "Shoes",
-   "url": "https://www.asphaltgold.com/products/nike-air-max-95-big-bubble-premium-olympic-white-metallic-gold-chile-red-photo-blue?variant=52840757559563",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/eggypirijta-IB7872-100_Nike_Air-Max-95-Big-Bubble-Premium-Olympic-White-Metallic-Gold-Chile-Red-Photo-Blue_os-1.jpg?v=1769784874&width=800",
-   "tag": "Retro find",
+   "price": 44,
+   "was": 89,
+   "category": "Shorts",
+   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
+   "tag": "Statement color",
    "styles": [
     "sport",
     "streetwear",
-    "retro",
     "statement"
    ],
    "department": "Unisex",
-   "sizes": []
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "Nike",
@@ -4059,14 +4060,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "AARY",
-   "detail": "ashen · Men",
+   "name": "AARY STRAIGHT JEANS",
+   "detail": "bendoc · Men",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-ashen?variant=54973341204805",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007090-3451_111.jpg?v=1797354542&width=800",
+   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065460549",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
@@ -4094,14 +4095,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Irondale midweight t-shirt",
-   "detail": "Egret · Size XS",
+   "name": "Torrey lightweight t-shirt",
+   "detail": "White · Sizes XS–S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/irondale-midweight-t-shirt-dk0a88pdc481-grey?variant=45766590365882",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88PDC48-1_14ebd09d-5707-462b-96c9-f9a2437e5bf1.jpg?v=1779221430&width=800",
+   "url": "https://dickies.eu/products/torrey-lightweight-t-shirt-dk0a88890wh1-white?variant=45766540984506",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88890WH-1_5d63adce-0605-4aa2-b87b-b4f93bc76563.jpg?v=1779221463&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4109,7 +4110,8 @@
    ],
    "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -4139,27 +4141,22 @@
   },
   {
    "brand": "Nike",
-   "name": "Nike AeroSwift Dri-FIT ADV 2 Inch Brief-Lined Shorts",
-   "detail": "Black / Dark Smoke Grey / Bright Crimson · Sizes S–XL · Unisex",
+   "name": "Nike Wmns Zoom Streak 3",
+   "detail": "Cream II / Sail · Sizes 38–48.5 · Women",
    "shop": "ASPHALTGOLD",
-   "price": 44,
-   "was": 89,
-   "category": "Shorts",
-   "url": "https://www.asphaltgold.com/products/nikeaeroswift-drifit-adv-2-inch-brieflined-shorts-black-dark-smoke-grey-bright-crimson?variant=53069456441611",
-   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/jxbf9yzls3g-IR4445-010_Nike_AeroSwift-Dri-FIT-ADV-2-Inch-Brief-Lined-Shorts-Black-Dark-Smoke-Grey-Bright-Crimson_os-1.jpg?v=1777559025&width=800",
-   "tag": "Statement color",
+   "price": 54,
+   "was": 109,
+   "category": "Shoes",
+   "url": "https://www.asphaltgold.com/products/nike-wmns-zoom-streak-3-cream-ii-sail?variant=53244585705739",
+   "image": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5vzf0rhkmbq-IQ8020-200_Nike_Wmns-Zoom-Streak-3-Cream-II-Sail_os-1.jpg?v=1785500770&width=800",
+   "tag": "Retro find",
    "styles": [
     "sport",
     "streetwear",
-    "statement"
+    "retro"
    ],
-   "department": "Unisex",
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL"
-   ]
+   "department": "Women",
+   "sizes": []
   },
   {
    "brand": "Nike",
@@ -4201,19 +4198,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "AARY STRAIGHT JEANS",
-   "detail": "bendoc · Men",
+   "name": "LINNAA",
+   "detail": "cenote · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065460549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
+   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622699333",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -4237,23 +4234,23 @@
   },
   {
    "brand": "Dickies",
-   "name": "Torrey lightweight t-shirt",
-   "detail": "White · Sizes XS–S",
+   "name": "Plain City lightweight t-shirt",
+   "detail": "White · Size XS",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/torrey-lightweight-t-shirt-dk0a88890wh1-white?variant=45766540984506",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88890WH-1_5d63adce-0605-4aa2-b87b-b4f93bc76563.jpg?v=1779221463&width=800",
-   "tag": "Workwear",
+   "url": "https://dickies.eu/products/plain-city-lightweight-t-shirt-dk0a88ji0wh1-white?variant=45766581059770",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JI0WH-1_42ce90ab-b74c-476e-858f-a11a99bec25b.jpg?v=1779221427&width=800",
+   "tag": "Quiet essential",
    "styles": [
     "skate",
-    "utility"
+    "utility",
+    "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "XS"
    ]
   },
   {
@@ -4301,23 +4298,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Plain City lightweight t-shirt",
-   "detail": "White · Size XS",
+   "name": "Wellsville midweight t-shirt",
+   "detail": "White · Size M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/plain-city-lightweight-t-shirt-dk0a88ji0wh1-white?variant=45766581059770",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JI0WH-1_42ce90ab-b74c-476e-858f-a11a99bec25b.jpg?v=1779221427&width=800",
-   "tag": "Quiet essential",
+   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88jt0wh1-white?variant=45766582141114",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JT0WH-1_726d7af4-73b1-4329-b28e-4966cc760cca.jpg?v=1779221444&width=800",
+   "tag": "Workwear",
    "styles": [
     "skate",
-    "utility",
-    "minimal"
+    "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS"
+    "M"
    ]
   },
   {
@@ -4365,14 +4361,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Wellsville midweight t-shirt",
-   "detail": "White · Size M · Women",
+   "name": "Plainville ringer lightweight t-shirt",
+   "detail": "Stormy sea · Size M · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/wellsville-midweight-t-shirt-dk0a88jt0wh1-white?variant=45766582141114",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JT0WH-1_726d7af4-73b1-4329-b28e-4966cc760cca.jpg?v=1779221444&width=800",
+   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrl371-blue?variant=45766575456442",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRL37-1_7823799c-beb6-4444-9db7-4d92a9147a58.jpg?v=1779221472&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4428,13 +4424,13 @@
   {
    "brand": "Dickies",
    "name": "Plainville ringer lightweight t-shirt",
-   "detail": "Stormy sea · Size M · Women",
+   "detail": "White · Sizes XS–L · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrl371-blue?variant=45766575456442",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRL37-1_7823799c-beb6-4444-9db7-4d92a9147a58.jpg?v=1779221472&width=800",
+   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrwhx1-white?variant=45766584762554",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRWHX-1_08e17620-2b1c-4f56-a10c-a5aa4a46f9d7.jpg?v=1779221436&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4442,7 +4438,9 @@
    ],
    "department": "Women",
    "sizes": [
-    "M"
+    "XS",
+    "S",
+    "L"
    ]
   },
   {
@@ -4490,24 +4488,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Plainville ringer lightweight t-shirt",
-   "detail": "White · Sizes XS–L · Women",
+   "name": "Derby midweight t-shirt",
+   "detail": "Black · Size S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/plainville-ringer-lightweight-t-shirt-dk0a88jrwhx1-white?variant=45766584762554",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JRWHX-1_08e17620-2b1c-4f56-a10c-a5aa4a46f9d7.jpg?v=1779221436&width=800",
+   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgblk1-black?variant=45766575980730",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGBLK-1_87f70397-146e-4303-aae4-39818ac5c800.jpg?v=1779221493&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S",
-    "L"
+    "S"
    ]
   },
   {
@@ -4553,22 +4549,27 @@
   },
   {
    "brand": "Dickies",
-   "name": "Derby midweight t-shirt",
-   "detail": "Black · Size S",
+   "name": "Loose Wave lightweight t-shirt",
+   "detail": "White · Sizes XXS–XL · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/derby-midweight-t-shirt-dk0a88jgblk1-black?variant=45766575980730",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88JGBLK-1_87f70397-146e-4303-aae4-39818ac5c800.jpg?v=1779221493&width=800",
+   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fd0wh1-white?variant=45766561104058",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FD0WH-1_40181859-cd83-4d0b-aa57-426ba7b52e1a.jpg?v=1779221481&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "S"
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -4620,14 +4621,14 @@
   },
   {
    "brand": "Dickies",
-   "name": "Loose Wave lightweight t-shirt",
-   "detail": "White · Sizes XXS–XL · Women",
+   "name": "Williston light weight t-shirt",
+   "detail": "Beige · Size XS · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/loose-wave-lightweight-t-shirt-dk0a88fd0wh1-white?variant=45766561104058",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A88FD0WH-1_40181859-cd83-4d0b-aa57-426ba7b52e1a.jpg?v=1779221481&width=800",
+   "url": "https://dickies.eu/products/williston-light-weight-t-shirt-dk0a87q5c481-beige?variant=45766463422650",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87Q5C48-1_73408fbc-7635-465e-bbcb-c3863ddec1f0.jpg?v=1779221361&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4635,12 +4636,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
+    "XS"
    ]
   },
   {
@@ -4690,13 +4686,13 @@
   {
    "brand": "Dickies",
    "name": "Williston light weight t-shirt",
-   "detail": "Beige · Size XS · Women",
+   "detail": "Black · Size L · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/williston-light-weight-t-shirt-dk0a87q5c481-beige?variant=45766463422650",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87Q5C48-1_73408fbc-7635-465e-bbcb-c3863ddec1f0.jpg?v=1779221361&width=800",
+   "url": "https://dickies.eu/products/williston-light-weight-t-shirt-dk0a87q5blk1-black?variant=45766457589946",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87Q5BLK-1_386d3277-6ec3-4301-97df-8583d85f7732.jpg?v=1779221377&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
@@ -4704,7 +4700,7 @@
    ],
    "department": "Women",
    "sizes": [
-    "XS"
+    "L"
    ]
   },
   {
@@ -4751,22 +4747,23 @@
   },
   {
    "brand": "Dickies",
-   "name": "Williston light weight t-shirt",
-   "detail": "Black · Size L · Women",
+   "name": "Statesville mid weight t-shirt",
+   "detail": "Peach brulee · Sizes XS–S",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/williston-light-weight-t-shirt-dk0a87q5blk1-black?variant=45766457589946",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87Q5BLK-1_386d3277-6ec3-4301-97df-8583d85f7732.jpg?v=1779221377&width=800",
+   "url": "https://dickies.eu/products/statesville-mid-weight-t-shirt-dk0a87qpk731-pink?variant=45766422560954",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QPK73-1_d9607343-0b62-42fb-898a-3a3dcfd27cd9.jpg?v=1779221352&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "L"
+    "XS",
+    "S"
    ]
   },
   {
@@ -4814,23 +4811,22 @@
   },
   {
    "brand": "Dickies",
-   "name": "Statesville mid weight t-shirt",
-   "detail": "Peach brulee · Sizes XS–S",
+   "name": "Slayden ringer light weight t-shirt",
+   "detail": "Beige · Size XL · Women",
    "shop": "DICKIES",
    "price": 15,
    "was": 30,
    "category": "T-shirts",
-   "url": "https://dickies.eu/products/statesville-mid-weight-t-shirt-dk0a87qpk731-pink?variant=45766422560954",
-   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87QPK73-1_d9607343-0b62-42fb-898a-3a3dcfd27cd9.jpg?v=1779221352&width=800",
+   "url": "https://dickies.eu/products/slayden-ringer-light-weight-t-shirt-dk0a87q9c481-beige?variant=45766414336186",
+   "image": "https://cdn.shopify.com/s/files/1/0753/4749/3050/files/DK0A87Q9C48-1_2c62b622-a93c-49b0-9fb8-99491d874b1a.jpg?v=1779221338&width=800",
    "tag": "Workwear",
    "styles": [
     "skate",
     "utility"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XS",
-    "S"
+    "XL"
    ]
   },
   {
