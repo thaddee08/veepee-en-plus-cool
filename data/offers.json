@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:26:21.238Z",
+ "generatedAt": "2026-12-26T11:07:53.574Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -9,17 +9,17 @@
   {
    "source": "DICKIES",
    "ok": true,
-   "found": 631
+   "found": 628
   },
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 905
+   "found": 900
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 225
+   "found": 224
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 862
+   "found": 850
   },
   {
    "source": "6PM",
@@ -1866,7 +1866,7 @@
   {
    "brand": "Reebok",
    "name": "Club C 85 Vintage Women's Sneakers",
-   "detail": "Sizes 35.5–42 · Women",
+   "detail": "Sizes 35.5–41 · Women",
    "shop": "REEBOK",
    "price": 33,
    "was": 110,
@@ -1902,12 +1902,12 @@
   {
    "brand": "Nike",
    "name": "Nike Astrograbber",
-   "detail": "Sizes 10–13 · Men",
+   "detail": "Sizes 10.5–13 · Men",
    "shop": "AFEW",
    "price": 59.99,
    "was": 129.99,
    "category": "Shoes",
-   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster?variant=52503255253258",
+   "url": "https://www.afew-store.com/products/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster?variant=52503255286026",
    "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-astrograbber-qs-medium-olive-cacao-wow-alabaster-io9281-200-footwear_20_3E_20sneaker.jpg?v=1770215734&width=800",
    "tag": "Nike pick",
    "styles": [
@@ -2584,7 +2584,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085590282",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1798106289&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1798239366&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -2620,21 +2620,21 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KURZÄRMLIGER FEINSTRICKPULLOVER",
-   "detail": "oatmilk · Size XXL · Women",
+   "name": "FINE S SL KNIT SWEATER",
+   "detail": "mars red · Size S",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater-oatmilk?variant=56485749883205",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-1609_111.jpg?v=1796320373&width=800",
+   "category": "Sweatshirts",
+   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater?variant=56485750243653",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-3844_111.jpg?v=1796320373&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XXL"
+    "S"
    ]
   },
   {
@@ -2765,21 +2765,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "FINE S SL KNIT SWEATER",
-   "detail": "oatmilk · Size XXL",
+   "name": "LARISAANA BLUSE",
+   "detail": "mars red · Size S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Sweatshirts",
-   "url": "https://www.armedangels.com/products/fine-s-sl-knit-sweater?variant=56485749883205",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008094-3844_111.jpg?v=1796320373&width=800",
-   "tag": "Conscious basics",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/larisaana-blouse-mars-red?variant=55112836120901",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005819-3428_111.jpg?v=1796751694&width=800",
+   "tag": "Statement color",
    "styles": [
-    "minimal"
+    "minimal",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "S"
    ]
   },
   {
@@ -2902,23 +2903,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LARISAANA BLUSE",
-   "detail": "mars red · Size S · Women",
+   "name": "AARY",
+   "detail": "indigo haze · Men",
    "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/larisaana-blouse-mars-red?variant=55112836120901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005819-3428_111.jpg?v=1796751694&width=800",
-   "tag": "Statement color",
+   "price": 59.9,
+   "was": 159.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/aary-indigo-haze?variant=54724062773573",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007089-2283_111.jpg?v=1797354563&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "S"
-   ]
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3049,20 +3047,24 @@
   },
   {
    "brand": "Armedangels",
-   "name": "AARY",
-   "detail": "indigo haze · Men",
+   "name": "CORD-BLAZER",
+   "detail": "dark earth · Sizes S–L",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-indigo-haze?variant=54724062773573",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007089-2283_111.jpg?v=1797354563&width=800",
+   "category": "Jackets",
+   "url": "https://www.armedangels.com/products/cord-blazer?variant=58137762595141",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
-   "sizes": []
+   "department": "Not specified",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -3188,18 +3190,19 @@
   {
    "brand": "Armedangels",
    "name": "CORD-BLAZER",
-   "detail": "dark earth · Sizes S–L",
+   "detail": "dark earth · Sizes S–L · Men",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
    "category": "Jackets",
-   "url": "https://www.armedangels.com/products/cord-blazer?variant=58137762595141",
+   "url": "https://www.armedangels.com/products/cord-blazer-dark-earth?variant=58137762595141",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
-   "tag": "Conscious basics",
+   "tag": "Retro find",
    "styles": [
-    "minimal"
+    "minimal",
+    "retro"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
     "S",
     "M",
@@ -3332,24 +3335,25 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CORD-BLAZER",
-   "detail": "dark earth · Sizes S–L · Men",
+   "name": "SELVEDGE JEANSJACKE",
+   "detail": "midnight air · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
    "category": "Jackets",
-   "url": "https://www.armedangels.com/products/cord-blazer-dark-earth?variant=58137762595141",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
-   "tag": "Retro find",
+   "url": "https://www.armedangels.com/products/selvedge-jeansjacke-midnight-air?variant=58137874661701",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "retro"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Not specified",
    "sizes": [
+    "XS",
     "S",
     "M",
-    "L"
+    "L",
+    "XL"
    ]
   },
   {
@@ -3484,7 +3488,7 @@
    "price": 59.9,
    "was": 159.9,
    "category": "Jackets",
-   "url": "https://www.armedangels.com/products/selvedge-jeansjacke-midnight-air?variant=58137874661701",
+   "url": "https://www.armedangels.com/products/selvedge-jeansjacke?variant=58137874661701",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
    "tag": "Conscious basics",
    "styles": [
@@ -3623,25 +3627,23 @@
   },
   {
    "brand": "Armedangels",
-   "name": "SELVEDGE JEANSJACKE",
-   "detail": "midnight air · Sizes XS–XL",
+   "name": "KARIERTER TELLERROCK",
+   "detail": "oatmilk-black · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
-   "category": "Jackets",
-   "url": "https://www.armedangels.com/products/selvedge-jeansjacke?variant=58137874661701",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
+   "category": "Skirts",
+   "url": "https://www.armedangels.com/products/check-circle-skirt-oatmilk-black?variant=56485798052165",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3764,19 +3766,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "KARIERTER TELLERROCK",
-   "detail": "oatmilk-black · Sizes XS–M · Women",
+   "name": "CHECK CIRCLE SKIRT",
+   "detail": "oatmilk-black · Sizes XS–M",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
    "category": "Skirts",
-   "url": "https://www.armedangels.com/products/check-circle-skirt-oatmilk-black?variant=56485798052165",
+   "url": "https://www.armedangels.com/products/check-circle-skirt?variant=56485798052165",
    "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
     "S",
@@ -3906,24 +3908,20 @@
   },
   {
    "brand": "Armedangels",
-   "name": "CHECK CIRCLE SKIRT",
-   "detail": "oatmilk-black · Sizes XS–M",
+   "name": "AARY STRAIGHT JEANS",
+   "detail": "bendoc · Men",
    "shop": "ARMEDANGELS",
-   "price": 59.9,
-   "was": 159.9,
-   "category": "Skirts",
-   "url": "https://www.armedangels.com/products/check-circle-skirt?variant=56485798052165",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
+   "price": 49.9,
+   "was": 129.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065460549",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -4060,19 +4058,19 @@
   },
   {
    "brand": "Armedangels",
-   "name": "AARY STRAIGHT JEANS",
-   "detail": "bendoc · Men",
+   "name": "LINNAA",
+   "detail": "cenote · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065460549",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
+   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622699333",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -4198,20 +4196,22 @@
   },
   {
    "brand": "Armedangels",
-   "name": "LINNAA",
-   "detail": "cenote · Women",
+   "name": "PIÑAYARN® MIX GMT DYE SHORTS",
+   "detail": "dried palm · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622699333",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/pinayarn®-mix-gmt-dye-shorts-dried-palm?variant=57299281609029",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008538-3562_111.jpg?v=1791813602&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XS"
+   ]
   },
   {
    "brand": "HOMEBOY",
