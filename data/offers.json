@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:59:42.345Z",
+ "generatedAt": "2027-01-01T22:23:46.635Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,12 +14,12 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 881
+   "found": 864
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 249
+   "found": 247
   },
   {
    "source": "AFEW",
@@ -34,12 +34,12 @@
   {
    "source": "A.P.C.",
    "ok": true,
-   "found": 0
+   "found": 654
   },
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 844
+   "found": 826
   },
   {
    "source": "6PM",
@@ -174,6 +174,23 @@
     "retro"
    ],
    "department": "Unisex",
+   "sizes": []
+  },
+  {
+   "brand": "A.P.C. Paris",
+   "name": "Etui A Sachets Pour Chien",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 42,
+   "was": 70,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/etui-a-sachets-pour-chien-iai-cohiz-m66088?variant=56643035136387",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHIZ-M66088IAI_00.jpg?v=1760602597&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
    "sizes": []
   },
   {
@@ -317,6 +334,23 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Tote Lou Rue Madame Small",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 45,
+   "was": 75,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/tote-lou-rue-madame-small-had-cohmn-m67065?variant=58022350389635",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHMN-M67065HAD_00.jpg?v=1778519204&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
    "name": "NEDAA ZEBRA MUSTER SHORTS",
    "detail": "sandstone · Size XS · Women",
@@ -457,6 +491,30 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "t-shirt apc automne26",
+   "detail": "Sizes XS–XXL",
+   "shop": "A.P.C.",
+   "price": 54,
+   "was": 90,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-apc-automne-26-far-cohbs-m26470?variant=66131087524108",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBS-M26470FAR_00.jpg?v=1797333014&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
    "brand": "Armedangels",
    "name": "GESTREIFTES BIKINI STRICKTOP",
    "detail": "undyed-black · Sizes M–L · Women",
@@ -592,24 +650,40 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Casquette en laine",
+   "detail": "Sizes 56–58",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/casquette-en-laine-ioj-woato-m24069?variant=62038327099779",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WOATO-M24069IOJ_00.jpg?v=1784640135&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Size XXL · Women",
+   "name": "GESTREIFTES BIKINI STRICKTOP",
+   "detail": "undyed-black · Sizes M–L",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt-white-foam?variant=57299183927621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-3560_111.jpg?v=1791813389&width=800",
-   "tag": "Street edit",
+   "category": "Knitwear",
+   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287933253",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "sport"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XXL"
+    "M",
+    "L"
    ]
   },
   {
@@ -729,23 +803,39 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Casquette en nylon",
+   "detail": "Sizes 56–58",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/casquette-en-nylon-lad-psani-m24224?variant=62038327951747",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANI-M24224LAD_00.jpg?v=1784640140&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "GESTREIFTES BIKINI STRICKTOP",
-   "detail": "undyed-black · Sizes M–L",
+   "name": "ZEBRA MUSTER U-BOOT AUSSCHNITT TOP",
+   "detail": "sandstone · Size XL",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "Knitwear",
-   "url": "https://www.armedangels.com/products/gestreiftes-bikini-stricktop?variant=57299287933253",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008553-1716_111.jpg?v=1791813671&width=800",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200770373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "M",
-    "L"
+    "XL"
    ]
   },
   {
@@ -867,22 +957,47 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt blanc à logo camping effet vintage",
+   "detail": "Sizes XS–XL · Women",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-post-card-gots-aab-cohow-f26599?variant=58022972948867",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOW-F26599AAB_00.jpg?v=1779368118&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "ZEBRA MUSTER U-BOOT AUSSCHNITT TOP",
-   "detail": "sandstone · Size XL",
+   "name": "NEDAA ZEBRA MUSTER SHORTS",
+   "detail": "sandstone · Size XS",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/zebra-muster-u-boot-ausschnitt-top?variant=57299200770373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008423-2248_111.jpg?v=1791813550&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
-    "XL"
+    "XS"
    ]
   },
   {
@@ -1000,23 +1115,42 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "casquette rabbit",
+   "detail": "Sizes 56–60",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/apc-frgmt-casquette-rabbit-iai-cohoo-m24212?variant=58022356418947",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/CPHOO-M24212IAI_03.jpg?v=1779101613&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "TARJAA GRAPHIC T-SHIRT",
-   "detail": "white-foam · Size XXL",
+   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 14.9,
    "was": 39.9,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/tarjaa-graphic-t-shirt?variant=57299183927621",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008414-188_111.jpg?v=1791813460&width=800",
-   "tag": "Street edit",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
    "styles": [
     "minimal",
-    "streetwear"
+    "sport",
+    "statement"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
-    "XXL"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1133,22 +1267,41 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "NEDAA ZEBRA MUSTER SHORTS",
-   "detail": "sandstone · Size XS",
-   "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/nedaa-zebra-muster-shorts?variant=57299182420293",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008410-2248_111.jpg?v=1791813486&width=800",
-   "tag": "Conscious basics",
+   "brand": "A.P.C. Paris",
+   "name": "Casquette en toile de coton",
+   "detail": "Sizes 54–60",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/casquette-charlie-taw-cogyx-m24069?variant=58022352290179",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COGYX-M24069TAW_00.jpg?v=1779368119&width=800",
+   "tag": "French minimal",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "SLUB JERSEY STRIPE T-SHIRT",
+   "detail": "pink mist-mars red · Sizes XS–S",
+   "shop": "ARMEDANGELS",
+   "price": 14.9,
+   "was": 39.9,
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "tag": "Sport edit",
+   "styles": [
+    "minimal",
+    "sport"
+   ],
+   "department": "Not specified",
    "sizes": [
-    "XS"
+    "XS",
+    "S"
    ]
   },
   {
@@ -1263,26 +1416,48 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "SLUB JERSEY GESTREIFTES T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S · Women",
-   "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt rose à logo camping effet vintage",
+   "detail": "Sizes XS–XL · Women",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt-pink-mist-mars-red?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3491_111.jpg?v=1796320403&width=800",
-   "tag": "Sport edit",
+   "url": "https://www.apc.fr/products/t-shirt-post-card-gots-fae-cohow-f26599?variant=58022974226819",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOW-F26599FAE_00.jpg?v=1779368118&width=800",
+   "tag": "Street edit",
    "styles": [
     "minimal",
-    "sport",
-    "statement"
+    "streetwear",
+    "retro"
    ],
    "department": "Women",
    "sizes": [
     "XS",
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "CCL - BAGGY DENIM SHORT",
+   "detail": "corno",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213058373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear",
+    "skate"
+   ],
+   "department": "Not specified",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -1397,24 +1572,42 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Sac Shopping Rebound",
+   "detail": "Men",
+   "shop": "A.P.C.",
+   "price": 57,
+   "was": 95,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/sac-shopping-rebound-lzz-psaeu-h61679?variant=55522471739779",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSAEU-H61679LZZ_00.jpg?v=1748552916&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Men",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "SLUB JERSEY STRIPE T-SHIRT",
-   "detail": "pink mist-mars red · Sizes XS–S",
+   "name": "GESTREIFTES POLOSHIRT",
+   "detail": "foam-oatmilk · Sizes L–XXL · Men",
    "shop": "ARMEDANGELS",
-   "price": 14.9,
-   "was": 39.9,
-   "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/slub-jersey-stripe-t-shirt?variant=56186057949509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008525-3860_111.jpg?v=1796320403&width=800",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143557445",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
    "tag": "Sport edit",
    "styles": [
     "minimal",
     "sport"
    ],
-   "department": "Not specified",
+   "department": "Men",
    "sizes": [
-    "XS",
-    "S"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -1529,23 +1722,49 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt kaki en coton bio",
+   "detail": "Sizes XS–XXL · Men",
+   "shop": "A.P.C.",
+   "price": 66,
+   "was": 110,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-kaki-en-coton-bio-jaa-cohpi-h26655?variant=58371769794947",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHPI-H26655JAA_00.jpg?v=1782921648&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "CCL - BAGGY DENIM SHORT",
-   "detail": "corno",
+   "name": "POPLIN LARISAANA BLUSE",
+   "detail": "true camel · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/ccl-baggy-denim-short?variant=57299213058373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
-   "tag": "Street edit",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "skate"
+    "minimal"
    ],
-   "department": "Not specified",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -1663,26 +1882,38 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Casquette à carreaux",
+   "detail": "Sizes 54–60",
+   "shop": "A.P.C.",
+   "price": 66,
+   "was": 110,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/casquette-charlie-aad-cohtb-m24069?variant=58022387581315",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHTB-M24069AAD_00.jpg?v=1779368121&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "GESTREIFTES POLOSHIRT",
-   "detail": "foam-oatmilk · Sizes L–XXL · Men",
+   "name": "THAALINA MID WAIST JEANS-SHORTS | white",
+   "detail": "Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt-foam-oatmilk?variant=57299143557445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
-   "tag": "Sport edit",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-white?variant=57299218563397",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "sport"
+    "minimal"
    ],
-   "department": "Men",
-   "sizes": [
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Women",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -1800,25 +2031,40 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "true camel · Sizes XS–M · Women",
-   "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-true-camel?variant=57299166200133",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3231_111.jpg?v=1791813480&width=800",
-   "tag": "Conscious basics",
+   "brand": "A.P.C. Paris",
+   "name": "Tote Lou",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 66,
+   "was": 110,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/tote-lou-gac-cohpq-m61442?variant=58022991102339",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHPQ-M61442GAC_00.jpg?v=1779368121&width=800",
+   "tag": "French minimal",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "BAGGY JEANS-SHORTS",
+   "detail": "corno · Men",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/baggy-jeans-shorts-corno?variant=57299213058373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear",
+    "skate"
+   ],
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -1934,21 +2180,49 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt noir à logo jardin",
+   "detail": "Sizes XS–XXL · Men",
+   "shop": "A.P.C.",
+   "price": 66,
+   "was": 110,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-luxembourg-gots-lza-cohow-h26613?variant=58022976684419",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOW-H26613LZA_00.jpg?v=1779368118&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "THAALINA MID WAIST JEANS-SHORTS | white",
-   "detail": "Women",
+   "name": "POPLIN LARISAANA BLUSE",
+   "detail": "tinted navy · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/thalinaa-jeans-shorts-white?variant=57299218563397",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008458-188_111.jpg?v=1797369336&width=800",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-tinted-navy?variant=57299166429509",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3232_111.jpg?v=1791813440&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Women",
-   "sizes": []
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2061,23 +2335,42 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "bob rain man",
+   "detail": "Sizes 56–58",
+   "shop": "A.P.C.",
+   "price": 66,
+   "was": 110,
+   "category": "Trousers",
+   "url": "https://www.apc.fr/products/apc-frgmt-bob-rain-man-iai-cohoo-m24213-1?variant=58042121388419",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOO-M24213IAI_01.jpg?v=1779104644&width=800",
+   "tag": "Utility pick",
+   "styles": [
+    "minimal",
+    "utility"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "BAGGY JEANS-SHORTS",
-   "detail": "corno · Men",
+   "name": "POPLIN LARISAANA BLUSE",
+   "detail": "black · Sizes XS–S · Women",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shorts",
-   "url": "https://www.armedangels.com/products/baggy-jeans-shorts-corno?variant=57299213058373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008447-3411_111.jpg?v=1797354542&width=800",
-   "tag": "Street edit",
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-black?variant=57299163906373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-105_111.jpg?v=1791813591&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "streetwear",
-    "skate"
+    "minimal"
    ],
-   "department": "Men",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -2120,7 +2413,7 @@
   {
    "brand": "Reebok",
    "name": "Patch Logo T-Shirt",
-   "detail": "Sizes XXS–L · Unisex",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 32,
@@ -2137,8 +2430,7 @@
    "sizes": [
     "XXS",
     "XS",
-    "S",
-    "L"
+    "S"
    ]
   },
   {
@@ -2202,20 +2494,44 @@
    ]
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt imprimé d'une photo de Jean Touitou",
+   "detail": "Sizes XS–XXL · Men",
+   "shop": "A.P.C.",
+   "price": 72,
+   "was": 120,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-jean-gots-aab-cohbw-h26617?variant=58022380503427",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBW-H26617AAB_00.jpg?v=1779368117&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ]
+  },
+  {
    "brand": "Armedangels",
    "name": "POPLIN LARISAANA BLUSE",
-   "detail": "tinted navy · Sizes XS–S · Women",
+   "detail": "black · Sizes XS–S",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
    "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-tinted-navy?variant=57299166429509",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-3232_111.jpg?v=1791813440&width=800",
+   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse?variant=57299163906373",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-105_111.jpg?v=1791813591&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
     "XS",
     "S"
@@ -2340,23 +2656,50 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "t-shirt standard rue madame GOTS",
+   "detail": "Sizes XXS–3XL",
+   "shop": "A.P.C.",
+   "price": 72,
+   "was": 120,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-standard-rue-madame-gots-ilq-cohbu-m26388?variant=58022376145283",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBU-M26388ILQ_00.jpg?v=1779368117&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "3XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "black · Sizes XS–S · Women",
+   "name": "GESTREIFTES POLO T-SHIRT",
+   "detail": "foam-oatmilk · Sizes L–XXL",
    "shop": "ARMEDANGELS",
    "price": 29.9,
    "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse-black?variant=57299163906373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-105_111.jpg?v=1791813591&width=800",
+   "category": "T-shirts",
+   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt?variant=57299143557445",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": [
-    "XS",
-    "S"
+    "L",
+    "XL",
+    "XXL"
    ]
   },
   {
@@ -2479,22 +2822,47 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "POPLIN LARISAANA BLUSE",
-   "detail": "black · Sizes XS–S",
-   "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/poplin-larisaana-bluse?variant=57299163906373",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008387-105_111.jpg?v=1791813591&width=800",
-   "tag": "Conscious basics",
+   "brand": "A.P.C. Paris",
+   "name": "T-Shirt Boxy Micro Logo",
+   "detail": "Sizes XS–3XL",
+   "shop": "A.P.C.",
+   "price": 72,
+   "was": 120,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-boxy-micro-logo-tzc-cohbw-h26386-1?variant=55527022690691",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBW-H26386TZC_00.jpg?v=1748356335&width=800",
+   "tag": "Street edit",
    "styles": [
-    "minimal"
+    "minimal",
+    "streetwear"
    ],
    "department": "Not specified",
    "sizes": [
     "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "3XL"
+   ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "LARISAANA BLUSE",
+   "detail": "mars red · Size S · Women",
+   "shop": "ARMEDANGELS",
+   "price": 29.9,
+   "was": 79.9,
+   "category": "Shirts",
+   "url": "https://www.armedangels.com/products/larisaana-blouse-mars-red?variant=55112836120901",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005819-3428_111.jpg?v=1796751694&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "minimal",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": [
     "S"
    ]
   },
@@ -2626,25 +2994,47 @@
    ]
   },
   {
-   "brand": "Armedangels",
-   "name": "GESTREIFTES POLO T-SHIRT",
-   "detail": "foam-oatmilk · Sizes L–XXL",
-   "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
+   "brand": "A.P.C. Paris",
+   "name": "T-Shirt Boxy Micro Logo",
+   "detail": "Sizes XS–3XL",
+   "shop": "A.P.C.",
+   "price": 72,
+   "was": 120,
    "category": "T-shirts",
-   "url": "https://www.armedangels.com/products/gestreiftes-polo-t-shirt?variant=57299143557445",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008362-3538_111.jpg?v=1791813426&width=800",
+   "url": "https://www.apc.fr/products/t-shirt-boxy-micro-logo-tag-cohbw-h26386-1?variant=55527022002563",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBW-H26386TAG_00.jpg?v=1748356336&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "3XL"
+   ]
+  },
+  {
+   "brand": "Armedangels",
+   "name": "AARY",
+   "detail": "indigo haze · Men",
+   "shop": "ARMEDANGELS",
+   "price": 59.9,
+   "was": 159.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/aary-indigo-haze?variant=54724062773573",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007089-2283_111.jpg?v=1797354563&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
-   "sizes": [
-    "L",
-    "XL",
-    "XXL"
-   ]
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -2773,21 +3163,37 @@
    ]
   },
   {
-   "brand": "Armedangels",
-   "name": "LARISAANA BLUSE",
-   "detail": "mars red · Size S · Women",
-   "shop": "ARMEDANGELS",
-   "price": 29.9,
-   "was": 79.9,
-   "category": "Shirts",
-   "url": "https://www.armedangels.com/products/larisaana-blouse-mars-red?variant=55112836120901",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005819-3428_111.jpg?v=1796751694&width=800",
-   "tag": "Statement color",
+   "brand": "A.P.C. Paris",
+   "name": "Bracelet Minimal",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 75,
+   "was": 125,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/bracelet-minimal-rab-meacc-m70683?variant=55522657567107",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/MEACC-M70683RAB_00.jpg?v=1748552917&width=800",
+   "tag": "French minimal",
    "styles": [
-    "minimal",
-    "statement"
+    "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "CORD-BLAZER",
+   "detail": "dark earth · Size S",
+   "shop": "ARMEDANGELS",
+   "price": 59.9,
+   "was": 159.9,
+   "category": "Jackets",
+   "url": "https://www.armedangels.com/products/cord-blazer?variant=58137762595141",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
+   "tag": "Conscious basics",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
    "sizes": [
     "S"
    ]
@@ -2915,21 +3321,49 @@
    ]
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt avec logo A.P.C. effet vintage",
+   "detail": "Sizes XS–XL · Women",
+   "shop": "A.P.C.",
+   "price": 78,
+   "was": 130,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-apc-vintage-gots-iab-cohbu-f26581?variant=58022971310467",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBU-F26581IAB_00_ddb5adb2-c155-4c79-8ae1-d9fc42d6bec1.jpg?v=1784549817&width=800",
+   "tag": "Street edit",
+   "styles": [
+    "minimal",
+    "streetwear",
+    "retro"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "AARY",
-   "detail": "indigo haze · Men",
+   "name": "CORD-BLAZER",
+   "detail": "dark earth · Size S · Men",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-indigo-haze?variant=54724062773573",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007089-2283_111.jpg?v=1797354563&width=800",
-   "tag": "Conscious basics",
+   "category": "Jackets",
+   "url": "https://www.armedangels.com/products/cord-blazer-dark-earth?variant=58137762595141",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
+   "tag": "Retro find",
    "styles": [
-    "minimal"
+    "minimal",
+    "retro"
    ],
    "department": "Men",
-   "sizes": []
+   "sizes": [
+    "S"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -3055,23 +3489,51 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-shirt écru à rayures noires",
+   "detail": "Sizes XS–3XL · Men",
+   "shop": "A.P.C.",
+   "price": 78,
+   "was": 130,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-julian-lzz-cohox-h26576?variant=58022360220035",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOX-H26576LZZ_00.jpg?v=1779368119&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Men",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "3XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "CORD-BLAZER",
-   "detail": "dark earth · Sizes S–M",
+   "name": "SELVEDGE JEANSJACKE",
+   "detail": "midnight air · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
    "category": "Jackets",
-   "url": "https://www.armedangels.com/products/cord-blazer?variant=58137762595141",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
+   "url": "https://www.armedangels.com/products/selvedge-jeansjacke-midnight-air?variant=58137874661701",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
    "sizes": [
+    "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -3198,24 +3660,52 @@
    ]
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "T-Shirt avec un portrait de Jean",
+   "detail": "Sizes XXS–3XL",
+   "shop": "A.P.C.",
+   "price": 84,
+   "was": 140,
+   "category": "T-shirts",
+   "url": "https://www.apc.fr/products/t-shirt-avec-un-portrait-de-jean-aab-cohst-m26490?variant=62142800724355",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHST-M26490AAB_02.jpg?v=1784886675&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "3XL"
+   ]
+  },
+  {
    "brand": "Armedangels",
-   "name": "CORD-BLAZER",
-   "detail": "dark earth · Sizes S–M · Men",
+   "name": "SELVEDGE JEANSJACKE",
+   "detail": "midnight air · Sizes XS–XL",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
    "category": "Jackets",
-   "url": "https://www.armedangels.com/products/cord-blazer-dark-earth?variant=58137762595141",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008783-3646_111.jpg?v=1795801288&width=800",
-   "tag": "Retro find",
+   "url": "https://www.armedangels.com/products/selvedge-jeansjacke?variant=58137874661701",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
+   "tag": "Conscious basics",
    "styles": [
-    "minimal",
-    "retro"
+    "minimal"
    ],
-   "department": "Men",
+   "department": "Not specified",
    "sizes": [
+    "XS",
     "S",
-    "M"
+    "M",
+    "L",
+    "XL"
    ]
   },
   {
@@ -3342,26 +3832,41 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Porte-cartes Demi-Lune",
+   "detail": "Women",
+   "shop": "A.P.C.",
+   "price": 84,
+   "was": 140,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/porte-cartes-demi-lune-iaf-pxcbc-f63270?variant=58022361301379",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXCBC-F63270IAF_00.jpg?v=1779369339&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "SELVEDGE JEANSJACKE",
-   "detail": "midnight air · Sizes XS–XL",
+   "name": "KARIERTER TELLERROCK",
+   "detail": "oatmilk-black · Sizes XS–M · Women",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
-   "category": "Jackets",
-   "url": "https://www.armedangels.com/products/selvedge-jeansjacke-midnight-air?variant=58137874661701",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
+   "category": "Skirts",
+   "url": "https://www.armedangels.com/products/check-circle-skirt-oatmilk-black?variant=56485798052165",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Not specified",
+   "department": "Women",
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3487,15 +3992,32 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Porte-cartes Demi-Lune",
+   "detail": "Women",
+   "shop": "A.P.C.",
+   "price": 84,
+   "was": 140,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/porte-cartes-demi-lune-kbd-pxbvv-f63270?variant=58022351110531",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXBVV-F63270KBD_00.jpg?v=1779956988&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Women",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "SELVEDGE JEANSJACKE",
-   "detail": "midnight air · Sizes XS–XL",
+   "name": "CHECK CIRCLE SKIRT",
+   "detail": "oatmilk-black · Sizes XS–M",
    "shop": "ARMEDANGELS",
    "price": 59.9,
    "was": 159.9,
-   "category": "Jackets",
-   "url": "https://www.armedangels.com/products/selvedge-jeansjacke?variant=58137874661701",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30009141-3703_111.jpg?v=1791803841&width=800",
+   "category": "Skirts",
+   "url": "https://www.armedangels.com/products/check-circle-skirt?variant=56485798052165",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
@@ -3504,9 +4026,7 @@
    "sizes": [
     "XS",
     "S",
-    "M",
-    "L",
-    "XL"
+    "M"
    ]
   },
   {
@@ -3632,25 +4152,38 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Airpod case pro",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 90,
+   "was": 150,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/airpod-case-pro-cad-pxawv-m63043?variant=62142801052035",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXAWV-M63043CAD_00.jpg?v=1784886674&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "KARIERTER TELLERROCK",
-   "detail": "oatmilk-black · Sizes XS–M · Women",
+   "name": "AARY STRAIGHT JEANS",
+   "detail": "bendoc · Men",
    "shop": "ARMEDANGELS",
-   "price": 59.9,
-   "was": 159.9,
-   "category": "Skirts",
-   "url": "https://www.armedangels.com/products/check-circle-skirt-oatmilk-black?variant=56485798052165",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
+   "price": 49.9,
+   "was": 129.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065526085",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3718,7 +4251,7 @@
   {
    "brand": "Nike",
    "name": "Nike Wmns Moon Shoe OG",
-   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–41 · Women",
+   "detail": "Soft Yellow / Soft Pearl / Black · Sizes 39–40.5 · Women",
    "shop": "ASPHALTGOLD",
    "price": 48,
    "was": 99,
@@ -3774,25 +4307,38 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "CHECK CIRCLE SKIRT",
-   "detail": "oatmilk-black · Sizes XS–M",
-   "shop": "ARMEDANGELS",
-   "price": 59.9,
-   "was": 159.9,
-   "category": "Skirts",
-   "url": "https://www.armedangels.com/products/check-circle-skirt?variant=56485798052165",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008212-1692_111.jpg?v=1791813575&width=800",
-   "tag": "Conscious basics",
+   "brand": "A.P.C. Paris",
+   "name": "Mètre ruban",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 90,
+   "was": 150,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/metre-ruban-lzz-pxawv-m63044?variant=58022945063299",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXAWV-M63044LZZ_00.jpg?v=1779956987&width=800",
+   "tag": "French minimal",
    "styles": [
     "minimal"
    ],
    "department": "Not specified",
-   "sizes": [
-    "XS",
-    "S",
-    "M"
-   ]
+   "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "AARJO TARPA",
+   "detail": "gris · Men",
+   "shop": "ARMEDANGELS",
+   "price": 49.9,
+   "was": 129.9,
+   "category": "Trousers",
+   "url": "https://www.armedangels.com/products/aarjo-tarpa-gris?variant=54724061692229",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007087-3116_111.jpg?v=1797354532&width=800",
+   "tag": "Conscious basics",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Men",
+   "sizes": []
   },
   {
    "brand": "HOMEBOY",
@@ -3835,7 +4381,7 @@
   {
    "brand": "Reebok",
    "name": "ID Football Sidewinder Men's T-Shirt",
-   "detail": "Sizes XXS–L · Men",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -3852,8 +4398,7 @@
     "XXS",
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
@@ -3914,20 +4459,37 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Mètre ruban",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 90,
+   "was": 150,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/metre-ruban-cad-pxawv-m63044?variant=58022944833923",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXAWV-M63044CAD_00.jpg?v=1779956987&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "AARY STRAIGHT JEANS",
-   "detail": "bendoc · Men",
+   "name": "LINNAA",
+   "detail": "cenote · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aary-bendoc?variant=54724065526085",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007096-3293_111.jpg?v=1797354563&width=800",
+   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622404421",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
+   "department": "Women",
    "sizes": []
   },
   {
@@ -3999,7 +4561,7 @@
   {
    "brand": "Nike",
    "name": "Nike Air Max 95 *Big Bubble* *Premium* *Olympic*",
-   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Sizes 38.5–42.5 · Unisex",
+   "detail": "White / Metallic Gold / Chile Red / Photo Blue · Size 38.5 · Unisex",
    "shop": "ASPHALTGOLD",
    "price": 88,
    "was": 179,
@@ -4054,21 +4616,40 @@
    "sizes": []
   },
   {
+   "brand": "A.P.C. Paris",
+   "name": "Tote Jade",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 90,
+   "was": 150,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/tote-jade-aad-cohtb-m67083?variant=58022388138371",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHTB-M67083AAD_00.jpg?v=1779368120&width=800",
+   "tag": "French minimal",
+   "styles": [
+    "minimal"
+   ],
+   "department": "Not specified",
+   "sizes": []
+  },
+  {
    "brand": "Armedangels",
-   "name": "AARJO TARPA",
-   "detail": "gris · Men",
+   "name": "PIÑAYARN® MIX GMT DYE SHORTS",
+   "detail": "dried palm · Size XS · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/aarjo-tarpa-gris?variant=54724061692229",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30007087-3116_111.jpg?v=1797354532&width=800",
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/pinayarn®-mix-gmt-dye-shorts-dried-palm?variant=57299281609029",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008538-3562_111.jpg?v=1791813602&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
    ],
-   "department": "Men",
-   "sizes": []
+   "department": "Women",
+   "sizes": [
+    "XS"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -4194,21 +4775,45 @@
    "sizes": []
   },
   {
-   "brand": "Armedangels",
-   "name": "LINNAA",
-   "detail": "cenote · Women",
-   "shop": "ARMEDANGELS",
-   "price": 49.9,
-   "was": 129.9,
-   "category": "Trousers",
-   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622699333",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
-   "tag": "Conscious basics",
+   "brand": "A.P.C. Paris",
+   "name": "Shopping Diane",
+   "detail": "Sale",
+   "shop": "A.P.C.",
+   "price": 90,
+   "was": 150,
+   "category": "Accessories",
+   "url": "https://www.apc.fr/products/shopping-diane-faa-cohlj-m61443?variant=58023002243459",
+   "image": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHLJ-M61443FAA_00.jpg?v=1779368119&width=800",
+   "tag": "French minimal",
    "styles": [
     "minimal"
    ],
-   "department": "Women",
+   "department": "Not specified",
    "sizes": []
+  },
+  {
+   "brand": "Armedangels",
+   "name": "GESTREIFTE KAAYUA FALTENSHORTS",
+   "detail": "sand stone-undyed-pink mist · Sizes XS–XL · Women",
+   "shop": "ARMEDANGELS",
+   "price": 49.9,
+   "was": 129.9,
+   "category": "Shorts",
+   "url": "https://www.armedangels.com/products/gestreifte-kaayua-faltenshorts-sand-stone-undyed-pink-mist?variant=57299273187653",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30008534-3658_111.jpg?v=1791813446&width=800",
+   "tag": "Statement color",
+   "styles": [
+    "minimal",
+    "statement"
+   ],
+   "department": "Women",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
   },
   {
    "brand": "HOMEBOY",
@@ -4380,7 +4985,7 @@
   {
    "brand": "Reebok",
    "name": "ID Run Men's T-Shirt",
-   "detail": "Sizes XXS–L · Men",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4397,8 +5002,7 @@
     "XXS",
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ]
   },
   {
@@ -4442,7 +5046,7 @@
   {
    "brand": "Reebok",
    "name": "ID Core Melange T-Shirt",
-   "detail": "Sizes XXS–XXL · Women",
+   "detail": "Sizes XXS–XL · Women",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4461,8 +5065,7 @@
     "S",
     "M",
     "L",
-    "XL",
-    "XXL"
+    "XL"
    ]
   },
   {
