@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:59:42.207Z",
+ "generatedAt": "2027-01-01T12:59:42.345Z",
  "sources": [
   {
    "source": "HOMEBOY",
@@ -14,12 +14,12 @@
   {
    "source": "REEBOK",
    "ok": true,
-   "found": 889
+   "found": 881
   },
   {
    "source": "ASPHALTGOLD",
    "ok": true,
-   "found": 250
+   "found": 249
   },
   {
    "source": "AFEW",
@@ -39,7 +39,7 @@
   {
    "source": "ARMEDANGELS",
    "ok": true,
-   "found": 861
+   "found": 844
   },
   {
    "source": "6PM",
@@ -3976,7 +3976,7 @@
   {
    "brand": "Reebok",
    "name": "ID Football Sidewinder Men's T-Shirt",
-   "detail": "Sizes XXS–XL · Men",
+   "detail": "Sizes XXS–M · Men",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -3993,8 +3993,7 @@
     "XXS",
     "XS",
     "S",
-    "M",
-    "XL"
+    "M"
    ]
   },
   {
@@ -4113,7 +4112,7 @@
   {
    "brand": "Reebok",
    "name": "Graphic T-Shirt",
-   "detail": "Sizes XXS–L · Unisex",
+   "detail": "Sizes XXS–S · Unisex",
    "shop": "REEBOK",
    "price": 12,
    "was": 30,
@@ -4130,8 +4129,7 @@
    "sizes": [
     "XXS",
     "XS",
-    "S",
-    "L"
+    "S"
    ]
   },
   {
@@ -4167,7 +4165,7 @@
    "was": 199.99,
    "category": "Shoes",
    "url": "https://www.afew-store.com/products/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey?variant=53184085721354",
-   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1798741566&width=800",
+   "image": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-air-max-95-woven-bb-white-purple-dynasty-pearl-grey-ib3695-100-footwear_20_3E_20sneaker.jpg?v=1798755185&width=800",
    "tag": "Nike pick",
    "styles": [
     "sport",
@@ -4197,14 +4195,14 @@
   },
   {
    "brand": "Armedangels",
-   "name": "MURLIAA HIGH WAIST WIDE JEANS",
-   "detail": "lighten · Women",
+   "name": "LINNAA",
+   "detail": "cenote · Women",
    "shop": "ARMEDANGELS",
    "price": 49.9,
    "was": 129.9,
    "category": "Trousers",
-   "url": "https://www.armedangels.com/products/murliaa-lighten?variant=54723659596101",
-   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005581-3226_111.jpg?v=1791813586&width=800",
+   "url": "https://www.armedangels.com/products/linnaa-cenote?variant=54723622699333",
+   "image": "https://cdn.shopify.com/s/files/1/0915/0850/6949/files/30005375-2068_111.jpg?v=1797354568&width=800",
    "tag": "Conscious basics",
    "styles": [
     "minimal"
